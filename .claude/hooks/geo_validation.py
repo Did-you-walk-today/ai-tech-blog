@@ -238,4 +238,7 @@ def main():
 
 
 if __name__ == "__main__":
+    # manual PowerShell runs default to cp949 and crash on "—"
+    for s in (sys.stdout, sys.stderr):
+        s.reconfigure(encoding="utf-8", errors="replace")
     sys.exit(main())

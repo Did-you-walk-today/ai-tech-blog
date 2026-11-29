@@ -10,6 +10,7 @@
 #   - Bash commands touching _posts/ or git mv/commit/push  (publish-post skill)
 
 set -uo pipefail
+export PYTHONUTF8=1  # Windows defaults Python I/O to cp949
 
 # python3 or python, whichever actually runs (the Windows Store alias can exist and fail). Without one the hook
 # would skip every check silently, so say so on stderr.

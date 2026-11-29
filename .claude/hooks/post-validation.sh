@@ -3,6 +3,7 @@
 # Triggered on Write/Edit — checks only _posts/ and _drafts/ files
 
 set -uo pipefail
+export PYTHONUTF8=1  # Windows defaults Python I/O to cp949
 
 # Read tool input from stdin
 # python3 or python, whichever actually runs (the Windows Store alias can exist and fail). Without one the hook
