@@ -63,7 +63,7 @@ frontmatter 금지: `canonical_url`(자동 생성됨 — 하드코딩 시 HARD R
 
 본문 체크리스트 — post-validation.sh 훅이 자동 검사하지만 처음부터 지킬 것:
 
-- 제목 60자 이하 + "2026" 포함 + 핵심 키워드가 앞 5단어 안에
+- 제목 60자 이하 + 글 `date`의 연도 포함(2026년 글이면 "2026") + 핵심 키워드가 앞 5단어 안에
 - description 150~160자 (훅 허용 범위 140~165)
 - 첫 150단어 안에 검색 의도에 대한 직접 답변
 - TL;DR 3~5 불릿 (Featured Snippet 타겟)
@@ -109,8 +109,8 @@ frontmatter 금지: `canonical_url`(자동 생성됨 — 하드코딩 시 HARD R
 - frontmatter `image.path`는 `/assets/img/posts/{slug}-cover.jpg` 고정
   (커버는 질감·조명을 가진 화상이라 PNG로는 1200×630을 200KB에 못 담는다.
   `.png`는 전환이 끝난 옛 규칙이다 — `IMAGE_GUIDE.md` §4)
-- `image.alt`는 라벨이 아니라 주장 문장, 125자 이내 (`IMAGE_GUIDE.md` §4)
-- 실제 이미지 제작은 `post-images` 스킬로 넘긴다 — Claude Code는 이미지를 생성하지 못한다
+- `image.alt`는 **장면 서술**이다. 데이터·수치 주장을 쓰면 하드 리젝, 25~125자 (`IMAGE_GUIDE.md` §5, 훅 C2)
+- 실제 이미지 제작은 `post-images` 스킬로 넘긴다 — 커버는 기본으로 `generate_cover.py`가 자동 생성하고, 실패하면 기웅에게 생성을 요청한다
 
 ## Step 7 — 검증 후 정지 (Phase 5 게이트)
 

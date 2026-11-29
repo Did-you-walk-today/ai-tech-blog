@@ -11,18 +11,22 @@
 
 set -uo pipefail
 
+# python3 or python, whichever actually runs (the Windows Store alias can exist and fail). Without one the hook
+# would skip every check silently, so say so on stderr.
+PY=python3; python3 -c "" 2>/dev/null || PY=python
+"$PY" -c "" 2>/dev/null || { echo "[hook] no working python: $(basename "$0") skipped" >&2; exit 0; }
 INPUT=$(cat)
 
-TOOL_NAME=$(echo "$INPUT" | python3 -c "import sys,json; print(json.load(sys.stdin).get('tool_name',''))" 2>/dev/null || echo "")
+TOOL_NAME=$(echo "$INPUT" | "$PY" -c "import sys,json; print(json.load(sys.stdin).get('tool_name',''))" 2>/dev/null || echo "")
 
 case "$TOOL_NAME" in
   Write|Edit)
-    FILE_PATH=$(echo "$INPUT" | python3 -c "import sys,json; d=json.load(sys.stdin); i=d.get('tool_input',{}); print(i.get('file_path', i.get('path','')))" 2>/dev/null || echo "")
+    FILE_PATH=$(echo "$INPUT" | "$PY" -c "import sys,json; d=json.load(sys.stdin); i=d.get('tool_input',{}); print(i.get('file_path', i.get('path','')))" 2>/dev/null || echo "")
     # Only react to post files
     [[ "$FILE_PATH" == *"/_posts/"*.md ]] || exit 0
     ;;
   Bash)
-    CMD=$(echo "$INPUT" | python3 -c "import sys,json; print(json.load(sys.stdin).get('tool_input',{}).get('command',''))" 2>/dev/null || echo "")
+    CMD=$(echo "$INPUT" | "$PY" -c "import sys,json; print(json.load(sys.stdin).get('tool_input',{}).get('command',''))" 2>/dev/null || echo "")
     # Only react to commands that could have changed _posts/
     if ! echo "$CMD" | grep -qE '_posts|git[[:space:]]+(mv|commit|push|rm)'; then
       exit 0
@@ -39,5 +43,5 @@ REPO_ROOT=$(git rev-parse --show-toplevel 2>/dev/null || echo "")
 [[ -d "$REPO_ROOT/_posts" ]] || exit 0
 [[ -f "$REPO_ROOT/GSC_INDEXING.md" ]] || exit 0
 
-python3 "$REPO_ROOT/.claude/hooks/sync_indexing_list.py" "$REPO_ROOT"
+"$PY" "$REPO_ROOT/.claude/hooks/sync_indexing_list.py" "$REPO_ROOT"
 exit 0

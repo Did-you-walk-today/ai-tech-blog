@@ -111,3 +111,8 @@ exclude:
   # into sitemap.xml. One .gitignore edit away from publishing the Worker source,
   # wrangler.toml and the D1 schema, so exclude it here as well.
   - bot-logger
+  # Internal files that were being served as static files (checked live 2026-11-29). The public policy is
+  # data-policy.md at /data-policy/; DATA_POLICY.md is the internal Korean version.
+  - LINK_GRAPH.md
+  - DATA_POLICY.md
+  - check_photo

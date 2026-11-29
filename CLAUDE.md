@@ -13,7 +13,7 @@ This file is automatically loaded by Claude Code. It contains all context needed
 
 ## Mission & Strategy (READ FIRST — why this blog exists)
 
-Surface goal: passive income ladder (AdSense → Gumroad → 제휴 → API billing).
+Surface goal: passive income ladder (AdSense → 제휴 → API billing). Digital products (Gumroad) are on hold until stage 3 — `_plans/2026-11-25-monetization-pipeline-spec.md` (approved 2026-11-28).
 **Real goal: build a data asset for the AI-agent era.** The endpoint is becoming
 a data source that AI agents cite and eventually pay for. Every technical
 investment (llms.txt, /api/posts.json, /data/*.json, JSON-LD, bot logs, future
@@ -49,7 +49,7 @@ Project skills in `.claude/skills/` encode the standard workflows:
 | Skill | When |
 |---|---|
 | `new-post` | Any post creation request (Phase 1–5, stops at human review) |
-| `post-images` | Cover/diagram image work. Claude Code cannot generate images — it plans them, hands 기웅 the full cover prompt to run, then normalizes and verifies the returned file |
+| `post-images` | Cover/diagram image work. Default: Claude Code generates the cover with `generate_cover.py` (Antigravity CLI) and checks it by eye; if that fails, it hands 기웅 the full cover prompt to run and verifies the returned file. Figures are drawn in code |
 | `publish-post` | After 기웅 approves a draft (Phase 6) |
 | `pricing-snapshot` | Every Monday, or any pricing-data refresh request |
 
@@ -105,7 +105,7 @@ SEO_GUIDE.md §11–§13.
 
 **SEO / AEO**
 
-1. Title: max 60 chars, include "2026", primary keyword in first 5 words
+1. Title: max 60 chars, include the year of the post's `date` ("2026" for 2026 posts), primary keyword in first 5 words
 2. Meta description: 150–160 chars, directly answer search intent
 3. First paragraph: answer main question within 150 words
 4. TL;DR: 3–5 bullets (Featured Snippet targeting)
@@ -137,7 +137,7 @@ entity `sameAs`, logo assets) is one-off build work specified in
 ## Hard Reject Conditions (auto-regenerate)
 
 - Title > 60 chars
-- No year "2026" in title
+- Title missing the year of the post's `date` ("2026" for 2026 posts)
 - Meta description outside 140–165 chars
 - No comparison table (JSON code blocks are also forbidden — use tables or prose)
 - Word count < 600 (excl. data blocks)
@@ -571,7 +571,7 @@ Full notes: `.claude/hooks/README.md`.
 | Rule | Condition | Severity |
 |------|-----------|----------|
 | A1 Title length | <= 60 chars | ERROR |
-| A2 Title year | Must contain "2026" | ERROR |
+| A2 Title year | Must contain the year of `date` (2026 for 2026 posts) | ERROR |
 | A3 Meta description | 140–165 chars | ERROR |
 | A4 Structured data | Comparison table required (```json forbidden — see B1) | ERROR |
 | A5 Word count | >= 600 words (excl. code blocks) | ERROR |

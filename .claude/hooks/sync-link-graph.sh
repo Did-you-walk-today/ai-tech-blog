@@ -11,17 +11,21 @@
 
 set -uo pipefail
 
+# python3 or python, whichever actually runs (the Windows Store alias can exist and fail). Without one the hook
+# would skip every check silently, so say so on stderr.
+PY=python3; python3 -c "" 2>/dev/null || PY=python
+"$PY" -c "" 2>/dev/null || { echo "[hook] no working python: $(basename "$0") skipped" >&2; exit 0; }
 INPUT=$(cat)
 
-TOOL_NAME=$(echo "$INPUT" | python3 -c "import sys,json; print(json.load(sys.stdin).get('tool_name',''))" 2>/dev/null || echo "")
+TOOL_NAME=$(echo "$INPUT" | "$PY" -c "import sys,json; print(json.load(sys.stdin).get('tool_name',''))" 2>/dev/null || echo "")
 
 case "$TOOL_NAME" in
   Write|Edit)
-    FILE_PATH=$(echo "$INPUT" | python3 -c "import sys,json; d=json.load(sys.stdin); i=d.get('tool_input',{}); print(i.get('file_path', i.get('path','')))" 2>/dev/null || echo "")
+    FILE_PATH=$(echo "$INPUT" | "$PY" -c "import sys,json; d=json.load(sys.stdin); i=d.get('tool_input',{}); print(i.get('file_path', i.get('path','')))" 2>/dev/null || echo "")
     [[ "$FILE_PATH" == *"/_posts/"*.md ]] || exit 0
     ;;
   Bash)
-    CMD=$(echo "$INPUT" | python3 -c "import sys,json; print(json.load(sys.stdin).get('tool_input',{}).get('command',''))" 2>/dev/null || echo "")
+    CMD=$(echo "$INPUT" | "$PY" -c "import sys,json; print(json.load(sys.stdin).get('tool_input',{}).get('command',''))" 2>/dev/null || echo "")
     if ! echo "$CMD" | grep -qE '_posts|git[[:space:]]+(mv|commit|push|rm)'; then
       exit 0
     fi
@@ -35,12 +39,12 @@ REPO_ROOT=$(git rev-parse --show-toplevel 2>/dev/null || echo "")
 [[ -n "$REPO_ROOT" ]] || exit 0
 [[ -d "$REPO_ROOT/_posts" ]] || exit 0
 
-python3 "$REPO_ROOT/.claude/hooks/link_graph.py" "$REPO_ROOT"
+"$PY" "$REPO_ROOT/.claude/hooks/link_graph.py" "$REPO_ROOT"
 
 # Taxonomy conformance — an undeclared cluster or category, or a hub tab that has
 # drifted from _data/taxonomy.yml. Reported alongside the graph because both are
 # repo-level structure rather than per-post content.
-TAX=$(python3 "$REPO_ROOT/.claude/hooks/taxonomy_validation.py" --report "$REPO_ROOT" 2>/dev/null || true)
+TAX=$("$PY" "$REPO_ROOT/.claude/hooks/taxonomy_validation.py" --report "$REPO_ROOT" 2>/dev/null || true)
 TAX_ERRORS=$(printf '%s\n' "$TAX" | grep '^\[ERROR' || true)
 if [[ -n "$TAX_ERRORS" ]]; then
   echo "분류 체계 ERROR — _data/taxonomy.yml 과 어긋납니다:" >&2
@@ -53,7 +57,7 @@ fi
 # --report exits 1 when it finds an ERROR. Under `set -o pipefail` that non-zero
 # would become the status of a `... | grep` pipeline and invert the test, so the
 # report is captured first and matched separately.
-REPORT=$(python3 "$REPO_ROOT/.claude/hooks/link_graph.py" --report 2>/dev/null || true)
+REPORT=$("$PY" "$REPO_ROOT/.claude/hooks/link_graph.py" --report 2>/dev/null || true)
 ERROR_LINES=$(printf '%s\n' "$REPORT" | grep '^\[ERROR' || true)
 
 if [[ -n "$ERROR_LINES" ]]; then

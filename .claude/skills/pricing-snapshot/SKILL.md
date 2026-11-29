@@ -16,10 +16,13 @@ description: 매주 월요일 LLM API 가격 스냅샷을 _data/pricing_history/
 
 공식 가격 페이지에서만 수집한다 (집계 사이트는 교차 검증용):
 
-- OpenAI: platform.openai.com/docs/pricing
-- Anthropic: docs.anthropic.com (pricing)
-- Google: ai.google.dev/pricing (Gemini)
-- 기타 대상은 `SOURCES.md` 참조 (Mistral, DeepSeek, xAI 등)
+- OpenAI: https://developers.openai.com/api/docs/pricing
+- Anthropic: https://platform.claude.com/docs/en/about-claude/pricing
+- Google: https://aistudio.google.com/docs/pricing (Gemini)
+- DeepSeek: https://api-docs.deepseek.com/quick_start/pricing
+- Mistral: https://docs.mistral.ai/inference/pricing
+- xAI: https://docs.x.ai/docs/models
+- 위 주소는 2026-11-23 스냅샷의 `source_url`과 같다. 옛 주소(platform.openai.com, docs.anthropic.com, ai.google.dev)는 리다이렉트된다. 그 밖의 대상은 `SOURCES.md`
 
 모델별 필수 기록 항목: `input_per_1m`, `output_per_1m`, `cache_read_per_1m`(있으면), `context_window`, `source_url`, `retrieved_at`(ISO 8601).
 공식 가격 페이지에 명시된 경우 함께 분리해 적는 선택 구조화 항목(복합 요금 계산용, 과거 스냅샷 소급 수정 금지):

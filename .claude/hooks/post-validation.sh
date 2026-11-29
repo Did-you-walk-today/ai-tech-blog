@@ -5,9 +5,13 @@
 set -uo pipefail
 
 # Read tool input from stdin
+# python3 or python, whichever actually runs (the Windows Store alias can exist and fail). Without one the hook
+# would skip every check silently, so say so on stderr.
+PY=python3; python3 -c "" 2>/dev/null || PY=python
+"$PY" -c "" 2>/dev/null || { echo "[hook] no working python: $(basename "$0") skipped" >&2; exit 0; }
 INPUT=$(cat)
-TOOL_NAME=$(echo "$INPUT" | python3 -c "import sys,json; d=json.load(sys.stdin); print(d.get('tool_name',''))" 2>/dev/null || echo "")
-FILE_PATH=$(echo "$INPUT" | python3 -c "import sys,json; d=json.load(sys.stdin); inp=d.get('tool_input',{}); print(inp.get('file_path', inp.get('path','')))" 2>/dev/null || echo "")
+TOOL_NAME=$(echo "$INPUT" | "$PY" -c "import sys,json; d=json.load(sys.stdin); print(d.get('tool_name',''))" 2>/dev/null || echo "")
+FILE_PATH=$(echo "$INPUT" | "$PY" -c "import sys,json; d=json.load(sys.stdin); inp=d.get('tool_input',{}); print(inp.get('file_path', inp.get('path','')))" 2>/dev/null || echo "")
 
 # Only apply to _posts/ or _drafts/ markdown files
 if [[ "$FILE_PATH" != *"/_posts/"* ]] && [[ "$FILE_PATH" != *"/_drafts/"* ]]; then
@@ -29,7 +33,6 @@ WARNINGS=()
 TITLE=$(grep -m1 '^title:' "$FILE_PATH" 2>/dev/null | sed 's/^title:[[:space:]]*//' | tr -d '"' || echo "")
 DESCRIPTION=$(grep -m1 '^description:' "$FILE_PATH" 2>/dev/null | sed 's/^description:[[:space:]]*//' | tr -d '"' || echo "")
 DATA_UPDATED=$(grep -m1 '^data_updated:' "$FILE_PATH" 2>/dev/null | sed 's/^data_updated:[[:space:]]*//' || echo "")
-FORMAT_TYPE=$(grep -m1 '^format_type:' "$FILE_PATH" 2>/dev/null | sed 's/^format_type:[[:space:]]*//' || echo "")
 
 # ==========================================================
 # SECTION A: SEO / Front Matter Rules
@@ -43,9 +46,11 @@ if [[ -n "$TITLE" ]]; then
   fi
 fi
 
-# --- Rule A2: Title must contain "2026" ---
-if [[ -n "$TITLE" ]] && [[ "$TITLE" != *"2026"* ]]; then
-  ERRORS+=("TITLE MISSING YEAR: '2026' must appear in title — \"${TITLE}\"")
+# --- Rule A2: Title must contain the year of the post's date (2026 for 2026 posts) ---
+POST_YEAR=$(grep -m1 '^date:' "$FILE_PATH" 2>/dev/null | grep -oE '[0-9]{4}' | head -1)
+[[ -z "$POST_YEAR" ]] && POST_YEAR=$(date +%Y)
+if [[ -n "$TITLE" ]] && [[ "$TITLE" != *"$POST_YEAR"* ]]; then
+  ERRORS+=("TITLE MISSING YEAR: '${POST_YEAR}' (the year of date:) must appear in title — \"${TITLE}\"")
 fi
 
 # --- Rule A3: Meta description length (140-165 chars) ---
@@ -65,7 +70,7 @@ if (( HAS_TABLE == 0 )); then
 fi
 
 # --- Rule A5: Word count >= 600 (excluding code/data blocks) ---
-WORD_COUNT=$(python3 - "$FILE_PATH" <<'PYEOF' 2>/dev/null || echo 0
+WORD_COUNT=$("$PY" - "$FILE_PATH" <<'PYEOF' 2>/dev/null || echo 0
 import re, sys
 try:
     content = open(sys.argv[1], encoding='utf-8').read()
@@ -121,7 +126,7 @@ fi
 # SECTION B: Content Quality Rules (Python)
 # ==========================================================
 
-PY_RESULTS=$(python3 - "$FILE_PATH" <<'PYEOF' 2>/dev/null || echo ""
+PY_RESULTS=$("$PY" - "$FILE_PATH" <<'PYEOF' 2>/dev/null || echo ""
 import re, sys
 
 try:
@@ -262,7 +267,7 @@ done <<< "$PY_RESULTS"
 
 HOOK_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 if [[ -f "$HOOK_DIR/image_validation.py" ]]; then
-  IMG_RESULTS=$(python3 "$HOOK_DIR/image_validation.py" "$FILE_PATH" 2>/dev/null || echo "")
+  IMG_RESULTS=$("$PY" "$HOOK_DIR/image_validation.py" "$FILE_PATH" 2>/dev/null || echo "")
   while IFS= read -r line; do
     [[ -z "$line" ]] && continue
     if [[ "$line" == ERROR:* ]]; then
@@ -281,7 +286,7 @@ fi
 # predates its data file and its source links.
 
 if [[ -f "$HOOK_DIR/geo_validation.py" ]]; then
-  GEO_RESULTS=$(python3 "$HOOK_DIR/geo_validation.py" "$FILE_PATH" 2>/dev/null || echo "")
+  GEO_RESULTS=$("$PY" "$HOOK_DIR/geo_validation.py" "$FILE_PATH" 2>/dev/null || echo "")
   while IFS= read -r line; do
     [[ -z "$line" ]] && continue
     if [[ "$line" == ERROR:* ]]; then

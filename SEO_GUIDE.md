@@ -7,7 +7,7 @@ Machine-readable SEO enforcement guide. All rules are checked in Phase 4 validat
 ## Section 1 — Title Rules
 
 - Maximum 60 characters (hard limit)
-- Must include year: "2026"
+- Must include the year of the post's `date` ("2026" for 2026 posts)
 - Primary keyword must appear in first 5 words
 - Prefer numbers, comparison words, or power words: "Best", "vs", "Complete", "Guide", "2026"
 
