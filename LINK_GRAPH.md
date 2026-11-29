@@ -2,7 +2,7 @@
 
 포스트끼리 어떻게 엮여 있는지를 보여주는 색인. **이 문서는 자동 생성됩니다.**
 
-- **최종 갱신**: 2026-11-26 (자동)
+- **최종 갱신**: 2026-11-29 (자동)
 - **소스**: `_posts/*.md` 본문의 `](/posts/<slug>/)` 링크
 - **생성**: `python3 .claude/hooks/link_graph.py "$(git rev-parse --show-toplevel)"`
 - **점검만**: `python3 .claude/hooks/link_graph.py --report`
@@ -22,33 +22,34 @@ noindex 글은 인바운드를 잃는 것이 정상이라 고아로 세지 않�
 <!-- AUTO:GRAPH-TABLE-START -->
 | # | 슬러그 | 클러스터 | 인 | 아웃 | 상태 | 메모 |
 |---|---|---|---|---|---|---|
-| 1 | llm-price-changes-2026 | LLM | 2 | 4 | ok |  |
-| 2 | rtx-gpu-unlock-local-llm-2026 | LLM | 0 | 3 | **고아** |  |
-| 3 | solo-developer-window-2026 | DEVTOOLS | 1 | 5 | ok |  |
-| 4 | agentic-ai-timing-2026 | LLM | 0 | 4 | **고아** |  |
-| 5 | china-ai-catch-up-2026 | LLM | 1 | 4 | ok |  |
-| 6 | llm-cost-per-task-2026 | LLM | 1 | 4 | ok |  |
-| 7 | claude-code-plugins-mcp-2026 | DEVTOOLS | 1 | 3 | ok |  |
-| 8 | 6g-agi-convergence-2026 | AI_INFRA | 1 | 4 | ok |  |
-| 9 | llm-price-war-balance-sheet-2026 | LLM | 2 | 3 | ok |  |
-| 10 | ai-agent-payments-crawl-toll-2026 | AEO | 1 | 5 | ok |  |
-| 11 | ai-crawler-traffic-2026 | AEO | 4 | 3 | ok |  |
-| 12 | ai-content-quality-gates-2026 | DEVTOOLS | 3 | 3 | ok |  |
-| 13 | china-ai-coding-plans-2026 | LLM | 2 | 4 | ok |  |
-| 14 | llm-cache-pricing-2026 | LLM | 7 | 7 | ok |  |
-| 15 | best-ai-coding-tools-2026 | DEVTOOLS | 2 | 2 | ok |  |
-| 16 | best-llm-2026 | LLM | 8 | 7 | ok |  |
-| 17 | llm-subscription-guide-2026 | LLM | 4 | 2 | ok |  |
-| 18 | ai-overviews-seo-2026 | AEO | 1 | 5 | noindex |  |
-| 19 | ai-crawler-ecosystem-2026 | AEO | 8 | 6 | ok |  |
-| 20 | llm-api-pricing-2026 | LLM | 25 | 8 | ok |  |
-| 21 | chatgpt-ads-2026-aeo-reddit-citations | AEO | 6 | 2 | ok |  |
-| 22 | gigo-prompts-2026-why-vague-prompts-fail | PROMPTS | 2 | 2 | ok |  |
-| 23 | helpful-content-system-2026 | AI_CONTENT_POLICY | 3 | 2 | ok |  |
-| 24 | synthid-c2pa-explained-2026 | AI_CONTENT_POLICY | 1 | 2 | ok |  |
-| 25 | eeat-ai-content-2026 | AI_CONTENT_POLICY | 6 | 2 | ok |  |
-| 26 | youtube-ai-monetization-2026 | AI_CONTENT_POLICY | 2 | 2 | noindex |  |
-| 27 | google-ai-content-penalties-2026 | AI_CONTENT_POLICY | 6 | 2 | ok |  |
+| 1 | frontier-llm-price-cuts-2026 | LLM | 0 | 5 | **고아** |  |
+| 2 | llm-price-changes-2026 | LLM | 3 | 4 | ok |  |
+| 3 | rtx-gpu-unlock-local-llm-2026 | LLM | 0 | 3 | **고아** |  |
+| 4 | solo-developer-window-2026 | DEVTOOLS | 1 | 5 | ok |  |
+| 5 | agentic-ai-timing-2026 | LLM | 0 | 4 | **고아** |  |
+| 6 | china-ai-catch-up-2026 | LLM | 1 | 4 | ok |  |
+| 7 | llm-cost-per-task-2026 | LLM | 2 | 4 | ok |  |
+| 8 | claude-code-plugins-mcp-2026 | DEVTOOLS | 1 | 3 | ok |  |
+| 9 | 6g-agi-convergence-2026 | AI_INFRA | 1 | 4 | ok |  |
+| 10 | llm-price-war-balance-sheet-2026 | LLM | 3 | 3 | ok |  |
+| 11 | ai-agent-payments-crawl-toll-2026 | AEO | 1 | 5 | ok |  |
+| 12 | ai-crawler-traffic-2026 | AEO | 4 | 3 | ok |  |
+| 13 | ai-content-quality-gates-2026 | DEVTOOLS | 3 | 3 | ok |  |
+| 14 | china-ai-coding-plans-2026 | LLM | 2 | 4 | ok |  |
+| 15 | llm-cache-pricing-2026 | LLM | 7 | 7 | ok |  |
+| 16 | best-ai-coding-tools-2026 | DEVTOOLS | 2 | 2 | ok |  |
+| 17 | best-llm-2026 | LLM | 8 | 7 | ok |  |
+| 18 | llm-subscription-guide-2026 | LLM | 4 | 2 | ok |  |
+| 19 | ai-overviews-seo-2026 | AEO | 1 | 5 | noindex |  |
+| 20 | ai-crawler-ecosystem-2026 | AEO | 8 | 6 | ok |  |
+| 21 | llm-api-pricing-2026 | LLM | 27 | 8 | ok |  |
+| 22 | chatgpt-ads-2026-aeo-reddit-citations | AEO | 6 | 2 | ok |  |
+| 23 | gigo-prompts-2026-why-vague-prompts-fail | PROMPTS | 2 | 2 | ok |  |
+| 24 | helpful-content-system-2026 | AI_CONTENT_POLICY | 3 | 2 | ok |  |
+| 25 | synthid-c2pa-explained-2026 | AI_CONTENT_POLICY | 1 | 2 | ok |  |
+| 26 | eeat-ai-content-2026 | AI_CONTENT_POLICY | 6 | 2 | ok |  |
+| 27 | youtube-ai-monetization-2026 | AI_CONTENT_POLICY | 2 | 2 | noindex |  |
+| 28 | google-ai-content-penalties-2026 | AI_CONTENT_POLICY | 6 | 2 | ok |  |
 <!-- AUTO:GRAPH-TABLE-END -->
 
 ---
@@ -62,6 +63,7 @@ noindex 글은 인바운드를 잃는 것이 정상이라 고아로 세지 않�
 | WARN | NOINDEX<- | eeat-ai-content-2026 | links to noindex page /posts/youtube-ai-monetization-2026/ ('YouTube AI Monetization 2026: What Is Inauthentic Content') |
 | WARN | NOINDEX<- | google-ai-content-penalties-2026 | links to noindex page /posts/youtube-ai-monetization-2026/ ('YouTube AI monetization and inauthentic-content rules') |
 | WARN | ORPHAN | agentic-ai-timing-2026 | no inbound internal link |
+| WARN | ORPHAN | frontier-llm-price-cuts-2026 | no inbound internal link |
 | WARN | ORPHAN | rtx-gpu-unlock-local-llm-2026 | no inbound internal link |
 <!-- AUTO:GRAPH-FINDINGS-END -->
 
@@ -78,12 +80,19 @@ noindex 글은 인바운드를 잃는 것이 정상이라 고아로 세지 않�
 
 <!-- AUTO:GRAPH-EDGES-START -->
 
+### frontier-llm-price-cuts-2026
+
+Frontier LLM Price Cuts 2026: Why Both Labs Chose $8/$40
+
+_인바운드 없음 — 이 글로 들어오는 내부 링크가 하나도 없습니다._
+
 ### llm-price-changes-2026
 
 LLM Price Changes 2026: 18 Weekly Snapshots, One Pattern
 
 | 걸린 글 | 앵커 텍스트 |
 |---|---|
+| frontier-llm-price-cuts-2026 | November 23 analysis of 18 weekly snapshots |
 | llm-api-pricing-2026 | LLM Price Changes 2026 |
 | llm-api-pricing-2026 | LLM Price Changes 2026: 18 Weekly Snapshots, One Pattern |
 
@@ -121,6 +130,7 @@ LLM Cost per Task 2026: When a Pricier Model Is Cheaper
 
 | 걸린 글 | 앵커 텍스트 |
 |---|---|
+| frontier-llm-price-cuts-2026 | cost-per-task analysis |
 | llm-api-pricing-2026 | cost-per-task benchmarking |
 
 ### claude-code-plugins-mcp-2026
@@ -145,6 +155,7 @@ LLM Price War 2026: Who Is Paying for Your Discount
 
 | 걸린 글 | 앵커 텍스트 |
 |---|---|
+| frontier-llm-price-cuts-2026 | the LLM price war balance sheet |
 | llm-cost-per-task-2026 | 2026 LLM price war balance sheet |
 | llm-price-changes-2026 | LLM Price War 2026 |
 
@@ -278,6 +289,8 @@ LLM API Pricing 2026: Full Comparison Table (Weekly)
 | china-ai-catch-up-2026 | LLM API Pricing 2026 |
 | china-ai-catch-up-2026 | weekly pricing table |
 | china-ai-coding-plans-2026 | LLM API Pricing 2026 |
+| frontier-llm-price-cuts-2026 | LLM API pricing table |
+| frontier-llm-price-cuts-2026 | weekly LLM API pricing table |
 | llm-cache-pricing-2026 | LLM API Pricing 2026: Full Comparison Table (Weekly) |
 | llm-cache-pricing-2026 | pricing table |
 | llm-cache-pricing-2026 | splitting between rising flagship prices and deflating everything else |

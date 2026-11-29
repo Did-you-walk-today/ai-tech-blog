@@ -1,0 +1,76 @@
+{
+  "schema_version": "1.0",
+  "slug": "frontier-llm-price-cuts-2026",
+  "title": "Frontier LLM Price Cuts 2026: Why Both Labs Chose $8/$40",
+  "description": "Anthropic and OpenAI cut flagship API prices to the same $8/$40 eight days apart, while Google doubles Gemini 4 Carbon on Dec 1. Why the list prices converged.",
+  "data_updated": "2026-11-26",
+  "source_post": "https://www.jsonhouse.com/posts/frontier-llm-price-cuts-2026/",
+  "category": "ai-models-intelligence",
+  "cluster": "CLUSTER_LLM",
+  "format": "A",
+  "attribution": {
+    "source": "Json House",
+    "source_url": "https://www.jsonhouse.com/posts/frontier-llm-price-cuts-2026/",
+    "dataset_url": "https://www.jsonhouse.com/data/frontier-llm-price-cuts-2026.json",
+    "citation": "Json House, \"Frontier LLM Price Cuts 2026: Why Both Labs Chose $8/$40\", jsonhouse.com (2026-11-26)",
+    "attribution_required": true,
+    "terms_url": "https://www.jsonhouse.com/data-policy/"
+  },
+  "key_facts": [
+    { "fact": "Claude Fable 5.2, announced 2026-11-09, lists at $8 input / $40 output per 1M tokens, down from $10 / $50 for Fable 5.1", "source": "Anthropic, Claude Fable product page, read 2026-11-26", "category": "data" },
+    { "fact": "GPT-6.2 Astra lists at $8 input / $40 output / $0.40 cached input per 1M tokens; OpenAI says input and output are 20% below GPT-6 Astra with a 60% cached-input discount", "source": "OpenAI, Introducing GPT-6.2 Astra and Sol, read 2026-11-26", "category": "data" },
+    { "fact": "Claude Fable 5.1 and GPT-6 Astra both first appeared in the 2026-09-07 jsonhouse snapshot at an identical $10 / $50", "source": "jsonhouse original measurement, weekly pricing snapshots, 2026-09-07", "category": "data" },
+    { "fact": "Claude Fable 5.1 and GPT-6 Astra were still listed at $10 / $50 on 2026-11-23; the 20% cut applies only to the new model IDs", "source": "jsonhouse original measurement, weekly pricing snapshot, 2026-11-23", "category": "data" },
+    { "fact": "Gemini 4 Carbon and Gemini 4 Argon are $2 / $10 per 1M tokens through 2026-11-30 and $4 / $20 from 2026-12-01", "source": "Google, Gemini API pricing page, read 2026-11-26", "category": "data" },
+    { "fact": "Gemini 4 Neon, announced 2026-11-18, lists at $3 / $15 per 1M tokens; Google says it costs 32% less per task than Gemini 4 Carbon on the Artificial Analysis Intelligence Index (vendor-reported)", "source": "Google, Introducing Gemini 4 Neon, read 2026-11-26", "category": "data" },
+    { "fact": "On a hypothetical turn of 100K cached, 5K fresh input and 2K output tokens, Claude Fable 5.2 costs $0.140 and GPT-6.2 Astra $0.160 at list price, cache writes excluded", "source": "jsonhouse derived calculation on vendor list prices, 2026-11-26", "category": "data" },
+    { "fact": "Neither Anthropic nor OpenAI stated a reason for the November 2026 flagship price cuts", "source": "Anthropic Fable 5.2 announcement; OpenAI GPT-6.2 announcement, read 2026-11-26", "category": "policy" },
+    { "fact": "OpenAI reports GPT-6.2 Astra scores 6.2 points above GPT-6 Astra on its internal GDPval v2 benchmark while using 22% fewer output tokens (vendor-reported)", "source": "OpenAI, Introducing GPT-6.2 Astra and Sol, read 2026-11-26", "category": "data" }
+  ],
+  "field_provenance": {
+    "comparison_data.entries[].input_per_1m": "vendor",
+    "comparison_data.entries[].output_per_1m": "vendor",
+    "comparison_data.entries[].cache_read_per_1m": "vendor",
+    "comparison_data.entries[].first_listed": "measured by jsonhouse (weekly snapshots) unless the entry cites a vendor announcement date",
+    "comparison_data.entries[].change_vs_predecessor": "jsonhouse derived",
+    "numerical_data.metrics[]": "jsonhouse derived (arithmetic on vendor list prices for a hypothetical workload)"
+  },
+  "comparison_data": {
+    "dimensions": ["vendor", "model", "first_listed", "input_per_1m", "output_per_1m", "cache_read_per_1m", "change_vs_predecessor"],
+    "unit": "USD per 1M tokens, standard tier",
+    "entries": [
+      { "vendor": "Anthropic", "model": "claude-fable-5-2", "first_listed": "2026-11-09 (vendor announcement)", "input_per_1m": 8.0, "output_per_1m": 40.0, "cache_read_per_1m": 0.2, "change_vs_predecessor": "-20% input, output and cache read vs claude-fable-5-1" },
+      { "vendor": "Anthropic", "model": "claude-fable-5-1", "first_listed": "2026-09-07", "input_per_1m": 10.0, "output_per_1m": 50.0, "cache_read_per_1m": 0.25, "change_vs_predecessor": "still listed at this price on 2026-11-23" },
+      { "vendor": "OpenAI", "model": "gpt-6.2-astra", "first_listed": "2026-11-23 (absent 2026-11-17; press dates launch 2026-11-17)", "input_per_1m": 8.0, "output_per_1m": 40.0, "cache_read_per_1m": 0.4, "change_vs_predecessor": "-20% input and output, -60% cache read vs gpt-6-astra" },
+      { "vendor": "OpenAI", "model": "gpt-6-astra", "first_listed": "2026-09-07", "input_per_1m": 10.0, "output_per_1m": 50.0, "cache_read_per_1m": 1.0, "change_vs_predecessor": "still listed at this price on 2026-11-23" },
+      { "vendor": "Google", "model": "gemini-4-carbon", "first_listed": "2026-11-17", "input_per_1m": 2.0, "output_per_1m": 10.0, "cache_read_per_1m": 0.1, "change_vs_predecessor": "scheduled +100% to $4 / $20 / $0.20 on 2026-12-01" },
+      { "vendor": "Google", "model": "gemini-4-argon", "first_listed": "2026-10-14", "input_per_1m": 2.0, "output_per_1m": 10.0, "cache_read_per_1m": 0.1, "change_vs_predecessor": "scheduled +100% to $4 / $20 / $0.20 on 2026-12-01" },
+      { "vendor": "Google", "model": "gemini-4-neon", "first_listed": "2026-11-18 (vendor announcement)", "input_per_1m": 3.0, "output_per_1m": 15.0, "cache_read_per_1m": 0.15, "change_vs_predecessor": "new tier, no dated change shown" }
+    ]
+  },
+  "numerical_data": {
+    "description": "Cost of one hypothetical agent turn: 100K cached input, 5K fresh input, 2K output tokens. List prices, cache writes excluded.",
+    "metrics": [
+      { "model": "claude-fable-5-1", "cost_per_turn_usd": 0.175 },
+      { "model": "claude-fable-5-2", "cost_per_turn_usd": 0.14 },
+      { "model": "gpt-6-astra", "cost_per_turn_usd": 0.25 },
+      { "model": "gpt-6.2-astra", "cost_per_turn_usd": 0.16 },
+      { "model": "gemini-4-carbon (from 2026-12-01)", "cost_per_turn_usd": 0.08 },
+      { "model": "gemini-4-neon", "cost_per_turn_usd": 0.06 }
+    ]
+  },
+  "faq_summary": [
+    { "q": "How much do Claude Fable 5.2 and GPT-6.2 Astra cost in 2026?", "a": "Both list at $8 per million input tokens and $40 per million output tokens. Cache reads are $0.20 for Fable 5.2 and $0.40 for GPT-6.2 Astra." },
+    { "q": "Why did Anthropic and OpenAI cut flagship prices by 20% in November 2026?", "a": "Neither company gave a reason. Our reading is price matching: both flagships launched at $10/$50 in the same September week and moved to $8/$40 eight days apart." },
+    { "q": "Is Gemini 4 getting more expensive in December 2026?", "a": "Gemini 4 Carbon and Argon go from $2/$10 to $4/$20 on December 1, 2026. Neon and Hydrogen show no dated change." },
+    { "q": "Did the old Claude Fable 5.1 and GPT-6 Astra get cheaper too?", "a": "No. Both were still listed at $10/$50 on November 23, 2026." }
+  ],
+  "primary_sources": [
+    { "title": "Claude Fable 5.2", "url": "https://www.anthropic.com/claude/fable", "publisher": "Anthropic" },
+    { "title": "Claude Fable and Mythos 5.2", "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2", "publisher": "Anthropic" },
+    { "title": "Introducing GPT-6.2 Astra and Sol", "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol", "publisher": "OpenAI" },
+    { "title": "Introducing Gemini 4 Neon", "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/", "publisher": "Google" },
+    { "title": "Gemini API pricing", "url": "https://aistudio.google.com/docs/pricing", "publisher": "Google" },
+    { "title": "Claude API pricing", "url": "https://platform.claude.com/docs/en/about-claude/pricing", "publisher": "Anthropic" }
+  ]
+}
