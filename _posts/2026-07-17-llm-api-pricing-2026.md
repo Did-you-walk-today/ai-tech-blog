@@ -224,7 +224,7 @@ The same collection repeated September's frontier pattern at the top of Anthropi
 
 November 17 was flat on every carried row, and its two arrivals show Google setting the introductory clock model by model. Gemini 4 Carbon ships on Argon's December 1 doubling; Gemini 4 Hydrogen, cheaper and with a free tier, shows no schedule. Today the two are $0.50 apart on input. From December 1, as published, the gap is $2.50, because Carbon doubles and Hydrogen does not.
 
-November 23 repeated the frontier pattern at OpenAI. GPT-6.2-astra costs 20% less than GPT-6-astra on input and output and 60% less on cache read, and GPT-6-astra's price did not move. GPT-6.2-sol arrived on GPT-6.1-sol's figures to the cent. Gemini 4 Neon added a fourth Gemini 4 price point, at $3.00 / $15.00, between Argon's introductory rate and its December 1 rate.
+November 23 repeated the frontier pattern at OpenAI. GPT-6.2-astra costs 20% less than GPT-6-astra on input and output and 60% less on cache read, and GPT-6-astra's price did not move. GPT-6.2-sol arrived on GPT-6.1-sol's figures to the cent. Gemini 4 Neon added a fourth Gemini 4 price point, at $3.00 / $15.00, between Argon's introductory rate and its December 1 rate. With GPT-6.2-astra, OpenAI's flagship now lists at exactly Claude Fable 5.2's $8.00 / $40.00; [Frontier LLM Price Cuts 2026](/posts/frontier-llm-price-cuts-2026/) looks at why, and at where the two still differ.
 
 What is newly in question is the assumption underneath the rest of the table: that the commodity tier moves in one direction, and that a falling number means the same product got cheaper.
 

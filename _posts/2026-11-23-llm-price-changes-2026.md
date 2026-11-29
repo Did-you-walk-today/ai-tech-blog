@@ -132,6 +132,8 @@ The vendors do not explain this choice, so what follows is our reading of it, no
 
 The second reason is that a new ID resets what the price is anchored to. GPT-6-sol launched at half of GPT-5.6-sol, but GPT-5.6-sol kept its own price, so the page shows a cheap new model rather than a cheaper old one. That leaves room to cut the old model later, or to retire it, without either looking like a retreat.
 
+The two November successors at the top of the market also landed on the same number. Claude Fable 5.2 and GPT-6.2-astra both list at $8.00 / $40.00, and we look at why the flagship prices converged in [Frontier LLM Price Cuts 2026](/posts/frontier-llm-price-cuts-2026/).
+
 The third reason is visible in the cache column. Ten of the 19 successors launched with a cheaper cache read, more than cut their input price. GPT-6.1-sol and Claude Fable 5.1 changed nothing else. A cut that sits only in the cache read benefits agent workloads that resend the same context, and is invisible on a list-price comparison. We worked through what that does to effective cost in [LLM Cache Pricing 2026](/posts/llm-cache-pricing-2026/).
 
 The increases follow a different logic, and they came only from DeepSeek and Mistral. DeepSeek's August rise more than doubled output prices on both models. It was then partly undone the way the others cut: a new ID, `deepseek-flash`, at a lower price, with the old ID retired.

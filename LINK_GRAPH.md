@@ -22,8 +22,8 @@ noindex 글은 인바운드를 잃는 것이 정상이라 고아로 세지 않�
 <!-- AUTO:GRAPH-TABLE-START -->
 | # | 슬러그 | 클러스터 | 인 | 아웃 | 상태 | 메모 |
 |---|---|---|---|---|---|---|
-| 1 | frontier-llm-price-cuts-2026 | LLM | 0 | 5 | **고아** |  |
-| 2 | llm-price-changes-2026 | LLM | 3 | 4 | ok |  |
+| 1 | frontier-llm-price-cuts-2026 | LLM | 2 | 5 | ok |  |
+| 2 | llm-price-changes-2026 | LLM | 3 | 5 | ok |  |
 | 3 | rtx-gpu-unlock-local-llm-2026 | LLM | 0 | 3 | **고아** |  |
 | 4 | solo-developer-window-2026 | DEVTOOLS | 1 | 5 | ok |  |
 | 5 | agentic-ai-timing-2026 | LLM | 0 | 4 | **고아** |  |
@@ -42,7 +42,7 @@ noindex 글은 인바운드를 잃는 것이 정상이라 고아로 세지 않�
 | 18 | llm-subscription-guide-2026 | LLM | 4 | 2 | ok |  |
 | 19 | ai-overviews-seo-2026 | AEO | 1 | 5 | noindex |  |
 | 20 | ai-crawler-ecosystem-2026 | AEO | 8 | 6 | ok |  |
-| 21 | llm-api-pricing-2026 | LLM | 27 | 8 | ok |  |
+| 21 | llm-api-pricing-2026 | LLM | 27 | 9 | ok |  |
 | 22 | chatgpt-ads-2026-aeo-reddit-citations | AEO | 6 | 2 | ok |  |
 | 23 | gigo-prompts-2026-why-vague-prompts-fail | PROMPTS | 2 | 2 | ok |  |
 | 24 | helpful-content-system-2026 | AI_CONTENT_POLICY | 3 | 2 | ok |  |
@@ -63,7 +63,6 @@ noindex 글은 인바운드를 잃는 것이 정상이라 고아로 세지 않�
 | WARN | NOINDEX<- | eeat-ai-content-2026 | links to noindex page /posts/youtube-ai-monetization-2026/ ('YouTube AI Monetization 2026: What Is Inauthentic Content') |
 | WARN | NOINDEX<- | google-ai-content-penalties-2026 | links to noindex page /posts/youtube-ai-monetization-2026/ ('YouTube AI monetization and inauthentic-content rules') |
 | WARN | ORPHAN | agentic-ai-timing-2026 | no inbound internal link |
-| WARN | ORPHAN | frontier-llm-price-cuts-2026 | no inbound internal link |
 | WARN | ORPHAN | rtx-gpu-unlock-local-llm-2026 | no inbound internal link |
 <!-- AUTO:GRAPH-FINDINGS-END -->
 
@@ -84,7 +83,10 @@ noindex 글은 인바운드를 잃는 것이 정상이라 고아로 세지 않�
 
 Frontier LLM Price Cuts 2026: Why Both Labs Chose $8/$40
 
-_인바운드 없음 — 이 글로 들어오는 내부 링크가 하나도 없습니다._
+| 걸린 글 | 앵커 텍스트 |
+|---|---|
+| llm-api-pricing-2026 | Frontier LLM Price Cuts 2026 |
+| llm-price-changes-2026 | Frontier LLM Price Cuts 2026 |
 
 ### llm-price-changes-2026
 
