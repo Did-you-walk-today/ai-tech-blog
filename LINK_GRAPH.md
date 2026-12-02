@@ -2,7 +2,7 @@
 
 포스트끼리 어떻게 엮여 있는지를 보여주는 색인. **이 문서는 자동 생성됩니다.**
 
-- **최종 갱신**: 2026-11-29 (자동)
+- **최종 갱신**: 2026-12-02 (자동)
 - **소스**: `_posts/*.md` 본문의 `](/posts/<slug>/)` 링크
 - **생성**: `python3 .claude/hooks/link_graph.py "$(git rev-parse --show-toplevel)"`
 - **점검만**: `python3 .claude/hooks/link_graph.py --report`
@@ -22,34 +22,35 @@ noindex 글은 인바운드를 잃는 것이 정상이라 고아로 세지 않�
 <!-- AUTO:GRAPH-TABLE-START -->
 | # | 슬러그 | 클러스터 | 인 | 아웃 | 상태 | 메모 |
 |---|---|---|---|---|---|---|
-| 1 | frontier-llm-price-cuts-2026 | LLM | 2 | 5 | ok |  |
-| 2 | llm-price-changes-2026 | LLM | 3 | 5 | ok |  |
-| 3 | rtx-gpu-unlock-local-llm-2026 | LLM | 0 | 3 | **고아** |  |
-| 4 | solo-developer-window-2026 | DEVTOOLS | 1 | 5 | ok |  |
-| 5 | agentic-ai-timing-2026 | LLM | 0 | 4 | **고아** |  |
-| 6 | china-ai-catch-up-2026 | LLM | 1 | 4 | ok |  |
-| 7 | llm-cost-per-task-2026 | LLM | 2 | 4 | ok |  |
-| 8 | claude-code-plugins-mcp-2026 | DEVTOOLS | 1 | 3 | ok |  |
-| 9 | 6g-agi-convergence-2026 | AI_INFRA | 1 | 4 | ok |  |
-| 10 | llm-price-war-balance-sheet-2026 | LLM | 3 | 3 | ok |  |
-| 11 | ai-agent-payments-crawl-toll-2026 | AEO | 1 | 5 | ok |  |
-| 12 | ai-crawler-traffic-2026 | AEO | 4 | 3 | ok |  |
-| 13 | ai-content-quality-gates-2026 | DEVTOOLS | 3 | 3 | ok |  |
-| 14 | china-ai-coding-plans-2026 | LLM | 2 | 4 | ok |  |
-| 15 | llm-cache-pricing-2026 | LLM | 7 | 7 | ok |  |
-| 16 | best-ai-coding-tools-2026 | DEVTOOLS | 2 | 2 | ok |  |
-| 17 | best-llm-2026 | LLM | 8 | 7 | ok |  |
-| 18 | llm-subscription-guide-2026 | LLM | 4 | 2 | ok |  |
-| 19 | ai-overviews-seo-2026 | AEO | 1 | 5 | noindex |  |
-| 20 | ai-crawler-ecosystem-2026 | AEO | 8 | 6 | ok |  |
-| 21 | llm-api-pricing-2026 | LLM | 27 | 9 | ok |  |
-| 22 | chatgpt-ads-2026-aeo-reddit-citations | AEO | 6 | 2 | ok |  |
-| 23 | gigo-prompts-2026-why-vague-prompts-fail | PROMPTS | 2 | 2 | ok |  |
-| 24 | helpful-content-system-2026 | AI_CONTENT_POLICY | 3 | 2 | ok |  |
-| 25 | synthid-c2pa-explained-2026 | AI_CONTENT_POLICY | 1 | 2 | ok |  |
-| 26 | eeat-ai-content-2026 | AI_CONTENT_POLICY | 6 | 2 | ok |  |
-| 27 | youtube-ai-monetization-2026 | AI_CONTENT_POLICY | 2 | 2 | noindex |  |
-| 28 | google-ai-content-penalties-2026 | AI_CONTENT_POLICY | 6 | 2 | ok |  |
+| 1 | anthropic-compute-commitments-2026 | AI_INFRA | 0 | 2 | **고아** |  |
+| 2 | frontier-llm-price-cuts-2026 | LLM | 2 | 5 | ok |  |
+| 3 | llm-price-changes-2026 | LLM | 3 | 5 | ok |  |
+| 4 | rtx-gpu-unlock-local-llm-2026 | LLM | 0 | 3 | **고아** |  |
+| 5 | solo-developer-window-2026 | DEVTOOLS | 1 | 5 | ok |  |
+| 6 | agentic-ai-timing-2026 | LLM | 0 | 4 | **고아** |  |
+| 7 | china-ai-catch-up-2026 | LLM | 1 | 4 | ok |  |
+| 8 | llm-cost-per-task-2026 | LLM | 2 | 4 | ok |  |
+| 9 | claude-code-plugins-mcp-2026 | DEVTOOLS | 1 | 3 | ok |  |
+| 10 | 6g-agi-convergence-2026 | AI_INFRA | 2 | 4 | ok |  |
+| 11 | llm-price-war-balance-sheet-2026 | LLM | 4 | 3 | ok |  |
+| 12 | ai-agent-payments-crawl-toll-2026 | AEO | 1 | 5 | ok |  |
+| 13 | ai-crawler-traffic-2026 | AEO | 4 | 3 | ok |  |
+| 14 | ai-content-quality-gates-2026 | DEVTOOLS | 3 | 3 | ok |  |
+| 15 | china-ai-coding-plans-2026 | LLM | 2 | 4 | ok |  |
+| 16 | llm-cache-pricing-2026 | LLM | 7 | 7 | ok |  |
+| 17 | best-ai-coding-tools-2026 | DEVTOOLS | 2 | 2 | ok |  |
+| 18 | best-llm-2026 | LLM | 8 | 7 | ok |  |
+| 19 | llm-subscription-guide-2026 | LLM | 4 | 2 | ok |  |
+| 20 | ai-overviews-seo-2026 | AEO | 1 | 5 | noindex |  |
+| 21 | ai-crawler-ecosystem-2026 | AEO | 8 | 6 | ok |  |
+| 22 | llm-api-pricing-2026 | LLM | 27 | 9 | ok |  |
+| 23 | chatgpt-ads-2026-aeo-reddit-citations | AEO | 6 | 2 | ok |  |
+| 24 | gigo-prompts-2026-why-vague-prompts-fail | PROMPTS | 2 | 2 | ok |  |
+| 25 | helpful-content-system-2026 | AI_CONTENT_POLICY | 3 | 2 | ok |  |
+| 26 | synthid-c2pa-explained-2026 | AI_CONTENT_POLICY | 1 | 2 | ok |  |
+| 27 | eeat-ai-content-2026 | AI_CONTENT_POLICY | 6 | 2 | ok |  |
+| 28 | youtube-ai-monetization-2026 | AI_CONTENT_POLICY | 2 | 2 | noindex |  |
+| 29 | google-ai-content-penalties-2026 | AI_CONTENT_POLICY | 6 | 2 | ok |  |
 <!-- AUTO:GRAPH-TABLE-END -->
 
 ---
@@ -63,6 +64,7 @@ noindex 글은 인바운드를 잃는 것이 정상이라 고아로 세지 않�
 | WARN | NOINDEX<- | eeat-ai-content-2026 | links to noindex page /posts/youtube-ai-monetization-2026/ ('YouTube AI Monetization 2026: What Is Inauthentic Content') |
 | WARN | NOINDEX<- | google-ai-content-penalties-2026 | links to noindex page /posts/youtube-ai-monetization-2026/ ('YouTube AI monetization and inauthentic-content rules') |
 | WARN | ORPHAN | agentic-ai-timing-2026 | no inbound internal link |
+| WARN | ORPHAN | anthropic-compute-commitments-2026 | no inbound internal link |
 | WARN | ORPHAN | rtx-gpu-unlock-local-llm-2026 | no inbound internal link |
 <!-- AUTO:GRAPH-FINDINGS-END -->
 
@@ -78,6 +80,12 @@ noindex 글은 인바운드를 잃는 것이 정상이라 고아로 세지 않�
 내릴 때 어디를 고쳐야 하는지 여기서 확인합니다.
 
 <!-- AUTO:GRAPH-EDGES-START -->
+
+### anthropic-compute-commitments-2026
+
+Anthropic Compute Commitments 2026: The $900.9B S-1 Bill
+
+_인바운드 없음 — 이 글로 들어오는 내부 링크가 하나도 없습니다._
 
 ### frontier-llm-price-cuts-2026
 
@@ -149,6 +157,7 @@ Claude Code Plugins and MCP 2026: How They Differ
 
 | 걸린 글 | 앵커 텍스트 |
 |---|---|
+| anthropic-compute-commitments-2026 | 6G and AGI 2026 |
 | solo-developer-window-2026 | analysis of 6G and AGI |
 
 ### llm-price-war-balance-sheet-2026
@@ -157,6 +166,7 @@ LLM Price War 2026: Who Is Paying for Your Discount
 
 | 걸린 글 | 앵커 텍스트 |
 |---|---|
+| anthropic-compute-commitments-2026 | LLM Price War Balance Sheet 2026 |
 | frontier-llm-price-cuts-2026 | the LLM price war balance sheet |
 | llm-cost-per-task-2026 | 2026 LLM price war balance sheet |
 | llm-price-changes-2026 | LLM Price War 2026 |

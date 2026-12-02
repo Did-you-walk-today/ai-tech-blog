@@ -1,0 +1,163 @@
+{
+  "schema_version": "1.0",
+  "slug": "anthropic-compute-commitments-2026",
+  "title": "Anthropic Compute Commitments 2026: The $900.9B S-1 Bill",
+  "description": "Anthropic's IPO filing lists $900.9B in compute commitments. Half is leases on data centers not yet open, and $186.2B hinges on partners getting financing.",
+  "data_updated": "2026-12-02",
+  "source_post": "https://www.jsonhouse.com/posts/anthropic-compute-commitments-2026/",
+  "category": "ai-data-statistics",
+  "cluster": "CLUSTER_AI_INFRA",
+  "format": "D",
+  "attribution": {
+    "source": "Json House",
+    "source_url": "https://www.jsonhouse.com/posts/anthropic-compute-commitments-2026/",
+    "dataset_url": "https://www.jsonhouse.com/data/anthropic-compute-commitments-2026.json",
+    "citation": "Json House, \"Anthropic Compute Commitments 2026: The $900.9B S-1 Bill\", jsonhouse.com (2026-12-02)",
+    "attribution_required": true,
+    "terms_url": "https://www.jsonhouse.com/data-policy/"
+  },
+  "key_facts": [
+    {
+      "fact": "Anthropic's final IPO prospectus lists approximately $900.9 billion of purchase commitments and lease agreements, substantially all related to compute and infrastructure",
+      "source": "Anthropic, PBC Form 424B4 prospectus, filed 2026-11-19",
+      "category": "data"
+    },
+    {
+      "fact": "$451.2 billion of Anthropic's commitments, 50.1% of the $900.9 billion total, are leases executed but not yet commenced, expected to start between 2026 and 2028",
+      "source": "Anthropic, PBC Form 424B4 prospectus, filed 2026-11-19; share is jsonhouse derived, 2026-12-02",
+      "category": "data"
+    },
+    {
+      "fact": "About $186.2 billion of Anthropic's commitments are subject to termination rights or contingent conditions such as the counterparty's ability to secure financing, facilities or regulatory approvals",
+      "source": "Anthropic, PBC Form 424B4 prospectus, filed 2026-11-19",
+      "category": "data"
+    },
+    {
+      "fact": "Anthropic's $451.6 billion of commitments expected before 2031 equal about 1.8 times its estimated post-IPO liquidity of $251.4 billion ($146.6 billion pre-IPO liquidity plus $104.8 billion net proceeds)",
+      "source": "jsonhouse derived from Anthropic, PBC Form 424B4 prospectus, 2026-12-02",
+      "category": "data"
+    },
+    {
+      "fact": "A $34.9 billion Anthropic agreement with Lambda became terminable by either party because Lambda did not secure the facility lease by the required date; neither party had terminated it as of the prospectus date",
+      "source": "Anthropic, PBC Form 424B4 prospectus, filed 2026-11-19",
+      "category": "case_study"
+    },
+    {
+      "fact": "AMD, Broadcom, Google, Micron, Microsoft, NVIDIA and TSMC Partners agreed to buy $26.0 billion of Anthropic Class N common stock at the $83.00 IPO price in a concurrent private placement",
+      "source": "Anthropic, PBC Form 424B4 prospectus, filed 2026-11-19",
+      "category": "data"
+    },
+    {
+      "fact": "The $26.0 billion supplier private placement equals about 25% of the new equity raised alongside about $79.4 billion of primary IPO shares (956,351,354 shares at $83.00)",
+      "source": "jsonhouse derived from Anthropic, PBC Form 424B4 prospectus, 2026-12-02",
+      "category": "data"
+    },
+    {
+      "fact": "Anthropic's purchases of property and equipment were $925 million in the nine months to 2026-09-30, while partners procure the real estate, power and facilities under its Anthropic Direct model",
+      "source": "Anthropic, PBC Form 424B4 prospectus, filed 2026-11-19",
+      "category": "data"
+    },
+    {
+      "fact": "Anthropic's Class F share, held by a Founder LLC of its seven co-founders, carries 50.1% of total voting power; public investors hold one-vote Class A shares",
+      "source": "Anthropic, PBC Form 424B4 prospectus, filed 2026-11-19",
+      "category": "policy"
+    }
+  ],
+  "faq_summary": [
+    {
+      "q": "How much has Anthropic committed to spend on compute?",
+      "a": "About $900.9 billion, per its November 2026 final prospectus, with about $451.6 billion expected before the end of 2030. A further $150 billion to $175 billion of arrangements without a fixed dollar amount are excluded."
+    },
+    {
+      "q": "Can Anthropic pay for its compute commitments?",
+      "a": "Not from cash on hand alone. Post-IPO liquidity is about $251.4 billion by jsonhouse's calculation, against $451.6 billion due before 2031, a ratio of about 1.8 to 1."
+    },
+    {
+      "q": "What happens if a data center partner cannot get financing?",
+      "a": "About $186.2 billion of commitments can fall away if a counterparty fails to secure financing, facilities or approvals. A $34.9 billion Lambda agreement is already terminable after Lambda missed its facility lease deadline."
+    },
+    {
+      "q": "Who bought into Anthropic's IPO besides public investors?",
+      "a": "AMD, Broadcom, Google, Micron, Microsoft, NVIDIA and TSMC bought $26.0 billion of non-voting Class N stock at the $83 IPO price, about a quarter of the new equity by jsonhouse's calculation."
+    }
+  ],
+  "primary_sources": [
+    {
+      "title": "Anthropic, PBC — Prospectus (Form 424B4), filed 2026-11-19",
+      "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+      "publisher": "U.S. Securities and Exchange Commission (EDGAR)"
+    },
+    {
+      "title": "Anthropic, PBC — Form S-1/A Amendment No. 3, filed 2026-11-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm",
+      "publisher": "U.S. Securities and Exchange Commission (EDGAR)"
+    },
+    {
+      "title": "Covering electricity price increases from our data centers",
+      "url": "https://www.anthropic.com/news/covering-electricity-price-increases",
+      "publisher": "Anthropic"
+    }
+  ],
+  "numerical_data": {
+    "as_of": "2026-09-30",
+    "unit": "USD billions",
+    "metrics": [
+      { "name": "commitments_total", "value": 900.9, "provenance": "Anthropic 424B4" },
+      { "name": "commitments_fixed_obligations_table", "value": 319.993, "provenance": "Anthropic 424B4" },
+      { "name": "commitments_short_term", "value": 17.4, "provenance": "Anthropic 424B4" },
+      { "name": "leases_executed_not_commenced", "value": 451.2, "provenance": "Anthropic 424B4" },
+      { "name": "commitments_after_2026_09_30", "value": 105.7, "provenance": "Anthropic 424B4" },
+      { "name": "short_term_after_2026_09_30", "value": 6.6, "provenance": "Anthropic 424B4" },
+      { "name": "commitments_before_2031", "value": 451.6, "provenance": "Anthropic 424B4" },
+      { "name": "commitments_due_next_12_months", "value": 70.7, "provenance": "Anthropic 424B4" },
+      { "name": "commitments_conditional_or_terminable", "value": 186.2, "provenance": "Anthropic 424B4" },
+      { "name": "unfixed_arrangements_excluded_low", "value": 150.0, "provenance": "Anthropic 424B4" },
+      { "name": "unfixed_arrangements_excluded_high", "value": 175.0, "provenance": "Anthropic 424B4" },
+      { "name": "liquidity_pre_ipo", "value": 146.6, "provenance": "Anthropic 424B4" },
+      { "name": "net_proceeds_ipo_and_private_placement", "value": 104.8, "provenance": "Anthropic 424B4" },
+      { "name": "liquidity_post_ipo_estimate", "value": 251.4, "provenance": "jsonhouse derived: 146.6 + 104.8" },
+      { "name": "commitments_before_2031_per_post_ipo_liquidity", "value": 1.8, "unit": "ratio", "provenance": "jsonhouse derived: 451.6 / 251.4" },
+      { "name": "share_not_commenced_leases", "value": 0.501, "unit": "ratio", "provenance": "jsonhouse derived: 451.2 / 900.9" },
+      { "name": "share_conditional_or_terminable", "value": 0.207, "unit": "ratio", "provenance": "jsonhouse derived: 186.2 / 900.9" },
+      { "name": "operating_cash_flow_9m_2026", "value": 6.569, "provenance": "Anthropic 424B4" },
+      { "name": "revenue_9m_2026", "value": 33.2, "provenance": "Anthropic 424B4" },
+      { "name": "capital_raised_to_2026_09_30", "value": 141.1, "provenance": "Anthropic 424B4" },
+      { "name": "purchases_of_property_and_equipment_9m_2026", "value": 0.925, "provenance": "Anthropic 424B4" },
+      { "name": "partner_note_capacity", "value": 77.0, "provenance": "Anthropic 424B4" },
+      { "name": "supplier_private_placement", "value": 26.0, "provenance": "Anthropic 424B4" },
+      { "name": "primary_ipo_gross", "value": 79.4, "provenance": "jsonhouse derived: 956,351,354 shares x $83.00" }
+    ],
+    "fixed_obligations_by_year": [
+      { "period": "2026 (Q4)", "value": 5.231 },
+      { "period": "2027", "value": 29.165 },
+      { "period": "2028", "value": 44.357 },
+      { "period": "2029", "value": 47.752 },
+      { "period": "2030", "value": 45.07 },
+      { "period": "thereafter", "value": 148.418 }
+    ]
+  },
+  "comparison_data": {
+    "dimensions": ["counterparty", "commitment", "term", "condition"],
+    "entries": [
+      { "counterparty": "Broadcom (TPU equipment leases)", "commitment": "~$161.2B rent excl. interest", "term": "5-year leases", "condition": "Rent may start early if facility readiness is delayed; part of lease assigned to a special purpose financing entity" },
+      { "counterparty": "Google (CSP hosting)", "commitment": ">= ~$121.3B", "term": "Apr 2026 - Jul 2033", "condition": "Regardless of actual usage; true-up on shortfall" },
+      { "counterparty": "SpaceXAI (formerly xAI)", "commitment": "Up to $120.5B", "term": "Into 2029", "condition": "~$3.1B/month at full capacity; cancelable on 90 days' notice after initial periods ending Jan/Mar 2027" },
+      { "counterparty": "Amazon", "commitment": ">= $110.0B", "term": "May 2026 - Apr 2036", "condition": "Regardless of actual usage; true-up on shortfall" },
+      { "counterparty": "Microsoft", "commitment": "$47.2B - $49.2B", "term": "Nov 2026 - Jun 2033", "condition": "Regardless of actual usage" },
+      { "counterparty": "Nscale", "commitment": "Up to ~$44.6B", "term": "Into 2033", "condition": "Nscale must use best efforts to obtain financing for GPUs and data center infrastructure" },
+      { "counterparty": "Lambda", "commitment": "~$41.3B", "term": "Into 2034", "condition": "$34.9B agreement terminable after Lambda did not secure the facility lease by the deadline" },
+      { "counterparty": "AMD (Helios)", "commitment": "> $20.0B (excluded from total)", "term": "From 2027", "condition": "Conditional on pricing, financing and capacity terms" }
+    ]
+  },
+  "timeline": [
+    { "date": "2026-09-30", "event": "Balance sheet date for prospectus financials and commitment table", "source": "Anthropic 424B4" },
+    { "date": "2026-11-17", "event": "S-1/A Amendment No. 3 filed", "source": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm" },
+    { "date": "2026-11-19", "event": "Final prospectus (424B4) filed; IPO priced at $83.00, Nasdaq ticker ANT", "source": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm" }
+  ],
+  "field_provenance": {
+    "numerical_data.metrics": "Per-metric 'provenance' key: 'Anthropic 424B4' = stated in the prospectus; 'jsonhouse derived' = our arithmetic, formula given",
+    "numerical_data.fixed_obligations_by_year": "Anthropic 424B4 contractual obligations table, as of 2026-09-30",
+    "comparison_data": "Anthropic 424B4, Liquidity and Capital Resources section; amounts are minimums, maximums or estimates as labelled and are not additive"
+  },
+  "update_cadence": "Updated each time Anthropic files a quarterly (10-Q) or annual (10-K) report with the SEC; first expected update is the fiscal 2026 annual report."
+}
