@@ -2,7 +2,7 @@
 title: "LLM Price War 2026: Who Is Paying for Your Discount"
 description: "CoreWeave raised compute prices 25% in July, citing component costs. Token prices fell anyway. Five snapshots, 48 models, and the gap capital is paying for."
 date: 2026-08-21 10:00:00 +0000
-last_modified_at: 2026-09-05 14:40:00 +0000
+last_modified_at: 2026-12-02 08:20:00 +0000
 categories: [industry-analysis]
 tags: [llm-pricing, ai-capex, data-centers, nvidia, openai, ai-economics, compute-contracts, "2026"]
 format: F
@@ -188,6 +188,8 @@ The obligation is real. It simply sits on the other side of the table.
 
 OpenAI has committed roughly $600 billion in forward compute spending, and its counterparties financed it. Oracle borrowed. SoftBank borrowed $40 billion to buy its stake. SB Energy is building against a 20-year lease that Nvidia now guarantees. Private credit has put roughly $60 billion into data center development through instruments the SEC never sees.
 
+Anthropic's November 2026 IPO prospectus later put exact figures on the same structure: [about $900.9 billion of compute commitments](/posts/anthropic-compute-commitments-2026/), of which $186.2 billion depends on counterparties securing financing, facilities or approvals.
+
 OpenAI is unrated, so no agency can downgrade it. The market repriced its counterparties instead.
 
 S&P cut Oracle toward junk, citing OpenAI exposure. Moody's flagged significant counterparty risk on Oracle's $300 billion OpenAI contract. S&P trimmed SoftBank's outlook, calling OpenAI the weakest credit quality among its investments. Roughly half of Oracle's $638 billion in remaining performance obligations is one customer.
@@ -251,6 +253,7 @@ The underlying price series is collected every Monday. This analysis is refreshe
 | Date | Change |
 |---|---|
 | 2026-08-21 | First publication. Covers snapshots 2026-07-16 through 2026-08-17. |
+| 2026-12-02 | Added a link to Anthropic's prospectus figures on compute commitments. Price data unchanged. |
 
 ## FAQ
 

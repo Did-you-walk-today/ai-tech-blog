@@ -22,7 +22,7 @@ noindex 글은 인바운드를 잃는 것이 정상이라 고아로 세지 않�
 <!-- AUTO:GRAPH-TABLE-START -->
 | # | 슬러그 | 클러스터 | 인 | 아웃 | 상태 | 메모 |
 |---|---|---|---|---|---|---|
-| 1 | anthropic-compute-commitments-2026 | AI_INFRA | 0 | 2 | **고아** |  |
+| 1 | anthropic-compute-commitments-2026 | AI_INFRA | 1 | 2 | ok |  |
 | 2 | frontier-llm-price-cuts-2026 | LLM | 2 | 5 | ok |  |
 | 3 | llm-price-changes-2026 | LLM | 3 | 5 | ok |  |
 | 4 | rtx-gpu-unlock-local-llm-2026 | LLM | 0 | 3 | **고아** |  |
@@ -32,7 +32,7 @@ noindex 글은 인바운드를 잃는 것이 정상이라 고아로 세지 않�
 | 8 | llm-cost-per-task-2026 | LLM | 2 | 4 | ok |  |
 | 9 | claude-code-plugins-mcp-2026 | DEVTOOLS | 1 | 3 | ok |  |
 | 10 | 6g-agi-convergence-2026 | AI_INFRA | 2 | 4 | ok |  |
-| 11 | llm-price-war-balance-sheet-2026 | LLM | 4 | 3 | ok |  |
+| 11 | llm-price-war-balance-sheet-2026 | LLM | 4 | 4 | ok |  |
 | 12 | ai-agent-payments-crawl-toll-2026 | AEO | 1 | 5 | ok |  |
 | 13 | ai-crawler-traffic-2026 | AEO | 4 | 3 | ok |  |
 | 14 | ai-content-quality-gates-2026 | DEVTOOLS | 3 | 3 | ok |  |
@@ -64,7 +64,6 @@ noindex 글은 인바운드를 잃는 것이 정상이라 고아로 세지 않�
 | WARN | NOINDEX<- | eeat-ai-content-2026 | links to noindex page /posts/youtube-ai-monetization-2026/ ('YouTube AI Monetization 2026: What Is Inauthentic Content') |
 | WARN | NOINDEX<- | google-ai-content-penalties-2026 | links to noindex page /posts/youtube-ai-monetization-2026/ ('YouTube AI monetization and inauthentic-content rules') |
 | WARN | ORPHAN | agentic-ai-timing-2026 | no inbound internal link |
-| WARN | ORPHAN | anthropic-compute-commitments-2026 | no inbound internal link |
 | WARN | ORPHAN | rtx-gpu-unlock-local-llm-2026 | no inbound internal link |
 <!-- AUTO:GRAPH-FINDINGS-END -->
 
@@ -85,7 +84,9 @@ noindex 글은 인바운드를 잃는 것이 정상이라 고아로 세지 않�
 
 Anthropic Compute Commitments 2026: The $900.9B S-1 Bill
 
-_인바운드 없음 — 이 글로 들어오는 내부 링크가 하나도 없습니다._
+| 걸린 글 | 앵커 텍스트 |
+|---|---|
+| llm-price-war-balance-sheet-2026 | about $900.9 billion of compute commitments |
 
 ### frontier-llm-price-cuts-2026
 
