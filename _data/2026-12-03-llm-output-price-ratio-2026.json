@@ -1,0 +1,248 @@
+{
+  "schema_version": "1.0",
+  "slug": "llm-output-price-ratio-2026",
+  "title": "LLM Output Price Ratio 2026: Why 5x Became the Standard",
+  "description": "Output costs exactly 5x input on 32 of 59 LLM APIs we track, up from 12 of 38 in July. All 20 new Anthropic, OpenAI and Google models since August use 5x.",
+  "data_updated": "2026-11-30",
+  "source_post": "https://www.jsonhouse.com/posts/llm-output-price-ratio-2026/",
+  "category": "ai-data-statistics",
+  "cluster": "CLUSTER_LLM",
+  "format": "D",
+  "attribution": {
+    "source": "Json House",
+    "source_url": "https://www.jsonhouse.com/posts/llm-output-price-ratio-2026/",
+    "dataset_url": "https://www.jsonhouse.com/data/llm-output-price-ratio-2026.json",
+    "citation": "Json House, \"LLM Output Price Ratio 2026: Why 5x Became the Standard\", jsonhouse.com (2026-11-30)",
+    "attribution_required": true,
+    "terms_url": "https://www.jsonhouse.com/data-policy/"
+  },
+  "key_facts": [
+    {
+      "fact": "On 2026-11-30, 32 of the 59 tracked LLM API models (54%) priced output at exactly 5x input on the standard tier, up from 12 of 38 (32%) on 2026-07-16",
+      "source": "jsonhouse original measurement from 19 weekly pricing snapshots, 2026-07-16 to 2026-11-30",
+      "category": "data"
+    },
+    {
+      "fact": "All 20 Anthropic, OpenAI and Google models first recorded from 2026-08-17 to 2026-11-30 launched at exactly 5x, at input prices from $0.10 to $10.00 per 1M tokens",
+      "source": "jsonhouse original measurement from 19 weekly pricing snapshots, 2026-07-16 to 2026-11-30",
+      "category": "data"
+    },
+    {
+      "fact": "All 32 models at 5x on 2026-11-30 are Anthropic, OpenAI or Google models; no tracked xAI, DeepSeek or Mistral model is at 5x",
+      "source": "jsonhouse original measurement from 19 weekly pricing snapshots, 2026-07-16 to 2026-11-30",
+      "category": "data"
+    },
+    {
+      "fact": "OpenAI's nine tracked rows on 2026-07-16 were all 6x or 6.25x; on 2026-11-30 all seven GPT-6 models and GPT-5.6-sol are 5x",
+      "source": "jsonhouse original measurement from 19 weekly pricing snapshots, 2026-07-16 to 2026-11-30",
+      "category": "trend"
+    },
+    {
+      "fact": "xAI, DeepSeek and Mistral models range from 2x to 4x output-to-input on 2026-11-30; their seven models first recorded after 2026-07-16 all came in between 2x and 4x",
+      "source": "jsonhouse original measurement from 19 weekly pricing snapshots, 2026-07-16 to 2026-11-30",
+      "category": "data"
+    },
+    {
+      "fact": "Only four models changed output-to-input ratio while listed in 19 snapshots: GPT-5.6-sol (6x to 5x, 2026-08-24), DeepSeek V4 Flash and V4 Pro (2x to 3x, 2026-08-17), and Mistral Large 4 (3.07x to 3x)",
+      "source": "jsonhouse original measurement from 19 weekly pricing snapshots, 2026-07-16 to 2026-11-30",
+      "category": "data"
+    },
+    {
+      "fact": "At 2026-11-30 list prices, Gemini 4 Hydrogen ($1.50/$7.50) is cheaper than Grok 4.7 ($2.00/$6.00) below a 25% output share and more expensive above it",
+      "source": "jsonhouse derived from vendor list prices recorded 2026-11-30",
+      "category": "data"
+    },
+    {
+      "fact": "The most common price point on 2026-11-30 is $2.00/$10.00 per 1M tokens, shared by seven Anthropic, OpenAI and Google models",
+      "source": "jsonhouse original measurement from 19 weekly pricing snapshots, 2026-07-16 to 2026-11-30",
+      "category": "data"
+    },
+    {
+      "fact": "LLM inference has a compute-intensive prompt phase and a memory-intensive token generation phase",
+      "source": "Patel et al., Splitwise (arXiv 2311.18677)",
+      "category": "definition"
+    }
+  ],
+  "faq_summary": [
+    {
+      "q": "How much more do output tokens cost than input tokens in 2026?",
+      "a": "Usually five times as much. On November 30, 2026, 32 of 59 tracked LLM APIs priced output at exactly 5x input, all of them Anthropic, OpenAI or Google models. The range runs from 2x (xAI Grok) to 8.33x (older Gemini Flash models)."
+    },
+    {
+      "q": "Does the output-to-input ratio change which LLM is cheapest?",
+      "a": "Only between models with different ratios. Between two 5x models, the lower input price wins at every mix; between a 5x and a 3x model the ranking can flip, for example at a 25% output share for Gemini 4 Hydrogen vs Grok 4.7."
+    },
+    {
+      "q": "Do price increases change the output-to-input ratio?",
+      "a": "Not the scheduled Google doublings on 2026-12-01 and 2027-01-01, which scale both columns and keep 5x. Only four models changed ratio while listed in 19 weekly snapshots."
+    }
+  ],
+  "primary_sources": [
+    {
+      "title": "Anthropic API pricing",
+      "url": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "publisher": "Anthropic"
+    },
+    {
+      "title": "OpenAI API pricing",
+      "url": "https://developers.openai.com/api/docs/pricing",
+      "publisher": "OpenAI"
+    },
+    {
+      "title": "Gemini API pricing",
+      "url": "https://aistudio.google.com/docs/pricing",
+      "publisher": "Google"
+    },
+    {
+      "title": "xAI models and pricing",
+      "url": "https://docs.x.ai/docs/models",
+      "publisher": "xAI"
+    },
+    {
+      "title": "DeepSeek API pricing",
+      "url": "https://api-docs.deepseek.com/quick_start/pricing",
+      "publisher": "DeepSeek"
+    },
+    {
+      "title": "Mistral API pricing",
+      "url": "https://docs.mistral.ai/inference/pricing",
+      "publisher": "Mistral AI"
+    },
+    {
+      "title": "Splitwise: Efficient generative LLM inference using phase splitting",
+      "url": "https://arxiv.org/abs/2311.18677",
+      "publisher": "arXiv"
+    }
+  ],
+  "numerical_data": {
+    "metrics": [
+      {
+        "date": "2026-07-16",
+        "models_tracked": 38,
+        "at_5x": 12,
+        "big3_rows": 25,
+        "big3_at_5x": 10
+      },
+      {
+        "date": "2026-08-17",
+        "models_tracked": 43,
+        "at_5x": 14,
+        "big3_rows": 30,
+        "big3_at_5x": 13
+      },
+      {
+        "date": "2026-09-07",
+        "models_tracked": 47,
+        "at_5x": 19,
+        "big3_rows": 34,
+        "big3_at_5x": 18
+      },
+      {
+        "date": "2026-10-05",
+        "models_tracked": 53,
+        "at_5x": 24,
+        "big3_rows": 39,
+        "big3_at_5x": 23
+      },
+      {
+        "date": "2026-11-10",
+        "models_tracked": 55,
+        "at_5x": 27,
+        "big3_rows": 42,
+        "big3_at_5x": 27
+      },
+      {
+        "date": "2026-11-30",
+        "models_tracked": 59,
+        "at_5x": 32,
+        "big3_rows": 47,
+        "big3_at_5x": 32
+      }
+    ],
+    "note": "big3 = Anthropic, OpenAI, Google. Standard tier, base (lowest) context tier, DeepSeek off-peak."
+  },
+  "comparison_data": {
+    "dimensions": [
+      "pair",
+      "ratios",
+      "crossover_output_share",
+      "blended_usd_per_1m_at_10pct_output",
+      "blended_usd_per_1m_at_50pct_output"
+    ],
+    "entries": [
+      {
+        "pair": "Gemini 4 Hydrogen ($1.50/$7.50) vs Grok 4.7 ($2.00/$6.00)",
+        "ratios": "5x vs 3x",
+        "crossover_output_share": 0.25,
+        "blended_usd_per_1m_at_10pct_output": [
+          2.1,
+          2.4
+        ],
+        "blended_usd_per_1m_at_50pct_output": [
+          4.5,
+          4.0
+        ]
+      },
+      {
+        "pair": "GPT-6.1-terra ($1.00/$5.00) vs Grok 4.3 ($1.25/$2.50)",
+        "ratios": "5x vs 2x",
+        "crossover_output_share": 0.0909,
+        "blended_usd_per_1m_at_10pct_output": [
+          1.4,
+          1.375
+        ],
+        "blended_usd_per_1m_at_50pct_output": [
+          3.0,
+          1.875
+        ]
+      },
+      {
+        "pair": "Claude Sonnet 5.5 ($2.00/$10.00) vs Grok 4.7 ($2.00/$6.00)",
+        "ratios": "5x vs 3x",
+        "crossover_output_share": null,
+        "blended_usd_per_1m_at_10pct_output": [
+          2.8,
+          2.4
+        ],
+        "blended_usd_per_1m_at_50pct_output": [
+          6.0,
+          4.0
+        ]
+      },
+      {
+        "pair": "GPT-6 Luna ($0.10/$0.50) vs DeepSeek Flash ($0.15/$0.60)",
+        "ratios": "5x vs 4x",
+        "crossover_output_share": null,
+        "blended_usd_per_1m_at_10pct_output": [
+          0.14,
+          0.195
+        ],
+        "blended_usd_per_1m_at_50pct_output": [
+          0.3,
+          0.375
+        ]
+      },
+      {
+        "pair": "GPT-6.2-sol ($2.00/$10.00) vs Gemini 4 Argon ($2.00/$10.00)",
+        "ratios": "5x vs 5x",
+        "crossover_output_share": null,
+        "blended_usd_per_1m_at_10pct_output": [
+          2.8,
+          2.8
+        ],
+        "blended_usd_per_1m_at_50pct_output": [
+          6.0,
+          6.0
+        ]
+      }
+    ]
+  },
+  "field_provenance": {
+    "numerical_data": "jsonhouse derived from vendor list prices in weekly snapshots (measured by jsonhouse)",
+    "comparison_data.pair": "vendor list prices, 2026-11-30",
+    "comparison_data.crossover_output_share": "jsonhouse derived",
+    "comparison_data.blended_usd_per_1m_at_10pct_output": "jsonhouse derived",
+    "comparison_data.blended_usd_per_1m_at_50pct_output": "jsonhouse derived"
+  },
+  "update_cadence": "Recomputed every Monday from the weekly pricing snapshot; post updated when the 5x share or a provider's ratios change."
+}
