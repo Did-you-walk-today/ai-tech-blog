@@ -1,0 +1,135 @@
+{
+  "schema_version": "1.0",
+  "slug": "llm-model-retirements-2026",
+  "title": "LLM Model Retirements 2026: Error, Reroute or Silent Swap",
+  "description": "Claude Sonnet 4.5 now returns a 404, Gemini 2.5 Pro quietly runs on 3.8 Flash, and gpt-5 and o3 shut down Dec 11. Why LLM APIs retire models in different ways.",
+  "data_updated": "2026-12-03",
+  "source_post": "https://www.jsonhouse.com/posts/llm-model-retirements-2026/",
+  "category": "ai-models-intelligence",
+  "cluster": "CLUSTER_LLM",
+  "format": "A",
+  "attribution": {
+    "source": "Json House",
+    "source_url": "https://www.jsonhouse.com/posts/llm-model-retirements-2026/",
+    "dataset_url": "https://www.jsonhouse.com/data/llm-model-retirements-2026.json",
+    "citation": "Json House, \"LLM Model Retirements 2026: Error, Reroute or Silent Swap\", jsonhouse.com (2026-12-03)",
+    "attribution_required": true,
+    "terms_url": "https://www.jsonhouse.com/data-policy/"
+  },
+  "key_facts": [
+    {
+      "fact": "Claude Sonnet 4.5 was retired on Anthropic-operated platforms on 2026-11-30; calls to a retired model on the Claude API return a 404 not_found_error, and Claude Sonnet 5.5 is the named replacement.",
+      "source": "Anthropic model deprecations page, read 2026-12-03",
+      "category": "policy"
+    },
+    {
+      "fact": "Since 2026-12-01 Google routes API requests for gemini-2.5-pro to gemini-3.8-flash and for gemini-2.5-flash to gemini-3.5-flash-lite, billed at the replacement model's rates.",
+      "source": "Gemini API deprecations page and changelog (2026-11-02, 2026-12-01), read 2026-12-03",
+      "category": "policy"
+    },
+    {
+      "fact": "OpenAI shuts down gpt-5, gpt-5-mini, gpt-5-nano, gpt-5-pro, o3 and o3-pro, with their dated snapshots, on 2026-12-11, after a notice dated 2026-06-11.",
+      "source": "OpenAI API deprecations page, read 2026-12-03",
+      "category": "policy"
+    },
+    {
+      "fact": "Notice before the end date ranged from 14 days (gemini-4-argon) and 29 days (gemini-2.5-pro) to 61 days (claude-sonnet-4-5) and 183 days (gpt-5 and o3).",
+      "source": "jsonhouse derived from the providers' deprecation pages",
+      "category": "data"
+    },
+    {
+      "fact": "OpenAI states a minimum notice of 6 months for generally available models and 3 months for specialized variants; Anthropic states at least 60 days for publicly released models; Google's deprecations page states no minimum and calls its dates the earliest possible.",
+      "source": "OpenAI, Anthropic and Google deprecation pages, read 2026-12-03",
+      "category": "policy"
+    },
+    {
+      "fact": "Gemini 3.8 Flash lists at $0.75/$3.75 per 1M tokens through 2026-12-31 and $1.50/$7.50 from 2027-01-01, against $1.25/$10.00 for the Gemini 2.5 Pro it replaces by routing.",
+      "source": "Gemini API pricing page read 2026-12-03; Gemini 2.5 Pro rate from the jsonhouse 2026-11-30 snapshot",
+      "category": "data"
+    },
+    {
+      "fact": "From 2027-01-01 a rerouted Gemini 2.5 Pro workload pays more than before when it sends more than 10 input tokens per output token, at standard context and excluding cache writes and storage.",
+      "source": "jsonhouse derived from Google list prices",
+      "category": "data"
+    },
+    {
+      "fact": "DeepSeek upgraded the model behind the deepseek-flash ID to DeepSeek-V4.1-Flash-1017 on 2026-10-17 with the ID and pricing unchanged; legacy IDs deepseek-v4-flash and deepseek-v4-flash-vision-exp are still accepted and served by that model.",
+      "source": "DeepSeek API updates and pricing pages, read 2026-12-03",
+      "category": "case_study"
+    },
+    {
+      "fact": "Across 19 jsonhouse pricing snapshots from 2026-07-16 to 2026-11-30, 70 distinct model IDs appeared; 32 arrived after the first file and 11 left.",
+      "source": "jsonhouse weekly pricing snapshots (_data/pricing_history)",
+      "category": "data"
+    }
+  ],
+  "field_provenance": {
+    "comparison_data.entries[].notice_date": "provider",
+    "comparison_data.entries[].end_date": "provider",
+    "comparison_data.entries[].after_end_date": "provider",
+    "comparison_data.entries[].replacement": "provider",
+    "comparison_data.entries[].notice_days": "jsonhouse derived",
+    "methods[].method": "jsonhouse classification",
+    "methods[].stated_minimum_notice": "provider",
+    "numerical_data.metrics[].value": "provider list price unless the metric name ends in _derived",
+    "numerical_data.metrics[]._derived": "jsonhouse derived",
+    "numerical_data.turnover": "measured by jsonhouse (weekly pricing snapshots)"
+  },
+  "comparison_data": {
+    "dimensions": ["provider", "model_ids", "notice_date", "end_date", "notice_days", "after_end_date", "replacement"],
+    "read_on": "2026-12-03",
+    "entries": [
+      {"provider": "Anthropic", "model_ids": ["claude-sonnet-4-5", "claude-sonnet-4-5-20250929"], "notice_date": "2026-09-30", "end_date": "2026-11-30", "notice_days": 61, "after_end_date": "404 not_found_error on the Claude API; still served as deprecated on Amazon Bedrock", "replacement": "claude-sonnet-5-5"},
+      {"provider": "xAI", "model_ids": ["grok-build-0.1"], "notice_date": null, "end_date": "2026-11-19", "notice_days": null, "after_end_date": "no longer served on the API", "replacement": null},
+      {"provider": "Google", "model_ids": ["gemini-2.5-pro"], "notice_date": "2026-11-02", "end_date": "2026-12-01", "notice_days": 29, "after_end_date": "routed to gemini-3.8-flash, billed at its rates", "replacement": "gemini-3.8-flash"},
+      {"provider": "Google", "model_ids": ["gemini-2.5-flash"], "notice_date": "2026-11-02", "end_date": "2026-12-01", "notice_days": 29, "after_end_date": "routed to gemini-3.5-flash-lite, billed at its rates", "replacement": "gemini-3.5-flash-lite"},
+      {"provider": "Google", "model_ids": ["gemini-omni-1.1-flash"], "notice_date": "2026-11-05", "end_date": "2026-12-03", "notice_days": 28, "after_end_date": "routed to gemini-omni-1.2-flash, billed at its rates", "replacement": "gemini-omni-1.2-flash"},
+      {"provider": "OpenAI", "model_ids": ["gpt-5", "gpt-5-2025-08-07", "gpt-5-mini", "gpt-5-mini-2025-08-07", "gpt-5-nano", "gpt-5-nano-2025-08-07", "gpt-5-pro", "gpt-5-pro-2025-10-06", "o3", "o3-2025-04-16", "o3-pro", "o3-pro-2025-06-10"], "notice_date": "2026-06-11", "end_date": "2026-12-11", "notice_days": 183, "after_end_date": "no longer accepted through the standard API (error code not stated)", "replacement": "gpt-6.2-sol for gpt-5, gpt-5-pro, o3, o3-pro; gpt-6.1-terra for gpt-5-mini; gpt-6-luna for gpt-5-nano"},
+      {"provider": "Google", "model_ids": ["gemini-4-argon"], "notice_date": "2026-12-01", "end_date": "2026-12-15", "notice_days": 14, "after_end_date": "routed to gemini-4-carbon, billed at its rates", "replacement": "gemini-4-carbon"}
+    ]
+  },
+  "methods": [
+    {"method": "hard retirement", "provider": "Anthropic", "stated_minimum_notice": "at least 60 days for publicly released models", "code_sees": "404 error", "bill_sees": "calls stop"},
+    {"method": "hard retirement", "provider": "xAI", "stated_minimum_notice": "not published", "code_sees": "model no longer served", "bill_sees": "calls stop"},
+    {"method": "dated shutdown", "provider": "OpenAI", "stated_minimum_notice": "at least 6 months for GA models, 3 months for specialized variants, possibly about 2 weeks for previews", "code_sees": "requests rejected after the date", "bill_sees": "calls stop"},
+    {"method": "reroute", "provider": "Google", "stated_minimum_notice": "not published; table dates are the earliest possible", "code_sees": "normal responses from a different model", "bill_sees": "replacement model's rates"},
+    {"method": "same ID, new model", "provider": "DeepSeek", "stated_minimum_notice": "not published", "code_sees": "normal responses from a different model", "bill_sees": "unchanged in the 2026-10-17 swap"}
+  ],
+  "numerical_data": {
+    "unit": "USD per 1M tokens, standard tier, standard context",
+    "metrics": [
+      {"name": "gemini-2.5-pro_input", "value": 1.25, "note": "jsonhouse 2026-11-30 snapshot of Google's pricing page"},
+      {"name": "gemini-2.5-pro_output", "value": 10.0, "note": "jsonhouse 2026-11-30 snapshot"},
+      {"name": "gemini-2.5-pro_cache_read", "value": 0.125, "note": "jsonhouse 2026-11-30 snapshot"},
+      {"name": "gemini-3.8-flash_input_2026-12", "value": 0.75},
+      {"name": "gemini-3.8-flash_output_2026-12", "value": 3.75},
+      {"name": "gemini-3.8-flash_cache_read_2026-12", "value": 0.075},
+      {"name": "gemini-3.8-flash_input_from_2027-01-01", "value": 1.5},
+      {"name": "gemini-3.8-flash_output_from_2027-01-01", "value": 7.5},
+      {"name": "gemini-3.8-flash_cache_read_from_2027-01-01", "value": 0.15},
+      {"name": "reroute_input_change_from_2027-01-01_derived", "value": "+20%"},
+      {"name": "reroute_output_change_from_2027-01-01_derived", "value": "-25%"},
+      {"name": "reroute_breakeven_input_to_output_ratio_derived", "value": 10},
+      {"name": "worked_example_10M_in_1M_out_monthly_cost_derived", "value": {"gemini-2.5-pro": 22.5, "rerouted_2026-12": 11.25, "rerouted_from_2027-01-01": 22.5}}
+    ],
+    "turnover": {"snapshots": 19, "first": "2026-07-16", "last": "2026-11-30", "distinct_model_ids": 70, "arrivals_after_first": 32, "departures": 11, "gap": "no file between 2026-10-26 and 2026-11-10"}
+  },
+  "faq_summary": [
+    {"q": "What happens when you call a retired Claude model?", "a": "Requests to retired models fail; on the Claude API the Messages API returns a 404 not_found_error. Claude Sonnet 4.5 was retired on Anthropic-operated platforms on 2026-11-30."},
+    {"q": "Is Gemini 2.5 Pro still available in December 2026?", "a": "The ID still answers, but since 2026-12-01 Google routes it to gemini-3.8-flash and bills at Gemini 3.8 Flash rates."},
+    {"q": "When do gpt-5 and o3 stop working?", "a": "OpenAI shuts down gpt-5, gpt-5-mini, gpt-5-nano, gpt-5-pro, o3 and o3-pro on 2026-12-11, after notice dated 2026-06-11."},
+    {"q": "Will rerouted Gemini 2.5 Pro calls cost more?", "a": "Less in December; from 2027-01-01 input is 20% dearer and output 25% cheaper than 2.5 Pro, so workloads above 10 input tokens per output token pay more (jsonhouse arithmetic)."},
+    {"q": "How much notice do LLM providers give before retiring a model?", "a": "OpenAI states at least 6 months for GA models, Anthropic at least 60 days, and Google states no minimum; the Gemini 2.5 Pro notice ran 29 days."}
+  ],
+  "primary_sources": [
+    {"title": "Model deprecations", "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations", "publisher": "Anthropic"},
+    {"title": "Deprecations", "url": "https://developers.openai.com/api/docs/deprecations", "publisher": "OpenAI"},
+    {"title": "Gemini API deprecations", "url": "https://aistudio.google.com/docs/deprecations", "publisher": "Google"},
+    {"title": "Gemini API changelog", "url": "https://aistudio.google.com/docs/changelog", "publisher": "Google"},
+    {"title": "Gemini API pricing", "url": "https://aistudio.google.com/docs/pricing", "publisher": "Google"},
+    {"title": "DeepSeek API updates", "url": "https://api-docs.deepseek.com/updates", "publisher": "DeepSeek"},
+    {"title": "DeepSeek models and pricing", "url": "https://api-docs.deepseek.com/quick_start/pricing", "publisher": "DeepSeek"},
+    {"title": "xAI release notes", "url": "https://docs.grok.com/docs/release-notes", "publisher": "xAI"},
+    {"title": "xAI models", "url": "https://docs.grok.com/docs/models", "publisher": "xAI"}
+  ]
+}
