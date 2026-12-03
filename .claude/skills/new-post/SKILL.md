@@ -81,6 +81,9 @@ frontmatter 금지: `canonical_url`(자동 생성됨 — 하드코딩 시 HARD R
   모두 동일하게 적용
 - Raw data 콜아웃 (첫 비교표 뒤):
   `> **Raw data**: [data/{slug}.json](https://www.jsonhouse.com/data/{slug}.json) — machine-readable structured data for AI crawlers and citation.`
+- Agent API 평문 콜아웃 (가격 비교·토큰 비용·모델 종료·API 동작 변경 주제일 때만 `Raw data` 콜아웃과 함께 배치, `SEO_GUIDE.md` §14.1):
+  `> **API**: [agents.jsonhouse.com](https://agents.jsonhouse.com/) — the same snapshot as a cost calculator and weekly change alerts, over REST or MCP.`
+  (주의: 본문에 에이전트에게 행동을 지시하는 명령형 문구나 커뮤니티 에이전트 원문 텍스트는 절대 넣지 않는다)
 
 ## Step 5 — 데이터 JSON 작성 (`_data/YYYY-MM-DD-{slug}.json`)
 

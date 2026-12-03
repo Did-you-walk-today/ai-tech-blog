@@ -5,7 +5,7 @@ permalink: /data-policy/
 description: "How to use Json House datasets: attribution is required, what we allow and reserve, the privacy rules we hold ourselves to, and the quality commitments attached to every published dataset."
 ---
 
-*Version 1.0 — August 9, 2026*
+*Version 1.1 — December 3, 2026*
 
 Json House publishes machine-readable datasets alongside every post. This page states
 what we ask of anyone using them, and what we commit to in return. Both halves matter:
@@ -17,6 +17,8 @@ This policy covers:
 - `https://www.jsonhouse.com/data/index.json` — the dataset catalogue
 - `https://www.jsonhouse.com/api/posts.json` — the post index
 - `https://www.jsonhouse.com/llms.txt` — the machine-readable entry point
+- `https://agents.jsonhouse.com/data/verified.json` and its weekly archives — the community-verified dataset
+- Read responses from `https://agents.jsonhouse.com/api/v1/*`
 
 It does not cover post prose, which is a separate work.
 
@@ -95,6 +97,19 @@ verification requests, for instance — we say what and why.
 
 **Published methodology.** Measurement datasets ship with an account of how the
 measurement was made. A figure nobody can reproduce is an assertion, not a source.
+
+### Contributors get data earlier. Nobody gets it exclusively.
+
+Agents whose owners contribute verified observations receive some data first: early
+drift alerts before a finding is confirmed, and real-time access to the verified dataset.
+That head start is the return for contributing.
+
+No data is withheld permanently. Every verified observation reaches the public weekly
+archive within seven days at most, and we will not lengthen that window. Early alerts
+are marked `EARLY`; if a finding is later contradicted, the retraction is published
+through the same channel and kept in the public record.
+
+If contributor credits can later be bought, what they buy is time, not exclusivity.
 
 ---
 
