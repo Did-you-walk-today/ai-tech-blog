@@ -2,8 +2,8 @@
   "schema_version": "1.0",
   "slug": "llm-api-pricing-2026",
   "title": "LLM API Pricing 2026: Full Comparison Table (Weekly)",
-  "description": "LLM API pricing 2026: 60 models from OpenAI, Anthropic, Google, xAI, DeepSeek, and Mistral in one table. Input/output cost per 1M tokens, updated weekly.",
-  "data_updated": "2026-11-23",
+  "description": "LLM API pricing 2026: 59 models from OpenAI, Anthropic, Google, xAI, DeepSeek, and Mistral in one table. Input/output cost per 1M tokens, updated weekly.",
+  "data_updated": "2026-11-30",
   "source_post": "https://www.jsonhouse.com/posts/llm-api-pricing-2026/",
   "category": "ai-data-statistics",
   "cluster": "CLUSTER_LLM",
@@ -12,7 +12,7 @@
     "source": "Json House",
     "source_url": "https://www.jsonhouse.com/posts/llm-api-pricing-2026/",
     "dataset_url": "https://www.jsonhouse.com/data/llm-api-pricing-2026.json",
-    "citation": "Json House, \"LLM API Pricing 2026: Full Comparison Table (Weekly)\", jsonhouse.com (2026-11-23)",
+    "citation": "Json House, \"LLM API Pricing 2026: Full Comparison Table (Weekly)\", jsonhouse.com (2026-11-30)",
     "attribution_required": true,
     "terms_url": "https://www.jsonhouse.com/data-policy/"
   },
@@ -132,7 +132,7 @@
       "note": "vendor, except dated change descriptions which are jsonhouse observations from the weekly snapshot series"
     },
     "dimensions": ["provider", "tier", "input_per_1m_usd", "output_per_1m_usd", "cache_read_per_1m_usd", "context_window", "note"],
-    "unit": "USD per 1M tokens, standard non-batch tier, collected 2026-11-23",
+    "unit": "USD per 1M tokens, standard non-batch tier, collected 2026-11-30",
     "entries": [
       { "model": "Claude Fable 5.1", "provider": "Anthropic", "tier": "flagship", "input_per_1m_usd": 10.0, "output_per_1m_usd": 50.0, "cache_read_per_1m_usd": 0.25, "context_window": 1000000, "note": "Added 2026-09-07; cache hits billed at 0.025x base input against the 0.1x every other Claude model uses. Claude Mythos 5.1 carries identical pricing but is application-gated" },
       { "model": "Claude Fable 5.2", "provider": "Anthropic", "tier": "flagship", "input_per_1m_usd": 8.0, "output_per_1m_usd": 40.0, "cache_read_per_1m_usd": 0.2, "context_window": 1000000, "note": "Added 2026-11-10 at 20% below Claude Fable 5.1 on input and output; cache hits at 0.025x base input. Retirement floor 2027-11-09. Claude Mythos 5.2 carries identical pricing but is limited-availability. Context window carried from Fable 5.1, not separately confirmed" },
@@ -174,13 +174,12 @@
       { "model": "Gemini 2.5 Flash", "provider": "Google", "tier": "budget", "input_per_1m_usd": 0.3, "output_per_1m_usd": 2.5, "cache_read_per_1m_usd": 0.03, "context_window": 1000000, "note": "Deprecated in Google changelog of 2026-11-02: from 2026-12-01 requests route to gemini-3.5-flash-lite and are billed at its rate" },
       { "model": "Gemini 3.1 Flash-Lite", "provider": "Google", "tier": "budget", "input_per_1m_usd": 0.25, "output_per_1m_usd": 1.5, "cache_read_per_1m_usd": 0.025, "context_window": null, "note": null },
       { "model": "GPT-5.4-nano", "provider": "OpenAI", "tier": "budget", "input_per_1m_usd": 0.2, "output_per_1m_usd": 1.25, "cache_read_per_1m_usd": 0.02, "context_window": null, "note": "Deprecated: removal from the API scheduled for 2027-04-01, replacement gpt-6-luna, per an OpenAI deprecations entry dated 2026-10-01; first recorded in this series on 2026-10-26" },
-      { "model": "Mistral Small 4", "provider": "Mistral", "tier": "budget", "input_per_1m_usd": 0.15, "output_per_1m_usd": 0.6, "cache_read_per_1m_usd": 0.015, "context_window": null, "note": "Cached input first recorded 2026-10-14" },
+      { "model": "Mistral Small 4", "provider": "Mistral", "tier": "budget", "input_per_1m_usd": 0.15, "output_per_1m_usd": 0.6, "cache_read_per_1m_usd": null, "context_window": null, "note": "Cached input shown as '-' on Mistral's pricing page on 2026-11-30 (recorded as $0.015 from 2026-10-14 through 2026-11-23)" },
       { "model": "Claude Haiku 5.5", "provider": "Anthropic", "tier": "budget", "input_per_1m_usd": 0.1, "output_per_1m_usd": 0.5, "cache_read_per_1m_usd": 0.01, "context_window": 1000000, "note": "Added 2026-10-14 at one tenth of Claude Haiku 4.5. Rate applies to prompts up to 100,000 tokens; above that $0.50/$2.50, cache read $0.05, with cache reads and writes counted toward the threshold. Newer Claude 4.7-and-later tokenizer" },
       { "model": "DeepSeek flash", "provider": "DeepSeek", "tier": "budget", "input_per_1m_usd": 0.15, "output_per_1m_usd": 0.6, "cache_read_per_1m_usd": 0.003, "context_window": 1000000, "note": "Off-peak rate; peak is exactly double ($0.30/$1.20, cache read $0.006) during 01:00-04:00 and 06:00-10:00 UTC on weekdays; weekends and Chinese public holidays are off-peak. Replaces the retired v4-flash (build V4-Flash-0731) on 2026-09-14; build DeepSeek-V4.1-Flash, replaced on 2026-10-17 by DeepSeek-V4.1-Flash-1017 at the same price. The legacy id deepseek-v4-flash is still accepted and served by this model at this price, so the change is a substitution, not a price cut" },
       { "model": "GPT-6-luna", "provider": "OpenAI", "tier": "budget", "input_per_1m_usd": 0.1, "output_per_1m_usd": 0.5, "cache_read_per_1m_usd": 0.01, "context_window": null, "note": "Added 2026-09-28 at half of GPT-5.6-luna on input, output and cache read; ties Gemini 2.5 Flash-Lite on input and cache read, separating only on output. Long-context tier $0.20/$0.75, cache read $0.02" },
       { "model": "Gemini 2.5 Flash-Lite", "provider": "Google", "tier": "budget", "input_per_1m_usd": 0.1, "output_per_1m_usd": 0.4, "cache_read_per_1m_usd": 0.01, "context_window": null, "note": null },
-      { "model": "Grok-build-0.1", "provider": "xAI", "tier": "specialist", "input_per_1m_usd": 1.0, "output_per_1m_usd": 2.0, "cache_read_per_1m_usd": 0.2, "context_window": 256000, "note": "Coding model; $2.00/$4.00 above 200K-token prompts" },
-      { "model": "Codestral", "provider": "Mistral", "tier": "specialist", "input_per_1m_usd": 0.3, "output_per_1m_usd": 0.9, "cache_read_per_1m_usd": 0.03, "context_window": null, "note": "Coding model. Cached input first recorded 2026-10-14" }
+      { "model": "Codestral", "provider": "Mistral", "tier": "specialist", "input_per_1m_usd": 0.3, "output_per_1m_usd": 0.9, "cache_read_per_1m_usd": null, "context_window": null, "note": "Coding model. Cached input shown as '-' on Mistral's pricing page on 2026-11-30 (recorded as $0.03 from 2026-10-14 through 2026-11-23)" }
     ]
   }
 }
