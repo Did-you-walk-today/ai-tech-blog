@@ -2,7 +2,7 @@
 title: "LLM Cache Pricing 2026: The Real Cost of Cached Input"
 description: "LLM cache pricing 2026 normalized across six providers: effective input cost at real hit rates, hidden write fees, and which vendors publish nothing at all."
 date: 2026-08-01 10:00:00 +0000
-last_modified_at: 2026-11-23 10:00:00 +0000
+last_modified_at: 2026-12-17 03:00:00 +0000
 categories: [ai-data-statistics]
 tags: [prompt-caching, llm-pricing, api-cost, claude, gpt-5, gemini, deepseek, "2026"]
 format: D
@@ -15,7 +15,7 @@ faq:
   - q: "How much does prompt caching actually save in 2026?"
     a: "The cached-read discount converged on 90% at OpenAI, Google, and most of Anthropic's line, and by 2026-10-14 none of the three still holds it flat. Anthropic runs three multipliers — 97.5% on Claude Fable 5.1, 5.2 and the matching Mythos models, 95% on Claude Opus 5.5 and Sonnet 5.5, 90% on the rest — OpenAI discounts 95% on GPT-6.1-sol, GPT-6.1-terra and the GPT-6.2 models and Google 95% on all four Gemini 4 models, with 90% on their other rows. DeepSeek discounts 98% on deepseek-flash, Mistral a flat 90%, and xAI 75–85%. The discount applies only to the cached portion of your prompt, so the saving you actually see is roughly your cache hit rate times the discount. At a 50% hit rate a 90% discount is a 45% saving on input, not 90%."
   - q: "Do you pay to write to the cache?"
-    a: "At Anthropic, yes and always: a 5-minute cache write costs 1.25x base input, a 1-hour write 2x. OpenAI introduced the same 1.25x write charge with the GPT-5.6 family; models before it had none. Google charges no write fee but bills cache storage per hour. xAI, DeepSeek, and Mistral publish no write price at all."
+    a: "At Anthropic, yes and always: a 5-minute cache write costs 1.25x base input, a 1-hour write 2x. OpenAI introduced the same 1.25x write charge with the GPT-5.6 family; models before it had none. Google charges no write fee today but bills cache storage per hour; from January 12, 2027 a cache write on any Gemini 4 model costs 1.25x base input. xAI, DeepSeek, and Mistral publish no write price at all."
   - q: "Which LLM API is cheapest for a cache-heavy agent?"
     a: "It depends on your hit rate, and the hinge moved back into normal agent territory on 2026-09-14. Gemini 2.5 Flash-Lite is cheapest from 0% to 87.7% — tied there by GPT-6-luna since 2026-09-28 and Claude Haiku 5.5 since 2026-10-14, all three on identical base and cache-read prices — and above 87.7% DeepSeek flash wins, reaching $0.0104 per 1M effective input tokens at a 95% hit rate against the $0.0145 those three share. That crossover was 84.7% before August 17, 97.6% after it, and 87.7% now — measure your own hit rate rather than inheriting the answer."
   - q: "Can a more expensive model be cheaper for a cache-heavy agent?"
@@ -26,7 +26,7 @@ faq:
     a: "OpenAI, Google, DeepSeek, and xAI cache automatically. Anthropic requires an explicit cache_control field. The distinction now carries a price: because OpenAI's GPT-5.6 family caches automatically and bills writes at 1.25x, a long prompt you never reuse can be billed above the base rate unless you set prompt_cache_options.mode to explicit."
   - q: "Why can't I compare cache prices straight from provider pricing pages?"
     a: "Because no two publish the same fields. Anthropic states multipliers, DeepSeek an absolute cache-hit price, xAI and Mistral a single cached-input column, and Google a per-hour storage rate on top of a cache-read price. Four of the six publish no cache TTL. Normalizing them to one unit is the reason this table exists."
-data_updated: 2026-11-23
+data_updated: 2026-12-14
 author: jsonhouse
 ---
 
@@ -36,7 +36,7 @@ On that measure the answer reversed on 2026-09-14, four weeks after it had rever
 
 The flagship end flipped on 2026-09-28, when Claude Opus 5.5 paired a $4.00 base with a 0.05x cache read and undercut Grok 4.6's $2.00 base above **87.0%**. The 2026-10-05 change is quieter and arguably more useful. GPT-6.1-sol arrived at GPT-6-sol's $2.00 list price with the cache read halved to $0.10, also 0.05x. It ties the older model at a 0% hit rate and beats it at every rate above that, so the saving is invisible on a price list and certain on an invoice.
 
-The 2026-10-14 collection repeated that move on a row that already existed. Claude Sonnet 5.5's cache read fell from $0.20 to $0.10, so it now sits on GPT-6.1-sol's curve, and so does the new Gemini 4 Argon. Three vendors now sell a $2.00 model with a 95% cache discount. The same collection also filled a gap: Mistral's per-model cache prices were recorded for the first time, and Grok 4.3 × Mistral Medium 3.5 became the lowest crossover on the page at 83.3%.
+The 2026-10-14 collection repeated that move on a row that already existed. Claude Sonnet 5.5's cache read fell from $0.20 to $0.10, so it now sits on GPT-6.1-sol's curve, and so did the new Gemini 4 Argon. Three vendors sold a $2.00 model with a 95% cache discount until Argon doubled on 2026-12-01. The same collection also filled a gap: Mistral's per-model cache prices were recorded for the first time, and Grok 4.3 × Mistral Medium 3.5 became the lowest crossover on the page at 83.3%.
 
 That crossover is gone as of 2026-11-10, and not because a price moved. [Mistral's pricing page](https://docs.mistral.ai/inference/pricing) moved to a new address whose table no longer lists Medium 3.5, so the row has no observable price. **The lowest crossover is a flagship pair again: Grok 4.6 × Claude Opus 5.5 at 87.0%.** Three rows arrived. Claude Fable 5.2 ($8.00 / $0.20) keeps the 97.5% discount on a lower base. GPT-6.1-terra ($1.00 / $0.05) takes OpenAI's 95% discount down to a $1.00 model. Mistral Large 4 ($0.70 / $0.07) is the Mistral row now.
 
@@ -46,24 +46,32 @@ The 2026-11-17 collection moved the lowest crossover down by twenty points witho
 
 The 2026-11-23 collection added two more 95% rows without moving a carried price. Gemini 4 Neon ($3.00 / $0.15) **crosses Grok 4.6 at 74.1%**, now the second-lowest crossover on the page. GPT-6.2-astra ($8.00 / $0.40) brings OpenAI's 0.05x to the top of its line, where GPT-6-astra stays at 0.1x. GPT-6.2-sol arrived on GPT-6.1-sol's figures and has no row of its own. The crossover set goes from twenty-three pairs to thirty-two.
 
-This page normalizes cache pricing for 29 models across six providers to a single unit, using prices collected on 2026-11-23, a Monday.
+The 2026-12-14 collection is the first this page has taken since then, so it also carries the dated changes of 2026-12-07. Two rows were repriced, both up and both on dates their vendors had printed. GPT-5.6-sol's promotion ended and it went back to $5.00 / $0.50, which is Claude Opus 5's curve to the cent. Gemini 4 Argon and Carbon doubled to $4.00 / $0.20, which is Claude Opus 5.5's curve to the cent, and kept their 95% discount. **The 0.05x survived the doubling, because Google doubled the base and the cache read together.**
+
+The Gemini 4 row now shows Carbon, since Google routes `gemini-4-argon` to `gemini-4-carbon` from 2026-12-15. Gemini 2.5 Flash left with Google's 2026-12-01 routing, and GPT-6.3-astra arrived on GPT-6.2-astra's figures and has no row of its own. The crossover set stays at thirty-two pairs: three left, three arrived and two moved. Google also published the first change to its own caching terms on this page: from 2027-01-12, a cache write on any Gemini 4 model costs 1.25x base input.
+
+This page normalizes cache pricing for 28 models across six providers to a single unit, using prices collected on 2026-12-14, a Monday.
 
 ## TL;DR
 
-- **The lowest crossover fell to 66.7%**: Grok 4.3 × Gemini 4 Hydrogen, new on 2026-11-17. The lowest flagship pair, Grok 4.6 × Claude Opus 5.5 (87.0%), and the budget hinge, Flash-Lite × DeepSeek flash (87.7%), are unchanged.
+- **The lowest crossover is still 66.7%**: Grok 4.3 × Gemini 4 Hydrogen, new on 2026-11-17. The lowest flagship crossover, 87.0% against Grok 4.6, now has two rows on it — Claude Opus 5.5 and Gemini 4 Carbon — and the budget hinge, Flash-Lite × DeepSeek flash (87.7%), is unchanged.
+- **Two price clocks ran out on schedule**: GPT-5.6-sol is back at $5.00 / $0.50, Claude Opus 5's exact curve, and Gemini 4 Carbon (with Argon, routed into it from 2026-12-15) is at $4.00 / $0.20, Claude Opus 5.5's exact curve. Both now cost the same as an Anthropic row at every hit rate.
+- **Google adds a write fee from 2027-01-12**: 1.25x base input for a cache write on every Gemini 4 model, with a default minimum 5-minute TTL for the 95% read discount. That puts Google's Gemini 4 line on Anthropic's 5-minute write multiplier.
 - **Gemini 4 Neon is the second-lowest crossover at 74.1%**: at $3.00 / $0.15 it passes Grok 4.6 ($2.00 / $0.50), and Grok 4.5 at **87.0%**. It still loses to every $2.00 row on the 95% curve at every hit rate.
 - **Gemini 4 Hydrogen undercuts the whole $2.00 tier**: $1.50 / $0.075 is cheaper on both figures than every $2.00 row, so it wins at every hit rate — $0.1463 at `h = 95%` against $0.1950 on the $2.00 / 95% curve.
-- **Claude Fable 5.2 dominates Fable 5.1**: $8.00 / $0.20 against $10.00 / $0.25, the same 97.5% discount on a lower base, so it is cheaper at every hit rate. It passes Claude Opus 5 at **90.9%**, where Fable 5.1 needed 95.2%.
+- **Claude Fable 5.2 dominates Fable 5.1**: $8.00 / $0.20 against $10.00 / $0.25, the same 97.5% discount on a lower base, so it is cheaper at every hit rate. It passes Claude Opus 5, and now GPT-5.6-sol, at **90.9%**, where Fable 5.1 needs 95.2%.
 - **GPT-6.1-terra puts a 95% discount on a $1.00 base**: $0.0975 at `h = 95%`. It beats Claude Haiku 4.5 and Grok 4.3 at every hit rate, and passes the Gemini 3.x Flash rows at **90.9%** and Mistral Large 4 at **93.8%**.
-- **Three vendors share one $2.00 / 95% curve**: Claude Sonnet 5.5, GPT-6.1-sol and Gemini 4 Argon, with Gemini 4 Carbon on Argon's figures since 2026-11-17. All pass Grok 4.3 above **88.2%**.
+- **Two vendors share the $2.00 / 95% curve now**: Claude Sonnet 5.5 and GPT-6.1-sol, with GPT-6.2-sol on the same figures. Gemini 4 Argon and Carbon left it on 2026-12-01. Both rows still pass Grok 4.3 above **88.2%**.
 - **Sticker price still loses the 95% column.** DeepSeek flash costs $0.0104 at `h = 95%` against the $0.0145 that Flash-Lite, GPT-6-luna and Claude Haiku 5.5 share — though since 2026-10-17 a new DeepSeek build stands behind that figure.
-- **No original 90% vendor is flat any more.** 90% on most rows at Anthropic, OpenAI, Google and Mistral; 75–85% at xAI; 95% on Claude Opus 5.5, Sonnet 5.5, GPT-6.1-sol, GPT-6.1-terra, GPT-6.2-astra and all four Gemini 4 models; 97.5% on Fable 5.1, Fable 5.2 and their Mythos twins; 96.7% and 98% at DeepSeek.
+- **No original 90% vendor is flat any more.** 90% on most rows at Anthropic, OpenAI, Google and Mistral; 75–85% at xAI; 95% on Claude Opus 5.5, Sonnet 5.5, GPT-6.1-sol, GPT-6.1-terra, GPT-6.2-astra, GPT-6.3-astra and every Gemini 4 model; 97.5% on Fable 5.1, Fable 5.2 and their Mythos twins; 96.7% and 98% at DeepSeek.
 - **Caching still pays after two calls.** Even at a 2x write multiplier, reusing a prefix three times beats not caching. Write fees are a rounding error for agents — and a real penalty for one-shot prompts.
 - **"90% off" is not a 90% saving.** The discount applies only to the cached share of your prompt. At a 50% hit rate it is a 45% cut.
 
 ## Methodology
 
-Base input and cache-read prices were collected on **2026-11-23** from the six providers' official pricing pages, the same sources and normalization used in our [weekly LLM API pricing table](/posts/llm-api-pricing-2026/): [Anthropic](https://platform.claude.com/docs/en/docs/about-claude/pricing), [OpenAI](https://developers.openai.com/api/docs/pricing), [Google](https://aistudio.google.com/docs/pricing), [xAI](https://docs.x.ai/docs/models), [DeepSeek](https://api-docs.deepseek.com/quick_start/pricing), [Mistral](https://docs.mistral.ai/inference/pricing). Google's and Mistral's former pricing addresses now redirect to the two linked here. Caching mechanics — write cost, storage fee, TTL, trigger, minimum cacheable length — were last re-read from each provider's prompt-caching documentation on 2026-08-03 and are unchanged, except that Google's caching page was re-read on 2026-11-17 and 2026-11-23 for the new Gemini 4 rows (a 4,096-token minimum, implicit caching only): [Anthropic](https://platform.claude.com/docs/en/docs/build-with-claude/prompt-caching), [OpenAI](https://developers.openai.com/api/docs/guides/prompt-caching), [Google](https://ai.google.dev/gemini-api/docs/caching), [xAI](https://docs.x.ai/developers/advanced-api-usage/prompt-caching/usage-and-pricing), and [DeepSeek](https://api-docs.deepseek.com/guides/kv_cache).
+Base input and cache-read prices were collected on **2026-12-14** from the six providers' official pricing pages, and every row that changed since this page's previous edition was re-read on the live pages on 2026-12-17, the same sources and normalization used in our [weekly LLM API pricing table](/posts/llm-api-pricing-2026/): [Anthropic](https://platform.claude.com/docs/en/docs/about-claude/pricing), [OpenAI](https://developers.openai.com/api/docs/pricing), [Google](https://aistudio.google.com/docs/pricing), [xAI](https://docs.x.ai/docs/models), [DeepSeek](https://api-docs.deepseek.com/quick_start/pricing), [Mistral](https://docs.mistral.ai/inference/pricing). Google's and Mistral's former pricing addresses now redirect to the two linked here.
+
+Caching mechanics — write cost, storage fee, TTL, trigger, minimum cacheable length — were last re-read from each provider's prompt-caching documentation on 2026-08-03 and are unchanged, except that Google's caching page was re-read on 2026-11-17 and 2026-11-23 for the new Gemini 4 rows (a 4,096-token minimum, implicit caching only), and Google's 2027-01-12 Gemini 4 write-fee notice was read from its pricing page on 2026-12-14 and again on 2026-12-17: [Anthropic](https://platform.claude.com/docs/en/docs/build-with-claude/prompt-caching), [OpenAI](https://developers.openai.com/api/docs/guides/prompt-caching), [Google](https://ai.google.dev/gemini-api/docs/caching), [xAI](https://docs.x.ai/developers/advanced-api-usage/prompt-caching/usage-and-pricing), and [DeepSeek](https://api-docs.deepseek.com/guides/kv_cache).
 
 Effective input price is computed as `base x (1 - h) + cache_read x h`, where `h` is the cache hit rate: the share of input tokens served from cache. It deliberately excludes write and storage costs, which are handled separately below, because those are one-time or time-based rather than per-token and would otherwise make the columns non-comparable.
 
@@ -79,15 +87,15 @@ Every cell in the table below except the `h = 0%` column is computed by us from 
 | Claude Fable 5.2 | Anthropic | $8.0000 | $4.1000 | $1.7600 | $0.5900 | 97.5% |
 | GPT-6.2-astra | OpenAI | $8.0000 | $4.2000 | $1.9200 | $0.7800 | 95% |
 | Claude Opus 5 | Anthropic | $5.0000 | $2.7500 | $1.4000 | $0.7250 | 90% |
+| GPT-5.6-sol | OpenAI | $5.0000 | $2.7500 | $1.4000 | $0.7250 | 90% |
 | Claude Opus 5.5 | Anthropic | $4.0000 | $2.1000 | $0.9600 | $0.3900 | 95% |
-| GPT-5.6-sol | OpenAI | $4.0000 | $2.2000 | $1.1200 | $0.5800 | 90% |
+| Gemini 4 Carbon | Google | $4.0000 | $2.1000 | $0.9600 | $0.3900 | 95% |
 | Gemini 4 Neon | Google | $3.0000 | $1.5750 | $0.7200 | $0.2925 | 95% |
 | Claude Sonnet 5 | Anthropic | $2.0000 | $1.1000 | $0.5600 | $0.2900 | 90% |
 | Claude Sonnet 5.5 | Anthropic | $2.0000 | $1.0500 | $0.4800 | $0.1950 | 95% |
 | GPT-5.6-terra | OpenAI | $2.0000 | $1.1000 | $0.5600 | $0.2900 | 90% |
 | GPT-6.1-sol | OpenAI | $2.0000 | $1.0500 | $0.4800 | $0.1950 | 95% |
 | GPT-6-sol | OpenAI | $2.0000 | $1.1000 | $0.5600 | $0.2900 | 90% |
-| Gemini 4 Argon | Google | $2.0000 | $1.0500 | $0.4800 | $0.1950 | 95% |
 | Grok 4.6 | xAI | $2.0000 | $1.2500 | $0.8000 | $0.5750 | 75% |
 | Grok 4.5 | xAI | $2.0000 | $1.1500 | $0.6400 | $0.3850 | 85% |
 | Gemini 4 Hydrogen | Google | $1.5000 | $0.7875 | $0.3600 | $0.1463 | 95% |
@@ -98,7 +106,6 @@ Every cell in the table below except the `h = 0%` column is computed by us from 
 | Gemini 3.6 Flash | Google | $0.7500 | $0.4125 | $0.2100 | $0.1088 | 90% |
 | Mistral Large 4 | Mistral | $0.7000 | $0.3850 | $0.1960 | $0.1015 | 90% |
 | DeepSeek v4-pro | DeepSeek | $0.6600 | $0.3410 | $0.1496 | $0.0539 | 96.7% |
-| Gemini 2.5 Flash | Google | $0.3000 | $0.1650 | $0.0840 | $0.0435 | 90% |
 | GPT-5.6-luna | OpenAI | $0.2000 | $0.1100 | $0.0560 | $0.0290 | 90% |
 | DeepSeek flash | DeepSeek | $0.1500 | $0.0765 | $0.0324 | $0.0104 | 98% |
 | Claude Haiku 5.5 | Anthropic | $0.1000 | $0.0550 | $0.0280 | $0.0145 | 90% |
@@ -106,6 +113,8 @@ Every cell in the table below except the `h = 0%` column is computed by us from 
 | Gemini 2.5 Flash-Lite | Google | $0.1000 | $0.0550 | $0.0280 | $0.0145 | 90% |
 
 > **Raw data**: [data/llm-cache-pricing-2026.json](https://www.jsonhouse.com/data/llm-cache-pricing-2026.json) — machine-readable structured data for AI crawlers and citation.
+
+> Changes on 2026-12-14, including those first observed on 2026-12-07, which this page did not collect. **GPT-5.6-sol**'s promotion ended on 2026-11-30 as OpenAI had stated: $4.00 / $0.40 → $5.00 / $0.50, the same 90% discount on a higher base, which puts it on Claude Opus 5's curve to the cent. **Gemini 4 Argon** and **Gemini 4 Carbon** doubled on 2026-12-01 as scheduled: $2.00 / $0.10 → $4.00 / $0.20, still 95%, which puts them on Claude Opus 5.5's curve to the cent. The Gemini 4 row now shows Carbon rather than Argon: [Google's deprecations page](https://aistudio.google.com/docs/deprecations) routes `gemini-4-argon` to `gemini-4-carbon` at Carbon's rates from 2026-12-15, and Argon was gone from the pricing page by our 2026-12-17 re-check. **Gemini 2.5 Flash** was removed: it left Google's pricing page after its 2026-12-01 routing to Gemini 3.5 Flash-Lite. **GPT-6.3-astra** arrived on GPT-6.2-astra's $8.00 / $0.40 to the cent and is carried in our snapshot without a row. No other base or cache-read price moved. Separately, [Google's pricing page](https://aistudio.google.com/docs/pricing) now states that from 2027-01-12 cache writes on all Gemini 4 models cost 1.25x the service tier's base input rate, with a default minimum 5-minute TTL for the 0.05x read discount, and that cache writes can be opted out of in advance. None of this changes a figure in the table above, which excludes write costs.
 
 > Changes on 2026-11-23. **GPT-6.2-astra** arrived at $8.00 base / $0.40 cache read, 0.05x, where GPT-6-astra (carried in our snapshot without a row here) stays at $10.00 / $1.00. **Gemini 4 Neon** arrived at $3.00 / $0.15, the same 0.05x as the other Gemini 4 rows, implicit caching only from 4,096 tokens, with no introductory schedule shown. **GPT-6.2-sol** arrived on GPT-6.1-sol's figures to the cent and is carried in the snapshot without a row. No other base or cache-read price moved.
 
@@ -121,7 +130,7 @@ Every cell in the table below except the `h = 0%` column is computed by us from 
 
 > Three rows arrived on 2026-09-28. **Claude Opus 5.5** is the first Anthropic model on a 0.05x cache-read multiplier, between Fable 5.1's 0.025x and the 0.1x the rest of the line carries, and it undercuts Claude Opus 5 on base price and cache read at once. **GPT-6-sol** lands on GPT-5.6-terra's figures exactly, and **GPT-6-luna** on Gemini 2.5 Flash-Lite's, so both add a row without adding a distinct effective-price curve. **Grok 4.7** also arrived, on Grok 4.6's base and cache read to the cent; like Claude Mythos 5.1 it is carried in our snapshot without a row here, because a duplicate curve tells a reader nothing the row above it does not.
 
-> Both Gemini 3.x Flash rows are promotional through 2026-12-31 and double on 2027-01-01, and Gemini 4 Argon doubles a month earlier, on 2026-12-01 — between them those dates will move every Google figure in this table except the two Gemini 2.5 rows.
+> Both Gemini 3.x Flash rows are promotional through 2026-12-31 and double on 2027-01-01, to $1.50 / $0.15. Gemini 4 Argon's and Carbon's doubling, due a month earlier, took effect on 2026-12-01 as published.
 
 > DeepSeek's rows are off-peak; peak hours (01:00–04:00 and 06:00–10:00 UTC, weekdays only — DeepSeek states weekends and Chinese public holidays are off-peak in full) bill exactly double on both the base and the cache read, so the effective columns scale but the discount does not. The DeepSeek flash row is new in identity as well as price: on 2026-09-14 DeepSeek retired v4-flash and now serves that name from DeepSeek-V4.1-Flash, so this row's figures describe a different model than the same row did last week.
 
@@ -135,7 +144,7 @@ The per-token discount is only one of four cost dimensions, and the other three 
 |---|---|---|---|---|---|
 | Anthropic | 1.25x (5 min), 2x (1 h) | None | 5 min or 1 h | `cache_control` | 512–4,096 by model |
 | OpenAI | 1.25x on GPT-5.6+; none before | None | ≥ 30 min (GPT-5.6+) | Automatic | 1,024 |
-| Google | Not published | $1.00–$4.50 per 1M tokens/hour | Not published | Implicit, on by default | 2,048–4,096 |
+| Google | None; 1.25x on Gemini 4 from 2027-01-12 | $1.00–$4.50 per 1M tokens/hour | Not published; Gemini 4 default min. 5 min from 2027-01-12 | Implicit, on by default | 2,048–4,096 |
 | xAI | Not published | Not published | Not published (eviction-based) | Automatic, keyed | Not published |
 | DeepSeek | Not published | Not published | "Hours to days", not guaranteed | Automatic | Not published |
 | Mistral | Not published | Not published | Not published | Not published | Not published |
@@ -156,7 +165,9 @@ On 2026-10-14 the last of the three followed, and Anthropic's schedule lost its 
 
 On 2026-11-10 both vendors took the deeper multipliers one step further down their own lines. Anthropic's 0.025x moved from a $10.00 model to an $8.00 one with Fable 5.2, and OpenAI's 0.05x from a $2.00 model to a $1.00 one with GPT-6.1-terra. In both cases the newest model in the line got the deep discount, as before. On 2026-11-17 Google did the same: Gemini 4 Hydrogen carries Argon's 0.05x on a $1.50 base. On 2026-11-23 OpenAI took 0.05x to the top of its line with GPT-6.2-astra, and Google added Gemini 4 Neon at 0.05x on a $3.00 base.
 
-The vendors past 90% now sit at both ends of the price list and, since October 5, crowd the middle of it: three of the 29 rows here are $2.00 models discounted 95%, and others sit at $8.00, $3.00, $1.50 and $1.00. A deep cache discount at the bottom of the market is a share play on volume. The same discount at $10.00 base is aimed at a buyer whose bill is mostly re-sent context and who is not shopping on sticker price at all — and as the crossover table below shows, it is steep enough to put a $10.00 model under a $5.00 one.
+On 2026-12-01 the deeper multiplier met its first scheduled price increase, and it held. Google doubled Gemini 4 Argon and Carbon on base and cache read alike, so the discount stayed at 95% while both figures moved. A vendor raising a price could have widened its margin on cache reads by doubling only the base. Google did not. That suggests, though Google has not said so, that the 0.05x is meant as a lasting term of the Gemini 4 line rather than an introductory one.
+
+The vendors past 90% now sit at both ends of the price list and, since October 5, crowd the middle of it: two of the 28 rows here are $2.00 models discounted 95%, and others sit at $8.00, $4.00, $3.00, $1.50 and $1.00. A deep cache discount at the bottom of the market is a share play on volume. The same discount at $10.00 base is aimed at a buyer whose bill is mostly re-sent context and who is not shopping on sticker price at all — and as the crossover table below shows, it is steep enough to put a $10.00 model under a $5.00 one.
 
 xAI is the counter-movement. Grok 4.5's cache read fell from $0.50 to $0.30 between our 2026-07-16 and 2026-07-28 snapshots, taking it from 75% toward the herd, and then Grok 4.6 launched on 2026-08-17 at the same $2.00 base with a $0.50 cache read — back to 75%. The newer model is strictly worse on the axis the market says it competes on.
 
@@ -166,66 +177,74 @@ Those two facts interact in a way the documentation does not resolve. OpenAI's g
 
 **Storage is Google's version of the same charge, moved in time.** Google takes no write fee and instead bills $1.00 per 1M cached tokens per hour, rising to $4.50 on Gemini 2.5 Pro and 3.1 Pro. For an agent that keeps a 200K-token context warm all day, that is a real line item that never appears in a per-token comparison. Anthropic front-loads the same economics into the write; Google meters it. Neither is hidden, but they are not comparable without doing the arithmetic yourself — which is the point of this page.
 
+That split is about to narrow. From 2027-01-12 Google bills a cache write on every Gemini 4 model at 1.25x the service tier's base input rate, Anthropic's 5-minute multiplier, and sets a default minimum 5-minute TTL for the 95% read discount. The Gemini 4 models cache implicitly only, so this is the combination the OpenAI paragraph above describes: automatic caching with a paid write. Like OpenAI, Google offers a way out: its notice says cache writes can be opted out of in advance, so a one-shot workload on Gemini 4 has a decision to make before January 12.
+
 ## Where the Ranking Flips
 
 Cache hit rate does not merely scale costs down uniformly. It reorders them, because providers discount by different amounts from different starting points.
 
-On 2026-08-03 five pairs crossed inside the 0–100% range and three of them crossed in the same 83–85% band. DeepSeek's August rise pushed every budget-tier crossover out past 97%, and this page reported that the flip had stopped happening where agents run. **That lasted four weeks.** Thirty-two pairs now cross. The lowest, at 66.7%, arrived on 2026-11-17, and the second-lowest, at 74.1%, on 2026-11-23:
+On 2026-08-03 five pairs crossed inside the 0–100% range and three of them crossed in the same 83–85% band. DeepSeek's August rise pushed every budget-tier crossover out past 97%, and this page reported that the flip had stopped happening where agents run. **That lasted four weeks.** Thirty-two pairs now cross. The lowest, at 66.7%, arrived on 2026-11-17, and the second-lowest, at 74.1%, on 2026-11-23. The 2026-12-14 recomputation kept the count at thirty-two, with three pairs out, three in and two moved:
 
 | Cheaper below the crossover | Cheaper above it | Crossover hit rate (jsonhouse derived) | Effective price at crossover (jsonhouse derived) |
 |---|---|---|---|
 | Grok 4.3 | Gemini 4 Hydrogen | 66.7% | $0.5500 / 1M |
 | Grok 4.6 | Gemini 4 Neon | 74.1% | $0.8889 / 1M |
 | Grok 4.6 | Claude Opus 5.5 | 87.0% | $0.6957 / 1M |
+| Grok 4.6 | Gemini 4 Carbon | 87.0% | $0.6957 / 1M |
 | Grok 4.5 | Gemini 4 Neon | 87.0% | $0.5217 / 1M |
-| Gemini 2.5 Flash-Lite | DeepSeek flash | 87.7% | $0.0211 / 1M |
-| GPT-6-luna | DeepSeek flash | 87.7% | $0.0211 / 1M |
 | Claude Haiku 5.5 | DeepSeek flash | 87.7% | $0.0211 / 1M |
-| Grok 4.3 | GPT-6.1-sol | 88.2% | $0.3235 / 1M |
+| GPT-6-luna | DeepSeek flash | 87.7% | $0.0211 / 1M |
+| Gemini 2.5 Flash-Lite | DeepSeek flash | 87.7% | $0.0211 / 1M |
 | Grok 4.3 | Claude Sonnet 5.5 | 88.2% | $0.3235 / 1M |
-| Grok 4.3 | Gemini 4 Argon | 88.2% | $0.3235 / 1M |
-| Claude Opus 5 | Claude Fable 5.2 | 90.9% | $0.9091 / 1M |
+| Grok 4.3 | GPT-6.1-sol | 88.2% | $0.3235 / 1M |
 | Gemini 3.8 Flash | GPT-6.1-terra | 90.9% | $0.1364 / 1M |
 | Gemini 3.6 Flash | GPT-6.1-terra | 90.9% | $0.1364 / 1M |
+| Claude Opus 5 | Claude Fable 5.2 | 90.9% | $0.9091 / 1M |
+| GPT-5.6-sol | Claude Fable 5.2 | 90.9% | $0.9091 / 1M |
 | GPT-6.2-astra | Claude Fable 5.1 | 93.0% | $0.9302 / 1M |
 | Mistral Large 4 | GPT-6.1-terra | 93.8% | $0.1094 / 1M |
 | Claude Opus 5 | Claude Fable 5.1 | 95.2% | $0.7143 / 1M |
-| Grok 4.6 | GPT-5.6-sol | 95.2% | $0.5714 / 1M |
-| Grok 4.6 | Claude Fable 5.2 | 95.2% | $0.5714 / 1M |
-| GPT-5.6-sol | Claude Fable 5.2 | 95.2% | $0.5714 / 1M |
+| GPT-5.6-sol | Claude Fable 5.1 | 95.2% | $0.7143 / 1M |
 | Grok 4.5 | Claude Opus 5.5 | 95.2% | $0.3810 / 1M |
-| Claude Haiku 4.5 | Gemini 4 Hydrogen | 95.2% | $0.1429 / 1M |
+| Grok 4.5 | Gemini 4 Carbon | 95.2% | $0.3810 / 1M |
 | Claude Sonnet 5 | Gemini 4 Neon | 95.2% | $0.2857 / 1M |
-| GPT-6-sol | Gemini 4 Neon | 95.2% | $0.2857 / 1M |
 | GPT-5.6-terra | Gemini 4 Neon | 95.2% | $0.2857 / 1M |
+| GPT-6-sol | Gemini 4 Neon | 95.2% | $0.2857 / 1M |
+| Claude Haiku 4.5 | Gemini 4 Hydrogen | 95.2% | $0.1429 / 1M |
+| Grok 4.6 | Claude Fable 5.2 | 95.2% | $0.5714 / 1M |
 | Claude Opus 5 | GPT-6.2-astra | 96.8% | $0.6452 / 1M |
+| GPT-5.6-sol | GPT-6.2-astra | 96.8% | $0.6452 / 1M |
 | Grok 4.6 | Claude Fable 5.1 | 97.0% | $0.5455 / 1M |
 | Grok 4.3 | Gemini 4 Neon | 97.2% | $0.2292 / 1M |
-| GPT-5.6-sol | Claude Fable 5.1 | 97.6% | $0.4878 / 1M |
-| Gemini 2.5 Flash | DeepSeek v4-pro | 97.8% | $0.0359 / 1M |
 | Grok 4.6 | GPT-6.2-astra | 98.4% | $0.5246 / 1M |
 | Grok 4.5 | Claude Fable 5.2 | 98.4% | $0.3279 / 1M |
 | Grok 4.5 | Claude Fable 5.1 | 99.4% | $0.3106 / 1M |
 
-**Gemini 4 Neon adds the second-lowest crossover, 74.1%, against Grok 4.6.** Neon costs $1.00 more on base, but discounts a cache read 95% to Grok 4.6's 75%, so once about three-quarters of input is cached the $3.00 model is cheaper. It also passes Grok 4.5 at 87.0%, Grok 4.3 at 97.2%, and the three $2.00 rows on the 90% curve at 95.2%. Against the $2.00 / 95% curve it has no crossover, because those rows are cheaper on both figures.
+**The December price clocks moved five pairs and changed no headline.** GPT-5.6-sol now sits on Claude Opus 5's figures to the cent, so it inherits Opus 5's crossovers. Against Claude Fable 5.2 it moved from 95.2% to 90.9%, against Fable 5.1 from 97.6% to 95.2%, and it gained a new one against GPT-6.2-astra at 96.8%. It lost its crossover with Grok 4.6, because both now carry a $0.50 cache read and Grok 4.6 is $3.00 cheaper on base, so Grok 4.6 wins at every hit rate.
 
-**GPT-6.2-astra crosses only at the top of the list.** At $8.00 / $0.40 it passes Claude Fable 5.1 below 93.0%, Claude Opus 5 above 96.8% and Grok 4.6 above 98.4%. Claude Fable 5.2, at the same $8.00 base with half the cache read, beats it at every hit rate.
+Gemini 4 Carbon now sits on Claude Opus 5.5's figures. It inherits Opus 5.5's 87.0% against Grok 4.6 and 95.2% against Grok 4.5, and it no longer crosses Grok 4.3: both cache-read at $0.20, so Grok 4.3's lower base wins everywhere. Gemini 2.5 Flash × DeepSeek v4-pro (97.8%) left with the Gemini 2.5 Flash row. The lowest crossover, the second-lowest and the budget hinge did not move.
 
-**Gemini 4 Hydrogen sets the lowest crossover on the page at 66.7%.** Grok 4.3 is $0.25 cheaper on base, but Hydrogen discounts a cache read 95% to Grok 4.3's 84%, so once two-thirds of input is served from cache the $1.50 model is the cheaper one. Most agents with a stable system prompt clear that without trying. Hydrogen also beats every $2.00 row at every hit rate, because it is cheaper on base and on cache read at once. That includes the $2.00 / 95% curve its own vendor sells as Argon and Carbon. Against Claude Haiku 4.5 it crosses at 95.2%, and GPT-6.1-terra ($1.00 / $0.05) beats it on both figures.
+**Gemini 4 Neon adds the second-lowest crossover, 74.1%, against Grok 4.6.** Neon costs $1.00 more on base, but discounts a cache read 95% to Grok 4.6's 75%, so once about three-quarters of input is cached the $3.00 model is cheaper. It also passes Grok 4.5 at 87.0%, Grok 4.3 at 97.2%, and the three $2.00 rows on the 90% curve at 95.2%. Against the $2.00 / 95% curve it has no crossover, because those rows are cheaper on both figures. Since 2026-12-01 Neon is itself cheaper on both figures than Gemini 4 Carbon, so Google's $3.00 model now beats its $4.00 one at every hit rate.
+
+**GPT-6.2-astra crosses only at the top of the list.** At $8.00 / $0.40 it passes Claude Fable 5.1 below 93.0%, Claude Opus 5 and now GPT-5.6-sol above 96.8%, and Grok 4.6 above 98.4%. GPT-6.3-astra, added 2026-12-14 on the same figures, crosses at the same points. Claude Fable 5.2, at the same $8.00 base with half the cache read, beats it at every hit rate.
+
+**Gemini 4 Hydrogen sets the lowest crossover on the page at 66.7%.** Grok 4.3 is $0.25 cheaper on base, but Hydrogen discounts a cache read 95% to Grok 4.3's 84%, so once two-thirds of input is served from cache the $1.50 model is the cheaper one. Most agents with a stable system prompt clear that without trying.
+
+Hydrogen also beats every $2.00 row at every hit rate, because it is cheaper on base and on cache read at once. That included the $2.00 / 95% curve its own vendor sold as Argon and Carbon until 2026-12-01; since their doubling it beats Carbon by a wider margin, $0.1463 against $0.3900 at `h = 95%`. Against Claude Haiku 4.5 it crosses at 95.2%, and GPT-6.1-terra ($1.00 / $0.05) beats it on both figures.
 
 **Four crossovers left with a row on 2026-11-10, not with a price.** Grok 4.3 × Mistral Medium 3.5 at 83.3%, and Medium 3.5's three 90.9% crossovers with the $2.00 / 95% curve, are gone because Mistral's new pricing page no longer lists the model. No figure on either side moved. These pairs may still exist on a Mistral invoice, but this page records only prices it can read off a vendor page.
 
-**Claude Fable 5.2 pulls the top-tier crossovers down without dropping the discount.** It keeps Fable 5.1's 97.5% on a base $2.00 lower, so it is cheaper than Fable 5.1 at every hit rate and has no crossover with it. Against Claude Opus 5 it crosses at 90.9%, where Fable 5.1 needed 95.2%. Against GPT-5.6-sol and Grok 4.6 it crosses at 95.2%, and against Grok 4.5 at 98.4%.
+**Claude Fable 5.2 pulls the top-tier crossovers down without dropping the discount.** It keeps Fable 5.1's 97.5% on a base $2.00 lower, so it is cheaper than Fable 5.1 at every hit rate and has no crossover with it. Against Claude Opus 5 it crosses at 90.9%, where Fable 5.1 needs 95.2%, and since 2026-12-07 it crosses GPT-5.6-sol at the same 90.9%. Against Grok 4.6 it crosses at 95.2%, and against Grok 4.5 at 98.4%.
 
 **GPT-6.1-terra brings a 95% discount down to the $1.00 tier.** It ties Claude Haiku 4.5 on base at $1.00 and halves its cache read, so it wins at every hit rate. It also beats Grok 4.3 outright, cheaper on both figures. Against the two Gemini 3.x Flash rows ($0.75 / $0.075) it crosses at 90.9%, and against Mistral Large 4 at 93.8%.
 
 **Mistral Large 4 beats both Gemini 3.x Flash rows at every hit rate.** It is $0.05 cheaper on base with the same 90% discount, so its cache read is lower too, and there is no crossover between them. That holds only while Large 4 stays at $0.70; on 2026-10-26 its base was nearly double.
 
-**The $2.00 / 95% curve still has three vendors on it.** Gemini 4 Carbon joined on 2026-11-17 on Argon's figures, so Google now has two models on it. Claude Sonnet 5.5, GPT-6.1-sol and Gemini 4 Argon share every figure, so each passes Grok 4.3 at 88.2%, and none has a crossover left with a Mistral row. Claude Haiku 5.5 sits on Flash-Lite's figures and inherits its 87.7% crossover with DeepSeek flash.
+**The $2.00 / 95% curve is down to two vendors.** Google had two models on it from 2026-11-17, Argon and Carbon, and both left on 2026-12-01 when their figures doubled. Claude Sonnet 5.5 and GPT-6.1-sol share every figure, with GPT-6.2-sol carried on the same, so each passes Grok 4.3 at 88.2%, and neither has a crossover left with a Mistral row. Claude Haiku 5.5 sits on Flash-Lite's figures and inherits its 87.7% crossover with DeepSeek flash.
 
 **The budget crossover came back 10 points.** Flash-Lite × DeepSeek moved from 97.6% to 87.7%, because DeepSeek cut base and cache read together: the sticker gap against Flash-Lite narrowed from $0.12 to $0.05 while the discount slope stayed steep. That is the same tool working in the direction it is designed for, after four weeks of working against itself. One crossover vanished in the process — GPT-5.6-luna × DeepSeek at 60.6% is gone, because `deepseek-flash` now beats luna on base price and on cache read simultaneously, and a model losing on both axes cannot win at any hit rate.
 
-**The lowest flagship crossover is Grok 4.6 × Claude Opus 5.5.** It crosses at 87.0%, below the 87.7% budget hinge, and every flagship crossover recorded before it needed 95% or more. The mechanism is the one xAI has been running against itself for two months: Opus 5.5 discounts a cache read 95%, Grok 4.6 discounts 75%, and a 20-point gap in the discount overcomes a 2x gap in sticker price once most of the prompt is cached. A shallow cache discount has stopped being a footnote on a cheap model and become the reason it loses.
+**The lowest flagship crossover is Grok 4.6 × Claude Opus 5.5, and since 2026-12-01 Gemini 4 Carbon shares it.** It crosses at 87.0%, below the 87.7% budget hinge, and every flagship crossover recorded before it needed 95% or more. The mechanism is the one xAI has been running against itself for two months: Opus 5.5 discounts a cache read 95%, Grok 4.6 discounts 75%, and a 20-point gap in the discount overcomes a 2x gap in sticker price once most of the prompt is cached. A shallow cache discount has stopped being a footnote on a cheap model and become the reason it loses.
 
 **Claude Opus 5 has no crossover with Claude Opus 5.5 at all, and that absence is the finding.** Opus 5.5 is cheaper on base ($4.00 against $5.00) and on cache read ($0.20 against $0.50) simultaneously, so it wins at every hit rate from 0% to 100%. A crossover needs each model to be better somewhere; here one is better everywhere. The Fable 5.1 × Opus 5 inversion this page recorded three weeks ago still holds as arithmetic, but the buyer it was aimed at now has a row that beats both without needing a 95% hit rate to get there.
 
@@ -247,8 +266,8 @@ Less than it looks, if you reuse anything at all. For a prefix written once and 
 
 | Write multiplier | Who | Break-even |
 |---|---|---|
-| None | OpenAI pre-5.6, Google, and providers publishing no write fee | N ≥ 2 calls |
-| 1.25x | Anthropic 5-minute, OpenAI GPT-5.6+ | N ≥ 2 calls |
+| None | OpenAI pre-5.6, Google (Gemini 4 until 2027-01-12), and providers publishing no write fee | N ≥ 2 calls |
+| 1.25x | Anthropic 5-minute, OpenAI GPT-5.6+, Google Gemini 4 from 2027-01-12 | N ≥ 2 calls |
 | 2x | Anthropic 1-hour | N ≥ 3 calls |
 
 A worked example makes the scale concrete. A 50,000-token system prompt sent on 1,000 calls costs $100.00 of input on Claude Sonnet 5 with no caching. With the 5-minute cache and its 1.25x write, it costs $10.12 — an 89.9% saving, within a tenth of a point of the headline 90% despite paying the write premium. The write is amortized over 999 reads and disappears.
@@ -271,23 +290,29 @@ GPT-6.1-sol, a week later, shows the strategy spreading and taking a form that i
 
 October 14 made that the norm rather than the exception. Anthropic halved Sonnet 5.5's cache read without touching its list price, and Google launched its newest model straight onto the same 0.05x. Three vendors now sell an identical $2.00 / $10.00 sticker with a 95% cache discount behind it, beside two rows at the same sticker that discount 90%. On a price list those five rows are indistinguishable; at a 95% hit rate the first three cost a third less.
 
-November 17 took the move one tier down at Google. Gemini 4 Hydrogen carries Argon's 0.05x on a $1.50 base, which produces a row that beats every $2.00 model on this page at every hit rate and crosses Grok 4.3 at 66.7%. Unlike Argon and Carbon, its page shows no introductory schedule, so on 2026-12-01, as published, its lead over them widens rather than closes.
+November 17 took the move one tier down at Google. Gemini 4 Hydrogen carries Argon's 0.05x on a $1.50 base, which produces a row that beats every $2.00 model on this page at every hit rate and crosses Grok 4.3 at 66.7%. Unlike Argon and Carbon, its page shows no introductory schedule, so on 2026-12-01, as published, its lead over them would widen rather than close. It did: Carbon now costs $0.3900 per 1M effective input tokens at `h = 95%`, Hydrogen $0.1463.
+
+December 14 shows where the two November clocks left their rows, and both landed on an Anthropic curve. GPT-5.6-sol went back to $5.00 / $0.50, Claude Opus 5's figures to the cent. Gemini 4 Carbon doubled to $4.00 / $0.20, Claude Opus 5.5's figures to the cent. Two vendors' promotional rates expired onto prices a third vendor already charges. Whether that is coincidence or price-matching, the page cannot say, but it means the end of a promotion here did not open a new price point; it closed onto an existing one.
 
 ## How to Choose: Recommendations by Workload
 
 **Stateless, high-volume extraction (hit rate near 0%).** Rank on sticker price and ignore this page's other columns. Gemini 2.5 Flash-Lite, GPT-6-luna and Claude Haiku 5.5 tie at $0.10, then DeepSeek flash ($0.15) and GPT-5.6-luna ($0.20). Haiku 5.5's figure holds only below 100,000 prompt tokens.
 
-**Long-running agents with a stable system prompt (hit rate above 85%).** The order inverts again, and the hinge is 87.7%. At `h = 95%` it is DeepSeek flash ($0.0104), then Gemini 2.5 Flash-Lite, GPT-6-luna and Claude Haiku 5.5 tied ($0.0145 each), GPT-5.6-luna ($0.0290), Gemini 2.5 Flash ($0.0435), DeepSeek v4-pro ($0.0539). Measure your hit rate before choosing: the two leaders swap across 87.7%, and this crossover has now moved three times in six weeks. Note also that the DeepSeek row has changed model twice under one id — from v4-flash to DeepSeek-V4.1-Flash on 2026-09-14, then to the V4.1-Flash-1017 build on 2026-10-17 — so a benchmark you ran before either date no longer describes what you would be buying.
+**Long-running agents with a stable system prompt (hit rate above 85%).** The order inverts again, and the hinge is 87.7%. At `h = 95%` it is DeepSeek flash ($0.0104), then Gemini 2.5 Flash-Lite, GPT-6-luna and Claude Haiku 5.5 tied ($0.0145 each), GPT-5.6-luna ($0.0290), DeepSeek v4-pro ($0.0539). Measure your hit rate before choosing: the two leaders swap across 87.7%, and this crossover has now moved three times in six weeks. Note also that the DeepSeek row has changed model twice under one id — from v4-flash to DeepSeek-V4.1-Flash on 2026-09-14, then to the V4.1-Flash-1017 build on 2026-10-17 — so a benchmark you ran before either date no longer describes what you would be buying.
 
 **Heavy-context work on Claude (hit rate above 85%).** Start at Claude Opus 5.5, not Claude Opus 5. It is cheaper on base and on cache read at once, so it wins at every hit rate, and at `h = 95%` it costs $0.3900 per 1M effective input tokens against Opus 5's $0.7250 — a 46% difference on a row that also carries the lower sticker price. The only reason left to run Opus 5 is a pinned revision you have already qualified.
 
 The same now holds one tier down: Claude Sonnet 5.5 matches Sonnet 5's base and halves its cache read, so at `h = 95%` it costs $0.1950 against $0.2900. Claude Haiku 5.5 is the cheapest Claude row here at $0.0145, but only while the whole prompt — cached tokens included — stays under 100,000 tokens; a heavy-context agent above that pays $0.50 base and $0.05 cache read.
 
-**Agents on a $2.00 tier.** Claude Sonnet 5.5, GPT-6.1-sol and Gemini 4 Argon now share one curve, so the vendor choice at this price is a capability question, not a cost one — with the caveat that Argon's and Carbon's figures double on 2026-12-01. On OpenAI, move from GPT-6-sol to GPT-6.1-sol if your workload caches at all. The list price is identical, so nothing on the invoice gets worse, and at `h = 95%` the effective input price falls from $0.2900 to $0.1950 — a third lower. As with any successor id, re-qualify output quality before switching; this page measures cost, not behaviour.
+**Agents on a $2.00 tier.** Claude Sonnet 5.5 and GPT-6.1-sol (with GPT-6.2-sol) share one curve, so the vendor choice at this price is a capability question, not a cost one. Gemini 4 Argon and Carbon are no longer on it: since 2026-12-01 they cost $4.00 / $0.20, double the curve at every hit rate, and Argon routes to Carbon from 2026-12-15. On OpenAI, move from GPT-6-sol to GPT-6.1-sol if your workload caches at all. The list price is identical, so nothing on the invoice gets worse, and at `h = 95%` the effective input price falls from $0.2900 to $0.1950 — a third lower. As with any successor id, re-qualify output quality before switching; this page measures cost, not behaviour.
 
 Before settling on that tier, price Gemini 4 Hydrogen: at $1.50 / $0.075 it is cheaper than all of them at every hit rate, $0.1463 against $0.1950 at `h = 95%`. Whether it matches them on output quality is a separate question this page does not answer.
 
-**Flagship work above an 87% hit rate, whoever your vendor is.** Compare on the effective column rather than the base price, because this is where the ranking now inverts. Claude Opus 5.5 passes Grok 4.6 at 87.0% and Grok 4.5 at 95.2% despite costing twice their base rate. If your prompts are mostly re-sent context, a $2.00 model on a 75% cache discount is more expensive than a $4.00 model on a 95% one. Gemini 4 Neon makes the same point at $3.00: it passes Grok 4.6 at 74.1%. At the $8.00 tier, Claude Fable 5.2 beats GPT-6.2-astra at every hit rate, $0.5900 against $0.7800 at `h = 95%`.
+**Flagship work above an 87% hit rate, whoever your vendor is.** Compare on the effective column rather than the base price, because this is where the ranking now inverts. Claude Opus 5.5 passes Grok 4.6 at 87.0% and Grok 4.5 at 95.2% despite costing twice their base rate. If your prompts are mostly re-sent context, a $2.00 model on a 75% cache discount is more expensive than a $4.00 model on a 95% one. Gemini 4 Neon makes the same point at $3.00: it passes Grok 4.6 at 74.1%. Gemini 4 Carbon now ties Opus 5.5 at every hit rate, so between those two the choice is about output, not price.
+
+At the $8.00 tier, Claude Fable 5.2 beats GPT-6.2-astra and GPT-6.3-astra at every hit rate, $0.5900 against $0.7800 at `h = 95%`. GPT-5.6-sol's promotion has ended, and on Claude Opus 5's figures it now loses to Opus 5.5 and Carbon at every hit rate.
+
+**One-shot long prompts on Gemini 4 after January 12, 2027.** Decide before that date whether to opt out of cache writes. A prompt that is never re-read gains nothing from the 95% read discount and, from that date, pays 1.25x base input for the write.
 
 **One-shot long prompts on OpenAI GPT-5.6+.** Measure `cache_write_tokens` on a representative request before assuming caching is free. If the prompt is never reused, `prompt_cache_options.mode` set to `explicit` is the documented way to suppress the implicit breakpoint.
 
@@ -305,8 +330,8 @@ Before settling on that tier, price Gemini 4 Hydrogen: at $1.50 / $0.075 it is c
 - **Mistral's cache price enters this page on 2026-10-14, and its row changed model on 2026-11-10.** Medium 3.5 left when Mistral's new pricing page stopped listing it, and Large 4 replaced it, so the Mistral row has no continuous history here. Its write, storage and TTL terms remain unpublished.
 - **Prices are list prices** at the standard non-batch tier. Batch discounts and negotiated enterprise rates are excluded.
 - **The effective price is per token, and a token is not a constant amount of text.** Anthropic states that Claude 4.7 and later models count roughly 30% more tokens for the same input than Sonnet 4.6 and earlier, so the Claude rows here are not all denominated in the same unit. The discount percentages are unaffected — they are ratios within a single model — but comparing an effective price across that line understates the newer models.
-- **Coverage is 29 models across six providers**, chosen to span every tier and every disclosure pattern rather than to be exhaustive.
-- **Several rows are conditional prices.** Gemini 3.6 and 3.8 Flash are promotional through 2026-12-31 and Gemini 4 Argon (with Gemini 4 Carbon, carried without a row) through 2026-11-30, each doubling after; GPT-5.6-sol's rate is promotional until 2026-11-30; Gemini 2.5 Flash is routed to Gemini 3.5 Flash-Lite from 2026-12-01; Claude Haiku 5.5's figures apply only to prompts up to 100,000 tokens; DeepSeek's figures are off-peak and bill double during weekday peak UTC windows. Both effective columns and crossovers move with them.
+- **Coverage is 28 models across six providers**, chosen to span every tier and every disclosure pattern rather than to be exhaustive.
+- **Several rows are conditional prices.** Gemini 3.6 and 3.8 Flash are promotional through 2026-12-31 and double on 2027-01-01; the Gemini 4 row is Carbon, which also receives `gemini-4-argon` traffic from 2026-12-15; Claude Haiku 5.5's figures apply only to prompts up to 100,000 tokens; DeepSeek's figures are off-peak and bill double during weekday peak UTC windows. Both effective columns and crossovers move with them.
 - **The DeepSeek flash row changed model, not just price, on 2026-09-14, and changed model again at an unchanged price on 2026-10-17.** Its figures are comparable to the previous v4-flash row as a line item on an invoice, but not as a measurement of the same product. Week-over-week deltas on that row should be read as a substitution, and a flat week on it does not mean the same model.
 
 ## Update Cadence and Changelog
@@ -315,6 +340,9 @@ This page is refreshed **weekly** from the same snapshot series that backs our p
 
 | Date | Change |
 |---|---|
+| 2026-12-14 | **Two rows repriced upward on dated schedules, one row left, and the crossover set held at thirty-two pairs with five of them changed.** Collected Monday 2026-12-14; this entry also carries the changes first observed on 2026-12-07, which this page did not collect. **GPT-5.6-sol** $4.00 / $0.40 → $5.00 / $0.50 (90%) as its promotion ended on 2026-11-30, giving $2.7500 / $1.4000 / $0.7250 at h = 50% / 80% / 95%, Claude Opus 5's figures. **Gemini 4 Argon and Carbon** $2.00 / $0.10 → $4.00 / $0.20 (95%) as scheduled on 2026-12-01, giving $2.1000 / $0.9600 / $0.3900, Claude Opus 5.5's figures; the row now shows **Gemini 4 Carbon**, because Google routes `gemini-4-argon` to `gemini-4-carbon` from 2026-12-15. Removed: **Gemini 2.5 Flash**, gone from Google's pricing page after its 2026-12-01 routing to Gemini 3.5 Flash-Lite. **GPT-6.3-astra** arrived on GPT-6.2-astra's $8.00 / $0.40 and is carried in the snapshot without a row. The table goes from 29 models to 28. Every other base and cache-read price holds. Crossovers, recomputed exhaustively over all 28 rows: moved — GPT-5.6-sol × Claude Fable 5.2 95.2% → 90.9% and GPT-5.6-sol × Claude Fable 5.1 97.6% → 95.2%; left — Grok 4.6 × GPT-5.6-sol (95.2%), Grok 4.3 × Gemini 4 Argon (88.2%) and Gemini 2.5 Flash × DeepSeek v4-pro (97.8%); new — Grok 4.6 × Gemini 4 Carbon at 87.0%, Grok 4.5 × Gemini 4 Carbon at 95.2% and GPT-5.6-sol × GPT-6.2-astra at 96.8%. The lowest (66.7%), second-lowest (74.1%) and the budget hinge (87.7%) are unchanged. Newly recorded caching term: from 2027-01-12 cache writes on all Gemini 4 models cost 1.25x the service tier's base input rate, with a default minimum 5-minute TTL for the 0.05x read discount and an advance opt-out, read from Google's pricing page on 2026-12-14 and 2026-12-17. Every changed row was re-read on the live pages on 2026-12-17. Other caching mechanics were not re-read and are unchanged from 2026-08-03. |
+| 2026-12-07 | **Not collected.** This page skipped its weekly refresh; the changes that week (GPT-5.6-sol's promotion ending, Gemini 4 Argon and Carbon doubling, Gemini 2.5 Flash leaving) are folded into the 2026-12-14 entry above. From 2026-12-01 until this edition, the GPT-5.6-sol, Gemini 4 Argon and Gemini 2.5 Flash rows here showed prices that no longer applied. The miss is recorded rather than backfilled. |
+| 2026-11-30 | **Not collected.** This page skipped its weekly refresh. No base or cache-read price on any of its 29 rows moved that week, so no figure in the 2026-11-23 table was wrong while the gap stood. The miss is recorded rather than backfilled. |
 | 2026-11-23 | **Two rows arrived, and the crossover set went from twenty-three pairs to thirty-two.** Collected Monday 2026-11-23. Added: **GPT-6.2-astra** at $8.00 / $0.40 (95%), giving $4.2000 / $1.9200 / $0.7800 at h = 50% / 80% / 95%; **Gemini 4 Neon** at $3.00 / $0.15 (95%), giving $1.5750 / $0.7200 / $0.2925. **GPT-6.2-sol** arrived on GPT-6.1-sol's $2.00 / $0.10 and is carried in the snapshot without a row. The table goes from 27 models to 29. Every other base and cache-read price holds. Crossovers, recomputed exhaustively, nine new: **Grok 4.6 × Gemini 4 Neon at 74.1%**, now second-lowest; Grok 4.5 × Neon at 87.0%; Claude Sonnet 5, GPT-6-sol and GPT-5.6-terra × Neon at 95.2%; Grok 4.3 × Neon at 97.2%; GPT-6.2-astra × Claude Fable 5.1 at 93.0%; Claude Opus 5 × GPT-6.2-astra at 96.8%; Grok 4.6 × GPT-6.2-astra at 98.4%. The lowest, Grok 4.3 × Gemini 4 Hydrogen at 66.7%, is unchanged. Google's caching page lists a 4,096-token minimum for Gemini 4 Neon; other caching mechanics were not re-read and are unchanged from 2026-08-03. |
 | 2026-11-17 | **One row arrived, and the lowest crossover fell from 87.0% to 66.7%.** Collected Tuesday 2026-11-17, one day after the Monday 2026-11-16 slot. Added: **Gemini 4 Hydrogen** at $1.50 / $0.075 (95%), giving $0.7875 / $0.3600 / $0.1463 at h = 50% / 80% / 95%. **Gemini 4 Carbon** arrived on Gemini 4 Argon's $2.00 / $0.10 to the cent and is carried in the snapshot without a row. The table goes from 26 models to 27. Every other base and cache-read price holds. Crossovers, recomputed exhaustively, go from twenty-one pairs to twenty-three: **Grok 4.3 × Gemini 4 Hydrogen at 66.7%**, now the lowest on the page, and Claude Haiku 4.5 × Gemini 4 Hydrogen at 95.2%. Hydrogen has no crossover with any $2.00 row, which it beats on both figures, or with GPT-6.1-terra, which beats it on both. Google's caching page, re-read for the Gemini 4 rows, lists a 4,096-token implicit-caching minimum and no explicit caching for Gemini 4 models; other caching mechanics were not re-read and are unchanged from 2026-08-03. |
 | 2026-11-10 | **Three rows arrived, one left, and the crossover set went from eighteen pairs to twenty-one.** Collected Tuesday 2026-11-10; the 2026-11-02 and 2026-11-09 collections were missed and are left as gaps. Added: **Claude Fable 5.2** at $8.00 / $0.20 (97.5%), giving $4.1000 / $1.7600 / $0.5900 at h = 50% / 80% / 95%; **GPT-6.1-terra** at $1.00 / $0.05 (95%), giving $0.5250 / $0.2400 / $0.0975; **Mistral Large 4** at $0.70 / $0.07 (90%), giving $0.3850 / $0.1960 / $0.1015. Removed: **Mistral Medium 3.5**, absent from Mistral's new pricing page (mistral.ai/pricing/api now redirects to docs.mistral.ai/inference/pricing). The table goes from 24 models to 26. Every other base and cache-read price holds. Crossovers, recomputed exhaustively: four left with Medium 3.5, including the **83.3% Grok 4.3 × Mistral Medium 3.5** that was the lowest on the page, so the lowest is again **Grok 4.6 × Claude Opus 5.5 at 87.0%**. Seven are new: Claude Opus 5 × Fable 5.2 at 90.9%; Gemini 3.8 Flash and 3.6 Flash × GPT-6.1-terra at 90.9%; Mistral Large 4 × GPT-6.1-terra at 93.8%; Grok 4.6 × Fable 5.2 and GPT-5.6-sol × Fable 5.2 at 95.2%; Grok 4.5 × Fable 5.2 at 98.4%. No crossover exists between Fable 5.2 and Fable 5.1, GPT-6.1-terra and Claude Haiku 4.5 or Grok 4.3, or Mistral Large 4 and the Gemini 3.x Flash rows, because in each pair one row is cheaper on both figures. Gemini 2.5 Flash is deprecated with routing to Gemini 3.5 Flash-Lite from 2026-12-01; its figures are unchanged. Caching mechanics were not re-read and are unchanged from 2026-08-03. |
@@ -342,7 +370,7 @@ That discount applies only to the cached share of a prompt, so your realized sav
 
 ### Do you pay to write to the cache?
 
-At Anthropic, always: 1.25x base input for the 5-minute cache, 2x for the 1-hour. OpenAI introduced the same 1.25x charge with the GPT-5.6 family, having charged nothing on earlier models. Google levies no write fee but bills storage at $1.00–$4.50 per 1M cached tokens per hour. xAI, DeepSeek, and Mistral publish no write price.
+At Anthropic, always: 1.25x base input for the 5-minute cache, 2x for the 1-hour. OpenAI introduced the same 1.25x charge with the GPT-5.6 family, having charged nothing on earlier models. Google levies no write fee today but bills storage at $1.00–$4.50 per 1M cached tokens per hour. That changes on January 12, 2027 for the Gemini 4 line: its pricing page states that cache writes on all Gemini 4 models will then cost 1.25x the service tier's base input rate, and that they can be opted out of in advance. xAI, DeepSeek, and Mistral publish no write price.
 
 ### Which LLM API is cheapest for a cache-heavy agent?
 
