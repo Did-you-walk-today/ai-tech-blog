@@ -1,6 +1,9 @@
+{% comment %} `ads: false` in front matter (or page data) keeps AdSense off listing and error pages. {% endcomment %}
+{% unless page.ads == false %}
 <!-- Google AdSense -->
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4708234819958995"
      crossorigin="anonymous"></script>
+{% endunless %}
 
 {% comment %}
   Deprecated-topic pages: keep them readable and keep their outbound link equity,

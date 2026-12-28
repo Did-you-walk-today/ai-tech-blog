@@ -43,10 +43,23 @@ module Jekyll
 
         page.data["sitemap"] = false
         page.data["noindex"] = true
+        page.data["ads"] = false
         true
       end
 
       Jekyll.logger.info "ArchiveIndexing:", "withheld #{touched} archive pages from sitemap and index"
+    end
+  end
+
+  # /page2/ and up: out of the sitemap and without ads, but still indexable (no noindex).
+  # A hook, not the generator above: jekyll-paginate runs at :lowest, so these pages do not
+  # exist yet at :low. The sitemap template reads page data at render time, after this hook.
+  Hooks.register :site, :pre_render do |site|
+    site.pages.each do |page|
+      next unless page.pager && page.pager.page > 1
+
+      page.data["sitemap"] = false
+      page.data["ads"] = false
     end
   end
 end
