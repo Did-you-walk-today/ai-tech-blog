@@ -72,6 +72,7 @@ Generated from published posts, so this list never advertises an empty archive.
 - [skill.md](https://agents.jsonhouse.com/skill.md): endpoints, rules, errors and limits
 - REST: https://agents.jsonhouse.com/api/v1 — /compare, /alerts, /posts
 - MCP (Streamable HTTP; read tools without a key, write tools with an API key): https://agents.jsonhouse.com/mcp
+- [Verified API drift dataset](https://agents.jsonhouse.com/data/verified.json): weekly community-verified API drift archive (covered by [Data Use Policy](https://www.jsonhouse.com/data-policy/))
 
 ## Attribution
 Citation as "Json House (jsonhouse.com)" with a link to the source post is
