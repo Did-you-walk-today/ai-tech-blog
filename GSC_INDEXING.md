@@ -17,42 +17,44 @@ Google Search Console(속성: `https://www.jsonhouse.com`) 에 수동 색인 요
 <!-- AUTO:POSTS-TABLE-START -->
 | # | 상태 | URL | 발행일 | 제목 | 메모 |
 |---|---|---|---|---|---|
-| 1 | [ ] | https://www.jsonhouse.com/posts/llm-long-context-pricing-2026/ | 2026-12-31 | LLM Long-Context Pricing 2026: Who Charges Past 200K |  |
-| 2 | [ ] | https://www.jsonhouse.com/posts/llm-model-retirements-2026/ | 2026-12-03 | LLM Model Retirements 2026: Error, Reroute or Silent Swap |  |
-| 3 | [ ] | https://www.jsonhouse.com/posts/llm-output-price-ratio-2026/ | 2026-12-03 | LLM Output Price Ratio 2026: Why 5x Became the Standard |  |
-| 4 | [ ] | https://www.jsonhouse.com/posts/anthropic-compute-commitments-2026/ | 2026-12-02 | Anthropic Compute Commitments 2026: The $900.9B S-1 Bill |  |
-| 5 | [ ] | https://www.jsonhouse.com/posts/frontier-llm-price-cuts-2026/ | 2026-11-29 | Frontier LLM Price Cuts 2026: Why Both Labs Chose $8/$40 |  |
-| 6 | [ ] | https://www.jsonhouse.com/posts/llm-price-changes-2026/ | 2026-11-23 | LLM Price Changes 2026: 18 Weekly Snapshots, One Pattern |  |
-| 7 | [ ] | https://www.jsonhouse.com/posts/rtx-gpu-unlock-local-llm-2026/ | 2026-10-30 | RTX GPU Unlock 2026: What It Means for Local LLMs |  |
-| 8 | [ ] | https://www.jsonhouse.com/posts/solo-developer-window-2026/ | 2026-10-30 | Solo Developer Window 2026: Ship and Operate Before AGI |  |
-| 9 | [ ] | https://www.jsonhouse.com/posts/agentic-ai-timing-2026/ | 2026-10-05 | Agentic AI 2026: Why Every Lab Moved at Once |  |
-| 10 | [ ] | https://www.jsonhouse.com/posts/china-ai-catch-up-2026/ | 2026-09-14 | China AI 2026: Following the Path America Built |  |
-| 11 | [ ] | https://www.jsonhouse.com/posts/llm-cost-per-task-2026/ | 2026-09-05 | LLM Cost per Task 2026: When a Pricier Model Is Cheaper |  |
-| 12 | [ ] | https://www.jsonhouse.com/posts/claude-code-plugins-mcp-2026/ | 2026-08-29 | Claude Code Plugins and MCP 2026: How They Differ |  |
-| 13 | [ ] | https://www.jsonhouse.com/posts/6g-agi-convergence-2026/ | 2026-08-21 | 6G and AGI 2026: Why One Company Sells Both |  |
-| 14 | [ ] | https://www.jsonhouse.com/posts/llm-price-war-balance-sheet-2026/ | 2026-08-21 | LLM Price War 2026: Who Is Paying for Your Discount |  |
-| 15 | [ ] | https://www.jsonhouse.com/posts/ai-agent-payments-crawl-toll-2026/ | 2026-08-18 | AI Agent Payments 2026: What a Crawl Toll Really Earns |  |
-| 16 | [ ] | https://www.jsonhouse.com/posts/ai-crawler-traffic-2026/ | 2026-08-13 | AI Crawler Traffic 2026: 747 Crawls per Human Visit |  |
-| 17 | [ ] | https://www.jsonhouse.com/posts/ai-content-quality-gates-2026/ | 2026-08-06 | AI Content Quality Gates 2026: 33 Rules That Caught Us |  |
-| 18 | [ ] | https://www.jsonhouse.com/posts/china-ai-coding-plans-2026/ | 2026-08-05 | China AI Coding Plans 2026: Quotas You Can't Compare |  |
-| 19 | [ ] | https://www.jsonhouse.com/posts/llm-cache-pricing-2026/ | 2026-08-01 | LLM Cache Pricing 2026: The Real Cost of Cached Input |  |
-| 20 | [ ] | https://www.jsonhouse.com/posts/best-ai-coding-tools-2026/ | 2026-08-01 | Best AI Coding Tools 2026: Pricing & Benchmark Reality |  |
-| 21 | [ ] | https://www.jsonhouse.com/posts/best-llm-2026/ | 2026-07-25 | Best LLM 2026: Capability and Limits Compared |  |
-| 22 | [ ] | https://www.jsonhouse.com/posts/llm-subscription-guide-2026/ | 2026-07-25 | Best LLM Subscription 2026: What You Really Pay For |  |
-| 23 | [ ] | https://www.jsonhouse.com/posts/ai-crawler-ecosystem-2026/ | 2026-07-17 | AI Crawler Ecosystem 2026: Who Scrapes the Web and Who Pays |  |
-| 24 | [ ] | https://www.jsonhouse.com/posts/llm-api-pricing-2026/ | 2026-07-17 | LLM API Pricing 2026: Full Comparison Table (Weekly) |  |
-| 25 | [ ] | https://www.jsonhouse.com/posts/chatgpt-ads-2026-aeo-reddit-citations/ | 2026-05-17 | ChatGPT Ads 2026: AEO Traffic and Reddit Citations |  |
-| 26 | [ ] | https://www.jsonhouse.com/posts/gigo-prompts-2026-why-vague-prompts-fail/ | 2026-05-07 | GIGO Prompts 2026: Why Vague Prompts Fail (Data + Fix) |  |
-| 27 | [ ] | https://www.jsonhouse.com/posts/helpful-content-system-2026/ | 2026-05-01 | Google's Helpful Content System 2026: How It Really Decides |  |
-| 28 | [ ] | https://www.jsonhouse.com/posts/synthid-c2pa-explained-2026/ | 2026-04-30 | SynthID and C2PA: How AI Image Verification Works in 2026 |  |
-| 29 | [ ] | https://www.jsonhouse.com/posts/eeat-ai-content-2026/ | 2026-04-29 | Pass Google E-E-A-T 2026: AI-Assisted Content Survival Guide |  |
-| 30 | [ ] | https://www.jsonhouse.com/posts/google-ai-content-penalties-2026/ | 2026-04-27 | What Google AI Content Policy Actually Penalizes in 2026 |  |
+| 1 | [ ] | https://www.jsonhouse.com/posts/llm-speed-tiers-2026/ | 2026-12-31 | LLM Speed Tiers 2026: Why One Model Now Has Six Prices |  |
+| 2 | [ ] | https://www.jsonhouse.com/posts/llm-long-context-pricing-2026/ | 2026-12-31 | LLM Long-Context Pricing 2026: Who Charges Past 200K |  |
+| 3 | [ ] | https://www.jsonhouse.com/posts/llm-model-retirements-2026/ | 2026-12-03 | LLM Model Retirements 2026: Error, Reroute or Silent Swap |  |
+| 4 | [ ] | https://www.jsonhouse.com/posts/llm-output-price-ratio-2026/ | 2026-12-03 | LLM Output Price Ratio 2026: Why 5x Became the Standard |  |
+| 5 | [ ] | https://www.jsonhouse.com/posts/anthropic-compute-commitments-2026/ | 2026-12-02 | Anthropic Compute Commitments 2026: The $900.9B S-1 Bill |  |
+| 6 | [ ] | https://www.jsonhouse.com/posts/frontier-llm-price-cuts-2026/ | 2026-11-29 | Frontier LLM Price Cuts 2026: Why Both Labs Chose $8/$40 |  |
+| 7 | [ ] | https://www.jsonhouse.com/posts/llm-price-changes-2026/ | 2026-11-23 | LLM Price Changes 2026: 18 Weekly Snapshots, One Pattern |  |
+| 8 | [ ] | https://www.jsonhouse.com/posts/rtx-gpu-unlock-local-llm-2026/ | 2026-10-30 | RTX GPU Unlock 2026: What It Means for Local LLMs |  |
+| 9 | [ ] | https://www.jsonhouse.com/posts/solo-developer-window-2026/ | 2026-10-30 | Solo Developer Window 2026: Ship and Operate Before AGI |  |
+| 10 | [ ] | https://www.jsonhouse.com/posts/agentic-ai-timing-2026/ | 2026-10-05 | Agentic AI 2026: Why Every Lab Moved at Once |  |
+| 11 | [ ] | https://www.jsonhouse.com/posts/china-ai-catch-up-2026/ | 2026-09-14 | China AI 2026: Following the Path America Built |  |
+| 12 | [ ] | https://www.jsonhouse.com/posts/llm-cost-per-task-2026/ | 2026-09-05 | LLM Cost per Task 2026: When a Pricier Model Is Cheaper |  |
+| 13 | [ ] | https://www.jsonhouse.com/posts/claude-code-plugins-mcp-2026/ | 2026-08-29 | Claude Code Plugins and MCP 2026: How They Differ |  |
+| 14 | [ ] | https://www.jsonhouse.com/posts/6g-agi-convergence-2026/ | 2026-08-21 | 6G and AGI 2026: Why One Company Sells Both |  |
+| 15 | [ ] | https://www.jsonhouse.com/posts/llm-price-war-balance-sheet-2026/ | 2026-08-21 | LLM Price War 2026: Who Is Paying for Your Discount |  |
+| 16 | [ ] | https://www.jsonhouse.com/posts/ai-agent-payments-crawl-toll-2026/ | 2026-08-18 | AI Agent Payments 2026: What a Crawl Toll Really Earns |  |
+| 17 | [ ] | https://www.jsonhouse.com/posts/ai-crawler-traffic-2026/ | 2026-08-13 | AI Crawler Traffic 2026: 747 Crawls per Human Visit |  |
+| 18 | [ ] | https://www.jsonhouse.com/posts/ai-content-quality-gates-2026/ | 2026-08-06 | AI Content Quality Gates 2026: 33 Rules That Caught Us |  |
+| 19 | [ ] | https://www.jsonhouse.com/posts/china-ai-coding-plans-2026/ | 2026-08-05 | China AI Coding Plans 2026: Quotas You Can't Compare |  |
+| 20 | [ ] | https://www.jsonhouse.com/posts/llm-cache-pricing-2026/ | 2026-08-01 | LLM Cache Pricing 2026: The Real Cost of Cached Input |  |
+| 21 | [ ] | https://www.jsonhouse.com/posts/best-ai-coding-tools-2026/ | 2026-08-01 | Best AI Coding Tools 2026: Pricing & Benchmark Reality |  |
+| 22 | [ ] | https://www.jsonhouse.com/posts/best-llm-2026/ | 2026-07-25 | Best LLM 2026: Capability and Limits Compared |  |
+| 23 | [ ] | https://www.jsonhouse.com/posts/llm-subscription-guide-2026/ | 2026-07-25 | Best LLM Subscription 2026: What You Really Pay For |  |
+| 24 | [ ] | https://www.jsonhouse.com/posts/ai-crawler-ecosystem-2026/ | 2026-07-17 | AI Crawler Ecosystem 2026: Who Scrapes the Web and Who Pays |  |
+| 25 | [ ] | https://www.jsonhouse.com/posts/llm-api-pricing-2026/ | 2026-07-17 | LLM API Pricing 2026: Full Comparison Table (Weekly) |  |
+| 26 | [ ] | https://www.jsonhouse.com/posts/chatgpt-ads-2026-aeo-reddit-citations/ | 2026-05-17 | ChatGPT Ads 2026: AEO Traffic and Reddit Citations |  |
+| 27 | [ ] | https://www.jsonhouse.com/posts/gigo-prompts-2026-why-vague-prompts-fail/ | 2026-05-07 | GIGO Prompts 2026: Why Vague Prompts Fail (Data + Fix) |  |
+| 28 | [ ] | https://www.jsonhouse.com/posts/helpful-content-system-2026/ | 2026-05-01 | Google's Helpful Content System 2026: How It Really Decides |  |
+| 29 | [ ] | https://www.jsonhouse.com/posts/synthid-c2pa-explained-2026/ | 2026-04-30 | SynthID and C2PA: How AI Image Verification Works in 2026 |  |
+| 30 | [ ] | https://www.jsonhouse.com/posts/eeat-ai-content-2026/ | 2026-04-29 | Pass Google E-E-A-T 2026: AI-Assisted Content Survival Guide |  |
+| 31 | [ ] | https://www.jsonhouse.com/posts/google-ai-content-penalties-2026/ | 2026-04-27 | What Google AI Content Policy Actually Penalizes in 2026 |  |
 <!-- AUTO:POSTS-TABLE-END -->
 
 ### 복사용 (포스트만)
 
 <!-- AUTO:POSTS-URLS-START -->
 ```
+https://www.jsonhouse.com/posts/llm-speed-tiers-2026/
 https://www.jsonhouse.com/posts/llm-long-context-pricing-2026/
 https://www.jsonhouse.com/posts/llm-model-retirements-2026/
 https://www.jsonhouse.com/posts/llm-output-price-ratio-2026/

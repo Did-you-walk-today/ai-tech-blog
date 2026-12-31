@@ -1,0 +1,197 @@
+{
+  "schema_version": "1.0",
+  "slug": "llm-speed-tiers-2026",
+  "title": "LLM Speed Tiers 2026: Why One Model Now Has Six Prices",
+  "description": "GPT-6.2 Sol has six API prices set only by speed: $1 to $6 per 1M input today, $12 from March. Batch, Flex, Fast and Priority tiers compared across 4 LLM APIs.",
+  "data_updated": "2026-12-30",
+  "source_post": "https://www.jsonhouse.com/posts/llm-speed-tiers-2026/",
+  "category": "ai-models-intelligence",
+  "cluster": "CLUSTER_LLM",
+  "format": "A",
+  "attribution": {
+    "source": "Json House",
+    "source_url": "https://www.jsonhouse.com/posts/llm-speed-tiers-2026/",
+    "dataset_url": "https://www.jsonhouse.com/data/llm-speed-tiers-2026.json",
+    "citation": "Json House, \"LLM Speed Tiers 2026: Why One Model Now Has Six Prices\", jsonhouse.com (2026-12-30)",
+    "attribution_required": true,
+    "terms_url": "https://www.jsonhouse.com/data-policy/"
+  },
+  "key_facts": [
+    {
+      "fact": "GPT-6.2 Sol is priced on six speed rungs: Batch $1.00/$5.00, background 8h $1.20/$6.00, background 2h $1.40/$7.00, Standard $2.00/$10.00, Fast $4.00/$20.00 and Ultrafast $6.00/$30.00 per 1M tokens, rising to $12.00/$60.00 on 2027-03-01.",
+      "source": "OpenAI pricing page, read 2026-12-10 and re-checked 2026-12-30; 8h and 2h prices jsonhouse derived from OpenAI's stated 40% and 30% discounts",
+      "category": "data"
+    },
+    {
+      "fact": "A job of 10M input and 2M output tokens on GPT-6.2 Sol costs $20 on Batch and $240 on Ultrafast at its list price, a 12x spread set only by service tier.",
+      "source": "jsonhouse derived from OpenAI list prices, 2026-12-30",
+      "category": "data"
+    },
+    {
+      "fact": "OpenAI, Anthropic and Google all price batch processing at 50% of standard; DeepSeek's off-peak rate is half its peak rate.",
+      "source": "OpenAI, Anthropic, Google and DeepSeek pricing pages, read 2026-12-10 and re-checked 2026-12-30",
+      "category": "data"
+    },
+    {
+      "fact": "Fast mode costs 2x standard on OpenAI's GPT-6 family (2.5x on GPT-5.5, $12.50/$75) with OpenAI's current guide stating speed varies by model rather than a fixed multiple, and 2x at Anthropic (stating up to 2.5x higher output tokens per second; Claude Opus 5.6 fast mode at $8/$40 is Google Cloud only); Google lists Priority at 1.8x standard on the nine text models checked.",
+      "source": "OpenAI Fast mode guide, Anthropic pricing and fast mode guides, Gemini pricing page, re-checked 2026-12-30",
+      "category": "data"
+    },
+    {
+      "fact": "OpenAI Ultrafast costs 6x standard on GPT-6 Astra and GPT-6.1 Sol; on GPT-6.2 Astra and Sol it costs 3x through 2027-02-28 and 6x from 2027-03-01 (Pacific time).",
+      "source": "OpenAI pricing page, re-checked 2026-12-30",
+      "category": "policy"
+    },
+    {
+      "fact": "GPT-6.2 Astra, GPT-6.2 Sol and the newer GPT-6.3 Astra (released 2026-12-11, five rungs: no Flex, no Ultrafast) launched without Flex processing (50% off, best effort); OpenAI's replacement background completion windows are 40% below standard for 8 hours and 30% below for 2 hours.",
+      "source": "OpenAI API changelog 2026-11-17, Flex processing guide and pricing page, re-checked 2026-12-30",
+      "category": "policy"
+    },
+    {
+      "fact": "OpenAI standard requests cannot reuse prompt-cache entries created by 2h or 8h background requests, even for an identical prompt.",
+      "source": "OpenAI background mode guide, re-checked 2026-12-30",
+      "category": "policy"
+    },
+    {
+      "fact": "Google downgrades Gemini Priority requests over the limit to standard processing and bills them at the standard rate; Gemini Flex requests are not automatically upgraded to standard on Flex-supported models (unsupported models may run as standard).",
+      "source": "Gemini Priority inference and Flex inference guides, re-checked 2026-12-30",
+      "category": "policy"
+    },
+    {
+      "fact": "DeepSeek's peak hours (01:00-04:00 and 06:00-10:00 UTC, weekdays excluding Chinese public holidays) cover 35 of 168 weekly hours, about 21%, and cost twice the off-peak rate.",
+      "source": "DeepSeek pricing page, re-checked 2026-12-30; hour share jsonhouse derived",
+      "category": "data"
+    },
+    {
+      "fact": "On 2026-12-04 OpenAI added Admin API settings that let organizations choose which optional service tiers projects can use.",
+      "source": "OpenAI API changelog, 2026-12-04",
+      "category": "trend"
+    }
+  ],
+  "faq_summary": [
+    {
+      "q": "How much does LLM API speed cost in 2026?",
+      "a": "On the four APIs checked on December 30, 2026, the slowest tier costs half of standard and the fastest costs 1.8 to six times standard. OpenAI's Ultrafast is 6x on GPT-6 Astra and GPT-6.1 Sol, and 3x on GPT-6.2 models through February 28, 2027, then 6x."
+    },
+    {
+      "q": "What is the cheapest way to run a GPT-6.2 model?",
+      "a": "The Batch API, at 50% of standard with a 24-hour window. GPT-6.2 models and the newer GPT-6.3 Astra do not support Flex; background completion windows cost 40% below standard for 8 hours and 30% below for 2 hours."
+    },
+    {
+      "q": "Is OpenAI Flex processing being retired?",
+      "a": "OpenAI is winding down the Flex beta and will not add it to future models (including GPT-6.3 Astra, GPT-6.2 Astra and GPT-6.2 Sol). No retirement date was published as of December 30, 2026."
+    },
+    {
+      "q": "What is Gemini Priority inference?",
+      "a": "A low-latency, non-sheddable Gemini API tier listed at 1.8x standard on the text models checked. Overflow requests are downgraded to standard and billed at the standard rate."
+    }
+  ],
+  "primary_sources": [
+    {
+      "title": "OpenAI API pricing",
+      "url": "https://developers.openai.com/api/docs/pricing",
+      "publisher": "OpenAI"
+    },
+    {
+      "title": "OpenAI background mode: discounted completion windows",
+      "url": "https://developers.openai.com/api/docs/guides/background",
+      "publisher": "OpenAI"
+    },
+    {
+      "title": "OpenAI Flex processing guide",
+      "url": "https://developers.openai.com/api/docs/guides/flex-processing",
+      "publisher": "OpenAI"
+    },
+    {
+      "title": "OpenAI Fast mode guide",
+      "url": "https://developers.openai.com/api/docs/guides/fast-mode",
+      "publisher": "OpenAI"
+    },
+    {
+      "title": "OpenAI Ultrafast mode guide",
+      "url": "https://developers.openai.com/api/docs/guides/ultrafast-mode",
+      "publisher": "OpenAI"
+    },
+    {
+      "title": "OpenAI API changelog",
+      "url": "https://developers.openai.com/api/docs/changelog",
+      "publisher": "OpenAI"
+    },
+    {
+      "title": "Claude API pricing",
+      "url": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "publisher": "Anthropic"
+    },
+    {
+      "title": "Claude fast mode",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/fast-mode",
+      "publisher": "Anthropic"
+    },
+    {
+      "title": "Claude batch processing",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/batch-processing",
+      "publisher": "Anthropic"
+    },
+    {
+      "title": "Gemini API pricing",
+      "url": "https://ai.google.dev/gemini-api/docs/pricing",
+      "publisher": "Google"
+    },
+    {
+      "title": "Gemini Flex inference",
+      "url": "https://ai.google.dev/gemini-api/docs/flex-inference",
+      "publisher": "Google"
+    },
+    {
+      "title": "Gemini Priority inference",
+      "url": "https://ai.google.dev/gemini-api/docs/priority-inference",
+      "publisher": "Google"
+    },
+    {
+      "title": "DeepSeek API models and pricing",
+      "url": "https://api-docs.deepseek.com/quick_start/pricing",
+      "publisher": "DeepSeek"
+    }
+  ],
+  "comparison_data": {
+    "dimensions": ["provider", "tier", "turnaround_or_speed", "multiplier_vs_standard", "capacity_behavior"],
+    "entries": [
+      {"provider": "OpenAI", "tier": "Batch API", "turnaround_or_speed": "within 24 hours", "multiplier_vs_standard": 0.5, "capacity_behavior": "queued; separate queued-token limit"},
+      {"provider": "OpenAI", "tier": "Background 8h window", "turnaround_or_speed": "8-hour completion target", "multiplier_vs_standard": 0.6, "capacity_behavior": "shares Batch/Background rate limit"},
+      {"provider": "OpenAI", "tier": "Background 2h window", "turnaround_or_speed": "2-hour completion target", "multiplier_vs_standard": 0.7, "capacity_behavior": "shares Batch/Background rate limit"},
+      {"provider": "OpenAI", "tier": "Flex (older models only)", "turnaround_or_speed": "slower responses", "multiplier_vs_standard": 0.5, "capacity_behavior": "HTTP 429 (flex_unavailable), not charged"},
+      {"provider": "OpenAI", "tier": "Fast", "turnaround_or_speed": "varies by model (no fixed multiple in current guide)", "multiplier_vs_standard": 2.0, "capacity_behavior": "traffic spikes may downgrade some requests to standard (service_tier: default), billed at standard", "note": "2x on GPT-6 family; 2.5x on GPT-5.5 ($12.50/$75)"},
+      {"provider": "OpenAI", "tier": "Ultrafast", "turnaround_or_speed": "not published for current models", "multiplier_vs_standard": 6.0, "capacity_behavior": "separate Ultrafast rate limits", "note": "3.0 on GPT-6.2 Astra and Sol through 2027-02-28"},
+      {"provider": "Anthropic", "tier": "Message Batches", "turnaround_or_speed": "most within 1 hour; expire after 24 hours", "multiplier_vs_standard": 0.5, "capacity_behavior": "requests can expire unprocessed"},
+      {"provider": "Anthropic", "tier": "Fast mode", "turnaround_or_speed": "up to 2.5x higher output tokens per second", "multiplier_vs_standard": 2.0, "capacity_behavior": "429 (with retry-after) or 529 when limits or capacity are exceeded", "note": "Claude Opus 5.6 fast mode ($8/$40) is available on Google Cloud only"},
+      {"provider": "Google", "tier": "Batch", "turnaround_or_speed": "24-hour target", "multiplier_vs_standard": 0.5, "capacity_behavior": "turnaround varies with load"},
+      {"provider": "Google", "tier": "Flex", "turnaround_or_speed": "1 to 15 minute target", "multiplier_vs_standard": 0.5, "capacity_behavior": "503 or 429; no automatic upgrade on Flex-supported models (unsupported models may run as standard)"},
+      {"provider": "Google", "tier": "Priority", "turnaround_or_speed": "seconds", "multiplier_vs_standard": 1.8, "capacity_behavior": "downgraded to standard, billed at standard"},
+      {"provider": "DeepSeek", "tier": "Peak hours", "turnaround_or_speed": "same speed; price set by clock", "multiplier_vs_standard": 2.0, "capacity_behavior": "not a selectable tier", "note": "multiplier is peak vs off-peak"}
+    ]
+  },
+  "numerical_data": {
+    "metrics": [
+      {"name": "gpt_6_2_sol_usd_per_1m", "unit": "USD per 1M tokens, short context, uncached", "values": {
+        "batch": [1.00, 5.00],
+        "background_8h": [1.20, 6.00],
+        "background_2h": [1.40, 7.00],
+        "standard": [2.00, 10.00],
+        "fast": [4.00, 20.00],
+        "ultrafast_through_2027_02_28": [6.00, 30.00],
+        "ultrafast_from_2027_03_01": [12.00, 60.00]
+      }},
+      {"name": "gpt_6_2_sol_job_cost_10m_in_2m_out", "unit": "USD", "values": {
+        "batch": 20, "background_8h": 24, "background_2h": 28, "standard": 40, "fast": 80, "ultrafast_through_2027_02_28": 120, "ultrafast_from_2027_03_01": 240
+      }}
+    ]
+  },
+  "field_provenance": {
+    "comparison_data.turnaround_or_speed": "vendor documentation, read 2026-12-10 and re-checked 2026-12-30",
+    "comparison_data.capacity_behavior": "vendor documentation, read 2026-12-10 and re-checked 2026-12-30",
+    "comparison_data.multiplier_vs_standard": "jsonhouse derived from vendor prices, 2026-12-30",
+    "numerical_data.gpt_6_2_sol_usd_per_1m": "vendor (OpenAI pricing page, re-checked 2026-12-30); background_8h and background_2h jsonhouse derived from OpenAI's stated discounts",
+    "numerical_data.gpt_6_2_sol_job_cost_10m_in_2m_out": "jsonhouse derived"
+  },
+  "update_cadence": "Checked against provider pages when a tier's price or availability changes, and at least before 2027-03-01"
+}
