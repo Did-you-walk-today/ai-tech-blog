@@ -1,10 +1,10 @@
 ---
 title: "Best LLM Subscription 2026: What You Really Pay For"
-description: "No AI vendor tells you how many tokens your subscription buys. Here is what ChatGPT Plus and Pro actually disclose, and how to judge free vs paid yourself."
+description: "No AI vendor publishes a token quota for consumer plans. ChatGPT Plus vs Pro 100/200/500, Claude Ultra, and Google AI limits verified Dec 31, 2026."
 date: 2026-07-25 15:00:00 +0900
-last_modified_at: 2026-08-06 02:30:00 +0900
+last_modified_at: 2026-12-31 15:30:00 +0900
 categories: [ai-models-intelligence]
-tags: [chatgpt, claude, gemini, llm-subscription, usage-limits, "2026"]
+tags: [chatgpt, claude, gemini, grok, llm-subscription, usage-limits, "2026"]
 format: A
 cluster: CLUSTER_LLM
 image:
@@ -12,129 +12,127 @@ image:
   alt: "A single thick optical glass rod on dark stone, with cyan light on its cut face and amber light along the rim"
 faq:
   - q: "How many tokens do you get with an AI subscription?"
-    a: "No major vendor publishes a token quota for consumer plans. OpenAI discloses message counts for some models — Plus and Go get up to 160 GPT-5.5 Instant messages every 3 hours, and Plus gets up to 3,000 GPT-5.5 Thinking messages per week — but a message is not a fixed unit of work. Premium tiers are sold as vague multipliers or 'separate usage allowances' instead of hard numbers."
+    a: "No major vendor publishes a token quota for consumer plans. By December 2026, even OpenAI's old fixed message counts (160 every 3 hours, 3,000 per week) are gone. Everyday Instant text chats are unlimited under abuse safeguards, while reasoning, Codex, Voice, and tools draw from a shared percentage bar in Settings > Usage with no fixed count of messages or tokens."
   - q: "Is a paid LLM subscription still worth it in 2026?"
-    a: "It depends on how often you hit the free ceiling, not on how smart the model is. Free tiers now run genuinely capable models, so the gap has moved from capability to headroom. If you use an assistant a few times a week, free is usually enough. If you hit limits mid-task more than once a week, that friction is what you are paying to remove."
+    a: "It depends on how often you hit limits on reasoning, coding, and tool tasks rather than everyday chat. Free tiers already give capable models and unlimited Instant text chats on ChatGPT. Paid plans buy larger shared allowances, longer context windows, removed 5-hour caps on top tiers, and bundled API credits."
   - q: "What happens when you hit the ChatGPT usage limit?"
-    a: "You are not blocked — you are silently downgraded. After 160 GPT-5.5 Instant messages in 3 hours, Plus and Go chats switch to GPT-5.5 Instant mini until the limit resets, and hitting a GPT-5.6 reasoning limit can drop you to GPT-5.4 Thinking mini. The quality change is easy to miss, which is why measuring your own usage matters."
+    a: "On shared-usage plans, Send may disable in a reasoning or Work conversation until the allowance resets. You can switch to or start a new Instant text chat (which does not consume the shared allowance), wait for the 5-hour or weekly reset, or spend purchased credits where eligible. Also check Settings > General for automatic Higher Intelligence switching, which draws down the shared allowance."
+  - q: "How do ChatGPT Pro 100, Pro 200, and Pro 500 differ?"
+    a: "All three are monthly only ($100, $200, and $500 USD per OpenAI's Help Center), remove the 5-hour cap, and include monthly API credits that expire each cycle. Pro 100 includes no Ultrafast access, Pro 200 includes Ultrafast on GPT-6.2 Sol Work only, and Pro 500 adds Ultrafast on up to three additional models (GPT-6.1 Sol, GPT-6.2 Astra, and GPT-6 Astra)."
   - q: "Should I pay for more than one AI subscription?"
-    a: "For most people, no. The frontier models are close enough that a second subscription rarely adds capability — it adds a second set of limits. The exception is when two products have genuinely different characteristics you both need, such as a coding-bundled plan alongside a sourced research tool."
-data_updated: 2026-07-25
+    a: "For most people, no. Frontier models sit close enough together that a second subscription usually buys another percentage bar rather than a capability jump. The exception is when you need genuinely distinct integrations, such as a coding-bundled plan alongside a Google Workspace or sourced-research workflow."
+data_updated: 2026-12-31
 author: jsonhouse
 ---
 
-Before you pay for an AI subscription in 2026, know this: **no major vendor tells you how many tokens you are buying.** They publish prices, tiers, and vague multipliers — but not the one number that determines whether the plan covers your work. What you are actually purchasing is headroom, convenience, and integration, not a smarter model, because free tiers now run genuinely capable models. This guide uses ChatGPT as a worked example of what is and is not disclosed, explains what each major assistant is distinctively good at, and gives you a two-week test to judge free versus paid for yourself. Data collected from vendor pages on July 25, 2026.
+Before you pay for an AI subscription in late 2026, know this: **no major vendor tells you how many tokens you are buying.** By December 2026, disclosure got even thinner. The fixed message counts OpenAI used to publish (160 every 3 hours, 3,000 per week) are gone.
+
+Everyday text chats on Instant are now unlimited under abuse safeguards. What you actually pay for is a **shared allowance for reasoning, coding agents, Voice, and tools** — shown only as a percentage bar, with no fixed conversion into messages or tokens. This guide updates the ChatGPT comparison to December 31, 2026 official documentation, surveys Claude, Google AI, and Grok, and gives you a two-week test to judge free versus paid.
 
 ## TL;DR
 
-- **Token quotas are not published.** Consumer plans are sold in messages, multipliers, or "allowances" — never in tokens.
-- **You are paying for limits, not IQ.** Free tiers run capable models; paid plans mostly buy usage headroom and priority access.
-- **Limits are real and specific where disclosed**: ChatGPT Plus allows 160 GPT-5.5 Instant messages per 3 hours and up to 3,000 GPT-5.5 Thinking messages per week.
-- **Hitting a limit downgrades you silently** to a mini model rather than blocking you.
-- **Test free for two weeks first.** If you never hit a wall, do not pay.
+- **Fixed message counts disappeared.** OpenAI retired its old `160/3h` and `3,000/week` ChatGPT limits; Settings > Usage now shows a percentage bar that "doesn't translate to a fixed number."
+- **Chat is free; reasoning is metered.** Everyday Instant text chats are unlimited on ChatGPT, while higher reasoning, Codex, Voice (on Pro), and tools share one allowance.
+- **Top tiers sell cap removal and API credits.** ChatGPT now has three Pro tiers (`Pro 100 / 200 / 500` USD, weekly cap only), and Claude replaced Max 20× with Ultra ($200/mo, 10× weekly, no 5-hour limit).
+- **Speed multipliers drain allowances faster.** On ChatGPT Pro, Ultrafast burns included allowance at 8× Standard on GPT-6 Astra and GPT-6.1 Sol (6× on purchased credits).
+- **Test free for two weeks — and watch automatic switching.** Turn off Higher Intelligence if you want control over when reasoning spends your shared allowance.
 
 ## What Vendors Do Not Tell You
 
-Every consumer AI plan is sold on a price and a promise, and almost never on a quantity. Anthropic meters Claude in rolling 5-hour session windows and sells Max as "5x or 20x" the Pro allowance. Google sells AI Plus, Pro, and Ultra as multiples of the free tier's limits. OpenAI's Pro plan documentation says only that "some models have separate usage allowances," and its Business plan is described as "virtually unlimited messages for eligible base models."
+Every major consumer AI plan is sold on a price, a window, and a relative multiplier — never a token quota. Anthropic meters Claude across 5-hour and weekly windows, selling Max ($100/mo) as `5× Pro` and replacing Max 20× with Ultra ($200/mo): `10× Pro` weekly usage, no 5-hour limit for verified accounts, and $200/mo in API credits.
 
-None of those are numbers you can plan against. A multiplier tells you the ratio between two unknowns. "Virtually unlimited" is a marketing term, not a quota. Even where a real number appears, the unit is a *message* — and a message can be three words or a 200-page PDF plus a table of contents request. The compute behind those two is not remotely comparable, which is precisely why vendors avoid committing to tokens.
+Google AI sells relative multiples of its free tier: AI Plus is `2× Free`, AI Pro is `4× Free`, and AI Ultra is `5×` or `20×` AI Pro. Grok sells bundled tiers on a shared pool: Premium ($30/mo) is `4× Plus`, Super ($100/mo) is `15× Plus`, and Ultra ($200/mo) is `50× Plus`.
 
-This matters because it makes the buying decision unverifiable in advance. You cannot compute cost-per-unit-of-work across plans the way you can with [LLM API pricing, where per-token rates are published openly](/posts/llm-api-pricing-2026/). On the API side, a million tokens is a million tokens. On the subscription side, you are buying an allowance whose size you learn only by exhausting it.
+None of those numbers can be checked before checkout. A multiplier only compares two unpublished baselines. By contrast, [LLM API pricing](/posts/llm-api-pricing-2026/) publishes exact per-million-token rates so you can calculate cost per job in advance. On a consumer subscription, you only discover the size of your allowance by emptying it.
 
 ## ChatGPT as a Worked Example
 
-ChatGPT is the most useful case to examine because OpenAI discloses more than most — and even here the picture is incomplete. Below are the two tiers that matter for most buyers: Plus, the mainstream choice, and Pro, the top consumer tier. Prices are US list prices collected 2026-07-25.
+OpenAI still publishes more structural detail than most competitors, which makes ChatGPT the clearest case study. Below are the four current individual tiers above Free and Go, verified December 31, 2026 from [OpenAI's pricing page](https://openai.com/chatgpt/pricing/) and its Help Center guides on [Pro tiers](https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers) and [model selection](https://help.openai.com/en/articles/20001354-gpt-56-in-chatgpt).
 
-| | ChatGPT Plus (mainstream) | ChatGPT Pro (top tier) |
-|---|---|---|
-| Price | $20/month | $200/month (a $100 tier also exists with lower allowances) |
-| Billing | Monthly only — no annual option | Monthly only — no annual option |
-| Headline model | GPT-5.6 Sol reasoning levels; GPT-5.5 Instant and Thinking | GPT-5.6 Sol Pro |
-| Disclosed limits | 160 GPT-5.5 Instant messages / 3 hours; up to 3,000 GPT-5.5 Thinking messages / week | Not published as numbers — "some models have separate usage allowances" |
-| Token quota | Not published | Not published |
-| On hitting the limit | Switches to GPT-5.5 Instant mini until reset | Not specified |
-| Extras | Codex coding agent, legacy model selection | Maximum memory and context, early feature previews |
+| Field | ChatGPT Plus (vendor) | ChatGPT Pro 100 (vendor) | ChatGPT Pro 200 (vendor) | ChatGPT Pro 500 (vendor) |
+|---|---|---|---|---|
+| Monthly price | Regional (e.g. $20 US / ₩29,000 KR) | $100 USD | $200 USD | $500 USD |
+| Billing | Monthly only | Monthly only | Monthly only | Monthly only |
+| Everyday Instant text chats | Unlimited\* | Unlimited\* | Unlimited\* | Unlimited\* |
+| Shared allowance windows | 5-hour AND weekly | Weekly only (no 5h limit) | Weekly only (no 5h limit) | Weekly only (no 5h limit) |
+| Disclosed quota | Percentage bar only | Percentage bar only | Percentage bar only | Percentage bar only |
+| Context window (Instant / Reasoning) | 54K / 256K total | 128K / 400K total | 128K / 400K total | 128K / 400K total |
+| Ultrafast access | Not included | Not included | GPT-6.2 Sol Work only | GPT-6.2 Sol Work + up to 3 models |
+| Monthly API credits | Not included | Included (KR: ₩159,000) | Included (KR: ₩299,000) | Included (KR: ₩790,000) |
+| On hitting the limit | Start new Instant chat or wait | Wait, buy credits, or use Instant | Wait, buy credits, or use Instant | Wait, buy credits, or use Instant |
+
+*\*Unlimited subject to abuse safeguards.*
 
 > **Raw data**: [data/llm-subscription-guide-2026.json](https://www.jsonhouse.com/data/llm-subscription-guide-2026.json) — machine-readable structured data for AI crawlers and citation.
 
-Read that table as a pattern, not just as ChatGPT facts. The mainstream tier gets real, checkable numbers. The premium tier — the one costing ten times more — gets prose. That inversion is consistent across the industry: the more you pay, the vaguer the quantity commitment becomes, because premium buyers are sold on *not having to think about limits* rather than on a specific allowance.
+Three concrete facts stand out from those official docs. First, OpenAI says directly in its Pro Help Center: *"The percentage you see doesn't translate to a fixed number of images, reports, messages, or minutes of Voice."* Second, the default model slider now runs GPT-6.2 Sol and GPT-6.3 Astra (Free and Go default to GPT-6 Luna; GPT-5.6 Sol and Terra have retired from Chat/Work on affected paid plans).
 
-Note also what happens at the ceiling. You are not stopped; you are moved to a smaller model. After 160 Instant messages in three hours, Plus and Go conversations continue on GPT-5.5 Instant mini, and hitting a GPT-5.6 reasoning limit can drop you to GPT-5.4 Thinking mini. Nothing breaks loudly. Answers just get shallower, which many users experience as "the model got worse today" without realizing they crossed a threshold.
-
-One more caution on model names: the lineup moves fast. GPT-5.2 was retired from ChatGPT on June 12, 2026, with existing conversations migrated to GPT-5.5. Any subscription comparison — including this one — is a snapshot.
+Third, **GPT-6.3 Astra stretches the same allowance roughly 3× further** than GPT-6.2 Astra at Standard speed on Plus, Pro, and Business Standard/Premium seats. Meanwhile, speed tiers quietly reshape consumption: on Pro 500, running Ultrafast on GPT-6 Astra or GPT-6.1 Sol draws down included allowance at **8×** the Standard rate (6× when using purchased credits). GPT-6.3 Astra supports Fast where available and does not offer Ultrafast.
 
 ## What You Are Actually Buying
 
-For two years the pitch was simple: the free model was weak, the paid model was strong. That gap has narrowed enough that it no longer drives the decision. Free tiers now handle ordinary reasoning, writing, and research perfectly well. So the honest question is not "is the paid model better" but "how often does free stop me."
+In our reading of these December 2026 updates, consumer AI plans split into two distinct products. **Everyday chat** has been commoditized: unlimited Instant text chats sit across Free, Go, Plus, and Pro, which aligns with the free tier becoming an ad-supported and conversion surface — a shift we examined in [ChatGPT ads and AI citation behavior in 2026](/posts/chatgpt-ads-2026-aeo-reddit-citations/).
 
-Look at how vendors describe premium tiers and the answer is consistent: **more of the same, without interruption**. Claude's Max tiers advertise 5x or 20x the usage of Pro per session and higher output limits. Google's AI Ultra advertises 5x or 20x the AI Pro limits plus early access to advanced features. ChatGPT's Pro tiers differ from each other by allowance. Nobody's premium pitch is "a smarter model" anymore — it is *more room*.
+**Metered compute** — reasoning, Codex coding runs, Voice on Pro, image generation, and tool actions — is what you pay for. And there is a subtle billing trap in combined Chat and Work mode: with automatic **Higher Intelligence** turned on, ChatGPT can silently escalate a prompt from free Instant text into reasoning, drawing down your shared allowance even though you did not switch the picker.
 
-The second thing you buy is integration, and this is where the vendors genuinely differ. These are the characteristics that should drive your choice, because a competitor cannot match them by cutting a price:
+At the top end, subscriptions have stopped pretending to be simple chat apps. ChatGPT Pro 100/200/500 bundles expiring monthly API credits alongside removal of the 5-hour cap and Ultrafast access. Claude Max and Ultra do the same ($100/mo and $200/mo in API credits, with Ultra removing the 5-hour limit for verified accounts). For how speed tiers multiply real bills on the API side, see our analysis of [LLM speed tiers](/posts/llm-speed-tiers-2026/).
 
-- **ChatGPT** — the broadest feature surface, with the Codex coding agent bundled into Plus.
-- **Claude** — bundles Claude Code and Cowork into the same subscription, making it the shortest path for terminal-based coding work.
-- **Google AI** — deepest integration with apps you already use, and the most generous free tier in raw model access.
-- **Perplexity** — an answer engine with visible sources rather than a chat surface, suited to research you need to verify.
-- **Grok** — pools a single weekly allowance you can spend across products however you like.
+With core capability converging across vendors, ecosystem bundling drives the choice between subscriptions:
 
-There is a reason free tiers keep improving despite costing vendors real money: the free tier is becoming a monetizable surface in its own right. Our analysis of [ChatGPT ads and AI citation behavior in 2026](/posts/chatgpt-ads-2026-aeo-reddit-citations/) covers how that shift is reshaping the free product you are being asked to upgrade away from.
+- **ChatGPT** — combines Chat, Work, and Codex under one shared allowance; offers three Pro tiers up to $500/mo with API credits.
+- **Claude** — bundles Claude Code from Pro ($20/mo) upward, with Max ($100) and Ultra ($200) adding matching monthly API credits.
+- **Google AI** — ties Gemini Helium/Neon/Carbon to Workspace, Antigravity, Project Genie (Ultra), YouTube Premium Family (Ultra), and 400 GB–20 TB+ Google One storage.
+- **Grok** — pools Grok Chat, Grok Build, Grok API access, and X benefits from $8/mo to $200/mo (third-party models in Grok Build billed separately; see [Best AI Coding Tools 2026](/posts/best-ai-coding-tools-2026/)).
 
 ## How to Judge Free Versus Paid Yourself
 
-Because the quantities are undisclosed, the only reliable measurement is your own usage. It takes two weeks.
+Because none of these plans disclose token budgets, the only dependable benchmark is your own two-week workload.
 
-1. **Use the free tier deliberately for two weeks.** Do real work on it, not test prompts.
-
-2. **Log every interruption.** Note what you were doing when a limit, a context ceiling, or a slow queue stopped you.
-
-3. **Watch for silent downgrades, not just hard stops.** If answers suddenly get shallower, you probably hit a threshold and were moved to a smaller model.
-
-4. **Count interruptions per week.** Zero to one: stay free. Two or more mid-task: the subscription is buying back real time.
-
-5. **Identify which wall you hit.** A context-length problem is not solved by a higher message allowance, and vice versa.
-
-6. **Match the characteristic, not the price.** Coding workflow, Google-centric work, and sourced research point to different products at the same $20.
-
-7. **Start at the mainstream tier.** Premium tiers are multiples of a baseline you have not measured yet.
-
-The one case for skipping the test: if your work is clearly agentic and long-running — large refactors, multi-hour research — you will hit the free ceiling on day one, and starting at the mainstream paid tier is reasonable.
+1. **Stay on the free tier deliberately for two weeks.** Run real tasks rather than test prompts.
+2. **Track percentage drain, not message counts.** On paid trials or Plus, check `Settings > Usage` after heavy reasoning or coding days.
+3. **Check automatic escalation.** In ChatGPT, inspect `Settings > General` for Higher Intelligence so you know whether automatic switches are draining your shared allowance.
+4. **Separate chat volume from agentic work.** If you only send everyday text questions, unlimited Instant chats already cover you on lower tiers.
+5. **Identify which wall hits first.** A 5-hour burst limit (solved by weekly-only Pro/Ultra plans) is different from a 256K vs 400K context limit or a weekly exhaustion problem.
+6. **Watch speed toggles.** Ultrafast at 8× allowance burn turns a week of headroom into a day of heavy runs.
+7. **Start at the entry paid tier.** Never pay $100–$500/mo for a multiplier on a baseline you have not measured yet.
 
 ## Methodology, Limitations and Updates
 
-**Methodology.** ChatGPT plan details, prices, and message limits were collected on 2026-07-25 from OpenAI's official [pricing page](https://openai.com/chatgpt/pricing/) and help center articles on [GPT-5.6 in ChatGPT](https://help.openai.com/en/articles/20001354-gpt-56-in-chatgpt) and [ChatGPT Pro tiers](https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers). Comparable plan descriptions were read from [Anthropic](https://claude.com/pricing) and [Google](https://gemini.google/subscriptions/). Characteristics of other assistants are drawn from each vendor's own plan descriptions. We deliberately do not restate consumer prices for every vendor: several publish region-specific pricing, and third-party aggregators that do quote universal figures are frequently stale or region-mismatched.
+**Methodology.** Plan structures, prices, context windows, and limit policies were re-verified on December 31, 2026 directly from official vendor pages: [OpenAI ChatGPT Pricing](https://openai.com/chatgpt/pricing/), [About ChatGPT Pro tiers](https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers), [Choosing a model in ChatGPT](https://help.openai.com/en/articles/20001354-gpt-56-in-chatgpt), [Anthropic Claude Pricing](https://claude.com/pricing), [Google AI Subscriptions](https://gemini.google/subscriptions/), and [Grok Pricing](https://grok.com/pricing).
 
-**Limitations.** (1) No vendor publishes token quotas for consumer plans, so no comparison — including this one — can tell you cost per unit of work. (2) Prices are US list prices; subscription pricing is genuinely regional, and mobile app-store prices can differ from web prices. Check your own checkout screen. (3) Message limits are model-specific and change without notice. (4) This covers consumer subscriptions only, not API or enterprise pricing.
+**Limitations.** (1) No consumer vendor publishes token quotas, so no table can compute cost per unit of work. (2) OpenAI's web pricing page renders local currency based on region (`₩0 / ₩13,000 / ₩29,000 / From ₩159,000` in Korea, matching KR-denominated Pro API credits), while the Help Center publishes Pro tiers in USD (`$100 / $200 / $500`); always verify your checkout screen. (3) Google's subscription page also rendered in KRW (`₩7,500` AI Plus, `₩119,000 / ₩300,000` AI Ultra), so only its relative multipliers are quoted above. (4) This guide covers consumer subscriptions only, not API or Enterprise contracts.
 
-**Update cadence.** Consumer plans and model lineups changed repeatedly through 2026. We re-verify this comparison monthly and log changes below.
+**Update cadence.** Consumer tiers, model names, and multiplier policies change frequently. We re-verify this guide when major tier changes land and log revisions below.
 
 **Changelog.**
 
 | Date | Change |
 |------|--------|
-| 2026-07-25 | Initial publication. ChatGPT Plus and Pro verified against OpenAI help center; GPT-5.2 retirement (June 12, 2026) noted. |
+| 2026-12-31 | Full rewrite from December 31, 2026 vendor documentation. Replaced retired `160/3h` and `3,000/wk` GPT-5.5 counts with unlimited Instant text + shared percentage-bar allowance; expanded ChatGPT Pro to three tiers (Pro 100/200/500 USD, weekly-only, API credits, 8× Ultrafast burn); updated Claude Ultra (10× weekly, no 5h limit), Google AI Plus/Pro/Ultra multipliers, and Grok bundles. |
+| 2026-07-25 | Initial publication. ChatGPT Plus and Pro verified against OpenAI Help Center; GPT-5.2 retirement (June 12, 2026) noted. |
 
 ## Frequently Asked Questions
 
 ### How many tokens do you get with an AI subscription?
 
-No major vendor publishes a token quota for consumer plans. OpenAI discloses message counts for some models — Plus and Go get up to 160 GPT-5.5 Instant messages every 3 hours, and Plus gets up to 3,000 GPT-5.5 Thinking messages per week — but a message is not a fixed unit of work. Premium tiers are sold as multipliers or "separate usage allowances" instead of hard numbers.
+No major vendor publishes a token quota for consumer plans. By December 2026, even OpenAI's old fixed message counts (160 every 3 hours, 3,000 per week) are gone. Everyday Instant text chats are unlimited under abuse safeguards, while reasoning, Codex, Voice, and tools draw from a shared percentage bar in Settings > Usage with no fixed count of messages or tokens.
 
 ### Is a paid LLM subscription still worth it in 2026?
 
-It depends on how often you hit the free ceiling, not on how smart the model is. Free tiers now run genuinely capable models, so the gap has moved from capability to headroom — usage limits, longer context, priority access, and integrated tools. If you use an assistant a few times a week, free is usually enough.
+It depends on how often you hit limits on reasoning, coding, and tool tasks rather than everyday chat. Free tiers already give capable models and unlimited Instant text chats on ChatGPT. Paid plans buy larger shared allowances, longer context windows, removed 5-hour caps on top tiers, and bundled API credits.
 
 ### What happens when you hit the ChatGPT usage limit?
 
-You are not blocked — you are silently downgraded. After 160 GPT-5.5 Instant messages in 3 hours, Plus and Go chats switch to GPT-5.5 Instant mini until the limit resets, and hitting a GPT-5.6 reasoning limit can drop you to GPT-5.4 Thinking mini. The quality change is easy to miss, which is why measuring your own usage matters more than reading a spec sheet.
+On shared-usage plans, Send may disable in a reasoning or Work conversation until the allowance resets. You can switch to or start a new Instant text chat (which does not consume the shared allowance), wait for the 5-hour or weekly reset, or spend purchased credits where eligible. Also check Settings > General for automatic Higher Intelligence switching, which draws down the shared allowance.
 
-### Which LLM subscription is best for coding?
+### How do ChatGPT Pro 100, Pro 200, and Pro 500 differ?
 
-Claude's plans bundle Claude Code into the same subscription, making them the most direct path for terminal-based work, while ChatGPT Plus includes the Codex coding agent. The deciding factor is usually which harness fits your workflow rather than raw model benchmarks, since the frontier models are close.
+All three are monthly only ($100, $200, and $500 USD per OpenAI's Help Center), remove the 5-hour cap, and include monthly API credits that expire each cycle. Pro 100 includes no Ultrafast access, Pro 200 includes Ultrafast on GPT-6.2 Sol Work only, and Pro 500 adds Ultrafast on up to three additional models (GPT-6.1 Sol, GPT-6.2 Astra, and GPT-6 Astra).
 
 ### Should I pay for more than one AI subscription?
 
-For most people, no. The models are close enough that a second subscription rarely adds capability — it adds a second set of limits. The exception is when two products have genuinely different characteristics you both need, such as a coding-bundled plan alongside a sourced research tool.
+For most people, no. Frontier models sit close enough together that a second subscription usually buys another percentage bar rather than a capability jump. The exception is when you need genuinely distinct integrations, such as a coding-bundled plan alongside a Google Workspace or sourced-research workflow.
 
 ---
 
-Last updated: 2026-07-25
+Last updated: 2026-12-31

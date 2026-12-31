@@ -22,7 +22,7 @@ noindex 글은 인바운드를 잃는 것이 정상이라 고아로 세지 않�
 <!-- AUTO:GRAPH-TABLE-START -->
 | # | 슬러그 | 클러스터 | 인 | 아웃 | 상태 | 메모 |
 |---|---|---|---|---|---|---|
-| 1 | llm-speed-tiers-2026 | LLM | 1 | 5 | ok |  |
+| 1 | llm-speed-tiers-2026 | LLM | 2 | 5 | ok |  |
 | 2 | llm-long-context-pricing-2026 | LLM | 0 | 3 | **고아** |  |
 | 3 | llm-model-retirements-2026 | LLM | 0 | 3 | **고아** |  |
 | 4 | llm-output-price-ratio-2026 | LLM | 2 | 4 | ok |  |
@@ -42,9 +42,9 @@ noindex 글은 인바운드를 잃는 것이 정상이라 고아로 세지 않�
 | 18 | ai-content-quality-gates-2026 | DEVTOOLS | 3 | 3 | ok |  |
 | 19 | china-ai-coding-plans-2026 | LLM | 2 | 4 | ok |  |
 | 20 | llm-cache-pricing-2026 | LLM | 8 | 7 | ok |  |
-| 21 | best-ai-coding-tools-2026 | DEVTOOLS | 2 | 3 | ok |  |
+| 21 | best-ai-coding-tools-2026 | DEVTOOLS | 3 | 3 | ok |  |
 | 22 | best-llm-2026 | LLM | 8 | 7 | ok |  |
-| 23 | llm-subscription-guide-2026 | LLM | 4 | 2 | ok |  |
+| 23 | llm-subscription-guide-2026 | LLM | 4 | 4 | ok |  |
 | 24 | ai-overviews-seo-2026 | AEO | 1 | 5 | noindex |  |
 | 25 | ai-crawler-ecosystem-2026 | AEO | 7 | 6 | ok |  |
 | 26 | llm-api-pricing-2026 | LLM | 32 | 9 | ok |  |
@@ -93,6 +93,7 @@ LLM Speed Tiers 2026: Why One Model Now Has Six Prices
 | 걸린 글 | 앵커 텍스트 |
 |---|---|
 | best-ai-coding-tools-2026 | LLM speed tiers and latency multipliers |
+| llm-subscription-guide-2026 | LLM speed tiers |
 
 ### llm-long-context-pricing-2026
 
@@ -276,6 +277,7 @@ Best AI Coding Tools 2026: Pricing & Benchmark Reality
 |---|---|
 | china-ai-coding-plans-2026 | Best AI Coding Tools 2026 |
 | claude-code-plugins-mcp-2026 | AI coding tools comparison |
+| llm-subscription-guide-2026 | Best AI Coding Tools 2026 |
 
 ### best-llm-2026
 
@@ -359,7 +361,7 @@ LLM API Pricing 2026: Full Comparison Table (Weekly)
 | llm-price-war-balance-sheet-2026 | LLM API Pricing 2026 |
 | llm-speed-tiers-2026 | our weekly pricing snapshots |
 | llm-speed-tiers-2026 | weekly pricing snapshot |
-| llm-subscription-guide-2026 | LLM API pricing, where per-token rates are published openly |
+| llm-subscription-guide-2026 | LLM API pricing |
 | rtx-gpu-unlock-local-llm-2026 | per-token API prices |
 | solo-developer-window-2026 | LLM price |
 | solo-developer-window-2026 | LLM pricing table |

@@ -1,8 +1,8 @@
 ---
 title: "China AI Coding Plans 2026: Quotas You Can't Compare"
-description: "China AI coding plans 2026: GLM, Qwen, MiniMax, Kimi, and DeepSeek quotas from official docs. Four vendors publish numbers; only one publishes the conversion."
+description: "China AI coding plans verified Dec 31, 2026: GLM, Alibaba Token Plan, MiniMax M Plan, Kimi Code, and DeepSeek. Two sell 'Credits'; only one shows the math."
 date: 2026-08-05 12:00:00 +0900
-last_modified_at: 2026-08-05 12:00:00 +0900
+last_modified_at: 2026-12-31 15:45:00 +0900
 categories: [ai-data-statistics]
 tags: [china-ai, glm, kimi, minimax, qwen, deepseek, coding-plan, usage-limits, "2026"]
 format: D
@@ -11,186 +11,146 @@ image:
   path: /assets/img/posts/china-ai-coding-plans-2026-cover.jpg
   alt: "A thick dome of clear optical glass resting flat-side-down on rough dark stone, light pinching beneath it"
 faq:
-  - q: "Which Chinese AI coding plan is cheapest in 2026?"
-    a: "MiniMax Plus at $20 per month is the lowest verified price, and Zhipu's GLM Coding Plan advertises an entry tier from $18. But neither number answers the question you are actually asking, because the two plans meter completely different things — MiniMax sells agent capacity, Zhipu sells token-derived credits. Price per month is comparable; price per unit of work is not."
+  - q: "Which Chinese AI coding plan is cheapest in late 2026?"
+    a: "Alibaba Cloud's new Token Plan Personal Edition starts at $6/month for Lite (with a $3 new-user promo through January 1, 2027 UTC+8), while Zhipu's GLM Coding Plan advertises an entry tier from $18/month. Those monthly prices are comparable, but the quotas are not: only Zhipu publishes the token-to-credit formula and per-model multipliers."
   - q: "Do Chinese AI vendors publish their usage quotas?"
-    a: "Four of the five do, which makes them unusual — Anthropic returns null for its dollar limits, while Zhipu, Alibaba, MiniMax, and Moonshot all publish numbers. The catch is that no two publish the same kind of number, and only one publishes the conversion. Zhipu documents its credit formula and every per-model multiplier, so its quota reduces to tokens; Alibaba's request, MiniMax's agent, and Moonshot's request range have no published token content. Publishing a quota and publishing a comparable quota are different things."
-  - q: "When do Chinese coding plan weekly quotas reset?"
-    a: "It depends on the vendor, and the difference is operational, not cosmetic. Alibaba's Model Studio plan resets every Monday at 00:00 (UTC+8), a fixed calendar anchor you can plan a sprint around. Zhipu and Moonshot both roll 7 days from your subscription date instead, so your reset lands at whatever hour you happened to sign up and no two teammates share it."
-  - q: "Does Kimi Code publish its usage limits?"
-    a: "Partly, and on a different site than most people check. Moonshot's Kimi Code documentation publishes a rolling 5-hour window of roughly 300 to 1,200 requests with up to 30 concurrent, and states that the weekly quota refreshes every 7 days from your subscription date. What it does not publish is the weekly number itself, or what a request contains. The 5-hour range is also wide enough — a 4x spread — that the ceiling is not something you can plan a deadline around."
+    a: "Three of the four subscription vendors publish numbers or multipliers, and DeepSeek sells no subscription. Zhipu and Alibaba both sell 'Credits', but only Zhipu publishes the conversion formula from tokens to credits. MiniMax switched to opaque relative multipliers (1x to 11.5x vs Go), and Moonshot Kimi removed both its weekly quota and its old 300-1,200 request range."
+  - q: "When do Chinese coding plan quotas reset?"
+    a: "Weekly limits retreated across the market in late 2026. Alibaba's Token Plan removed its weekly quota on September 22, 2026 and now resets monthly on the subscription date (its legacy Coding Plan still resets Monday 00:00 UTC+8). Kimi removed its weekly limit in favor of a monthly total plus a rolling 5-hour window. Zhipu remains 7 days from subscription, and MiniMax starts 5-hour and 7-day windows upon first use."
+  - q: "What happened to MiniMax Token Plan and Alibaba Coding Plan?"
+    a: "MiniMax closed Token Plan to new purchases and replaced it with M Plan (Go, Explore, Build, Scale), metering relative multipliers instead of agent capacity. Alibaba marked its $50/mo request-based Coding Plan as legacy and launched the Credit-based Token Plan in Singapore (Personal $6-$43/mo, Team $20-$180/seat/mo)."
   - q: "Does DeepSeek have a coding subscription plan?"
-    a: "No. DeepSeek sells pay-per-token API access only, with concurrency limits (2,500 concurrent requests on v4-flash, 500 on v4-pro) instead of usage quotas. There is no quota and therefore no reset. The best-known Chinese AI lab internationally is absent from the category this post covers."
-data_updated: 2026-08-05
+    a: "No. DeepSeek sells pay-per-token API access only, with concurrency limits (2,500 concurrent requests on deepseek-flash, 500 on deepseek-v4-pro) and 50% off-peak pricing outside weekday peak hours and Chinese public holidays."
+data_updated: 2026-12-31
 author: jsonhouse
 ---
 
-Five Chinese vendors sell AI coding subscriptions in 2026, and four of them publish a usage quota. That is more disclosure than the American market offers, and it is less useful than it sounds. Zhipu's GLM Coding Plan meters **credits**. Alibaba's Model Studio plan meters **requests**. MiniMax meters **agent capacity**. Moonshot's Kimi Code meters requests too, but publishes them as a range four times wider at the top than the bottom, drawn from a balance the chat app also spends. DeepSeek sells no subscription at all. This post records what each vendor's official documentation actually states, and marks plainly what could not be verified.
+Between August and December 2026, three of the four Chinese AI coding subscription vendors rebuilt their plans from scratch. Alibaba replaced its request-counted Coding Plan with a Credit-based **Token Plan**. MiniMax closed its agent-capacity Token Plan to new buyers and launched **M Plan**. Moonshot Kimi renamed its tiers and dropped both its weekly limit and its published request range.
+
+Yet the core problem got worse, not better. Two vendors — Zhipu and Alibaba — now both denominate subscriptions in **"Credits"**, creating the illusion of a shared unit. Exactly one of them publishes the formula that converts Credits back into tokens. This post records what all five vendors' official English documentation states as of December 31, 2026, marking clearly what remains unpublished or unverified.
 
 ## TL;DR
 
-- **Four of five vendors publish quotas, in four different units**: credits, requests, agent capacity, and a request range shared with a chat app. DeepSeek sells no subscription.
-- **Exactly one publishes the conversion.** Zhipu documents both its credit formula and every per-model multiplier, so its quota reduces to tokens. Nobody else publishes a token content for their unit.
-- **Two vendors meter "requests" and mean different things.** Alibaba states a firm 6,000 per 5 hours; Moonshot states roughly 300–1,200, from a pool the Kimi web app also draws down.
-- **"Weekly limit" has two anchors.** Alibaba resets on a fixed calendar (Monday 00:00 UTC+8); Zhipu and Moonshot both roll 7 days from your subscription date.
-- **Aggregators disagree with the vendor.** Third-party sites describe Zhipu's Pro as roughly 5× Lite and Max as 20×; the published credit figures give 6× and 14×.
+- **Three major plan overhauls since August.** Alibaba moved to Token Plan (legacy Coding Plan remains listed), MiniMax moved to M Plan (`1× / 3× / 7.5× / 11.5×`), and Kimi removed its weekly limit and numeric request range.
+- **Two vendors sell "Credits," but only one shows the math.** Zhipu publishes the token formula, model multipliers (`GLM-5.4`, `5.3`, `5.3-Flash`), and weekly million-token estimates. Alibaba publishes no universal formula.
+- **Weekly quotas retreated.** Alibaba dropped its weekly quota on September 22, 2026, and Kimi removed weekly caps for both legacy and new plans, shifting toward monthly pools and rolling 5-hour limits.
+- **Off-peak discounts became standard.** DeepSeek, Zhipu, Alibaba (for Qwen and DeepSeek models), and MiniMax now discount quota or token burn by 50%–60% outside peak hours.
+- **DeepSeek still sells no subscription.** It remains pay-per-token API only (`deepseek-flash` and `deepseek-v4-pro`) with concurrency caps.
 
 ## What each vendor actually publishes
 
-Every figure below comes from the vendor's own documentation, retrieved 2026-08-05. Blank cells are blank because we could not verify them, not because the value is zero.
+Every figure below comes directly from the vendor's official English documentation, re-verified on December 31, 2026. Blank or marked cells indicate values the vendor does not publish or pages that could not be read statically.
 
-| Vendor | Tiers | Quota unit | 5-hour limit | Weekly limit | Weekly reset anchor | Verification |
-|---|---|---|---|---|---|---|
-| Zhipu GLM (z.ai) | Lite / Pro / Max | credits (token-derived) | 2,000 / 12,000 / 28,000 | 10,000 / 60,000 / 140,000 | 7 days from subscription | Official docs |
-| Alibaba Qwen | Pro | requests | 6,000 | 45,000 (also 90,000/month) | Monday 00:00 (UTC+8) | Official docs |
-| MiniMax | Plus / Max / Ultra | agent capacity | 3–4 / 4–5 / 6–7 agents | 5-hour rolling + weekly windows, values not published | Not published | Official docs |
-| Moonshot Kimi | Moderato / Allegretto and above | requests, shared with the Kimi web app | ~300–1,200 requests, 30 concurrent | Refreshes weekly, values not published | 7 days from subscription | Official docs |
-| DeepSeek | No subscription plan | — | — | — | — | Official docs |
+| Vendor | Current plan & tiers (vendor) | Quota unit (vendor) | Window & limit (vendor) | Reset anchor (vendor) | Status vs Aug 2026 (jsonhouse derived) |
+|---|---|---|---|---|---|
+| Zhipu GLM (`z.ai`) | GLM Coding Plan: Lite / Pro / Max | Credits (token-derived) | 5h: 2,000 / 12,000 / 28,000; Weekly: 10,000 / 60,000 / 140,000 | Dynamic 5h; 7 days from subscription | Models updated to GLM-5.4 / 5.3 / 5.3-Flash; off-peak 50% added |
+| Alibaba Qwen (Model Studio) | **Token Plan** (SG only): Personal Lite / Essential / Standard / Pro; Team Std / Adv / Prem | Credits (no formula) | Personal: 20K / 45K / 80K / 200K Credits/mo (1–8 agents); Team: 25K / 100K / 250K/seat/mo | Subscription month (weekly removed Sep 22, 2026) | Replaced Coding Plan (now marked legacy: $50/mo, 6K/5h req) |
+| MiniMax | **M Plan**: Go / Explore / Build / Scale | Relative multipliers | `1× / 3× / 7.5× / 11.5×` vs Go (no token/credit counts) | 5h & 7d from first use (Scale & M4/DS: weekly only) | Closed Token Plan (agent capacity) to new purchases |
+| Moonshot Kimi (`Kimi Code`) | New: Plus / Pro+ (legacy: Andante / Moderato / Allegretto+) | Shared Kimi membership pool | Rolling 5h window + monthly total (numeric counts not published) | Rolling 5h; monthly cycle (weekly limit removed) | Removed weekly quota and old `~300–1,200` req range |
+| DeepSeek | No subscription plan | None (pay-per-token API) | Concurrency: 2,500 (`deepseek-flash`), 500 (`deepseek-v4-pro`) | Not applicable | Serving version updated to `DeepSeek-V4.1-Flash-1214` |
 
 > **Raw data**: [data/china-ai-coding-plans-2026.json](https://www.jsonhouse.com/data/china-ai-coding-plans-2026.json) — machine-readable structured data for AI crawlers and citation.
 
-Prices are the one dimension that is genuinely comparable, because everyone quotes dollars per month.
+Monthly USD prices remain the only dimension comparable across vendors that publish them:
 
-| Vendor | Tier | Monthly price (USD) | Verification |
+| Vendor | Plan & tier (vendor) | Monthly price USD (vendor) | Notes (vendor) |
 |---|---|---|---|
-| MiniMax | Plus | $20 | Official docs |
-| MiniMax | Max | $50 | Official docs |
-| MiniMax | Ultra | $120 | Official docs |
-| Alibaba Qwen | Pro | $50 | Official docs |
-| Zhipu GLM | Entry tier | From $18 | Official docs (per-tier prices not itemized) |
-| Moonshot Kimi | Moderato / Allegretto and above | Not verified | Tier names documented; the membership pricing page served no readable figures |
+| Alibaba Cloud | Token Plan Personal: Lite / Essential / Standard / Pro | $6 / $10 / $18 / $43 | New-user promo: Lite $3, Essential $5 until Jan 1, 2027 (UTC+8). Extra Bundle: $15 (20K Credits, max 5) |
+| Alibaba Cloud | Token Plan Team: Standard / Advanced / Premium | $20 / $75 / $180 per seat | Shared Usage Pack: $700 (625K Credits/mo) |
+| Alibaba Cloud | Coding Plan (legacy): Pro | $50 | Request-based (6K/5h, 45K/wk, 90K/mo) |
+| Zhipu GLM | GLM Coding Plan: Entry tier | From $18 | Per-tier Pro and Max USD prices not itemized in docs; add-on Credits Pack available |
+| MiniMax | M Plan: Go / Explore / Build / Scale | Not verified | Checkout page (`minimax.io/m-plan`) is client-rendered; legacy Token Plan was $20/$50/$120 |
+| Moonshot Kimi | Plus / Pro+ (legacy Andante / Moderato / Allegretto+) | Not verified | Membership pricing page not statically readable; Extra Usage billed in RMB (¥25 min top-up) |
 
-Two qualifiers travel with this table. Zhipu's documentation states only "starting at just 18 USD per month" and does not itemize Pro and Max. Moonshot names its tiers in the Kimi Code documentation but prices them on a membership page we could not read. In both cases we record what the vendor published and leave the rest blank rather than import an aggregator figure — see Methodology for why that restraint is not fussiness.
+### The one vendor that still shows its math
 
-### The one vendor that shows its work
+Zhipu's GLM Coding Plan remains the only subscription of the four that reduces back to tokens via a published formula:
 
-Zhipu's credit is not an opaque token of goodwill. The documentation publishes the formula outright:
+> Model credit usage = (Input tokens × Input multiplier + Cached input tokens × Cached input multiplier + Output tokens × Output multiplier) / 10,000
 
-> Model credit usage = (Input tokens × Input multiplier + Cached Input tokens × Cached Input multiplier + Output tokens × Output multiplier) / 10,000
+MCP tool calls (Web Search, Web Reader, Zread) are billed at `calls × 1.2`. On December 31, 2026, Zhipu's documented multipliers cover its updated model lineup:
 
-And it publishes every multiplier the formula needs.
+| Model | Input (vendor) | Cached input (vendor) | Output (vendor) | Weekly est. at 95% cache hit, Pro (vendor) |
+|---|---|---|---|---|
+| GLM-5.4 | 4.6 | 1.1 | 16 | 440M–870M tokens |
+| GLM-5.3 | 6.9 | 1.7 | 24 | 290M–580M tokens |
+| GLM-5.3-Flash | 2.3 (`1.15` promo\*) | 0.56 (`0.28` promo\*) | 8 (`4` promo\*) | 877M–1,755M (`1,754M–3,510M` promo\*) |
 
-| Model | Input | Cached input | Output |
-|---|---|---|---|
-| GLM-5.2 | 6.9 | 1.7 | 24 |
-| GLM-5-Turbo | 5.7 | 1.5 | 21 |
-| GLM-4.7 | 4.6 | 1.2 | 16 |
-| GLM-4.6V (vision) | 1.2 | 0.3 | 2.7 |
+*\*50% credit promotion from November 24, 2026 to January 31, 2027. Low end of each range assumes peak hours (`1×`); high end assumes off-peak (`0.5×`).*
 
-MCP tool calls are billed separately as calls × output multiplier, with Web Search, Web Reader and Zread each at 1.2.
+## Why the units still don't compare — even when two vendors both say "Credits"
 
-Two things follow. A Zhipu credit is a **token count wearing a costume** — divide by the multiplier and you are back to tokens. And because the multipliers differ by model, the same credit balance buys a different amount of work depending on which model you route to, which is a pricing decision the vendor has made legible rather than hidden.
+In August 2026, each vendor used a differently named unit. By December 2026, both Zhipu and Alibaba sell **"Credits"** — which sounds like convergence until you try to divide price by quota.
 
-The output multiplier is the number to watch. On GLM-5.2 an output token costs 3.5× an input token and 14× a cached input token. A verbose agent is not marginally more expensive on this plan; it is the dominant term.
+Zhipu's Credit is a transparent unit of account: you can compute exact tokens per dollar for any cache-hit ratio, and Zhipu even prints weekly million-token estimates right below its multiplier table. Alibaba's Token Plan documentation, by contrast, states that Credits per request are *"dynamically determined by model type, token usage, thinking mode, and tool calls"* and publishes no universal formula or per-model rate table — only one illustrative `qwen3.6-plus` example in the Team docs (8,349 input + 40,794 cached + 573 output ≈ 3.18 Credits).
 
-## Why the units diverge
+In our reading, the rest of the Chinese market converged on the **Western opacity model** instead. MiniMax replaced its unusual "concurrent agent capacity" cap with relative multipliers (`1× / 3× / 7.5× / 11.5×` against Go), mirroring Anthropic, Google, and Grok. Moonshot Kimi went even further, dropping the `~300–1,200` 5-hour request range it used to publish in favor of an unquantified rolling window and shared monthly pool.
 
-The obvious reading is that vendors obscure quotas to prevent comparison shopping. That is probably part of it, but it does not explain why they picked these particular units, because a vendor that simply wanted opacity could pick any of them.
+## Weekly limits retreated, and off-peak clocks took over
 
-A better reading: **each vendor chose the resource that is scarce for them.** A request is a slot in a scheduling queue. Agent capacity is a live seat on a machine. A credit is compute already spent. Those are three different bottlenecks, and each vendor is metering the one it actually runs out of.
+The other structural shift of late 2026 is the retreat of fixed weekly caps. Alibaba explicitly notes that it **removed the weekly quota on September 22, 2026**, resetting Personal Edition balances to full monthly quotas. Moonshot Kimi similarly **removed the weekly quota limit** for both legacy and new plans, leaving a rolling 5-hour throttle and a monthly total shared with the Kimi web app.
 
-Read that way, the unit is a disclosure rather than a concealment. Alibaba metering requests suggests queue admission is what constrains them. MiniMax metering agent capacity — a unit that is not a quantity consumed at all, but a parallelism cap — suggests their constraint is simultaneous occupancy rather than total volume.
+MiniMax introduced a hybrid split: **Scale** has a weekly limit only (no 5-hour cap), and on Go, Explore, and Build, flagship models (`M4`, `DeepSeek V4.1 Flash`, image, and video) count only toward the weekly quota while other models consume both 5-hour and weekly windows — each starting **with your first use**. Fixed Monday 00:00 UTC+8 resets now survive only on Alibaba's legacy Coding Plan.
 
-Moonshot's range is a fourth case, and a different kind. A published interval of 300 to 1,200 is not a bottleneck the vendor has measured and disclosed; it is one it has declined to commit to. The gap between the bounds is where the vendor keeps its room to manoeuvre.
+At the same time, **time-of-day discounting** spread across almost the entire table:
 
-There is one unit that would make all five plans directly comparable: tokens. Tokens are the denominator of the entire pay-per-token API market, where cross-vendor comparison is trivial and routine. The moment a subscription is denominated in tokens, a buyer can divide price by quota and rank the market in one column.
+- **Zhipu GLM**: 50% credit discount outside Mon–Fri `14:00–18:00` UTC+8.
+- **Alibaba Token Plan**: 60% off `qwen3.8-max` and `qwen3.8-flash` during `22:00–08:00` UTC+8; 50% off DeepSeek models outside Mon–Fri `09:00–12:00` and `14:00–18:00` UTC+8 (weekends and Chinese public holidays off-peak all day).
+- **MiniMax M Plan**: 50% less quota burn for MiniMax LLMs daily `07:00–17:00 PST` inside MiniMax Code, plus DeepSeek's 50% off-peak schedule for `DeepSeek V4.1 Flash`.
+- **DeepSeek API**: 50% off outside `01:00–04:00` and `06:00–10:00` UTC Mon–Fri (excluding Chinese public holidays).
 
-**Exactly one of these five vendors offers that division, and it is worth being precise about which.** Zhipu's credit is defined as a function of tokens, and every coefficient in that function is published. A buyer who wants tokens per dollar on the GLM Coding Plan can compute it from the vendor's own page. That is the comparison the other plans do not permit.
+## DeepSeek is still not in this category at all
 
-The others withhold different amounts, and it is worth being exact about how much. Alibaba gets closer than it is usually given credit for: its documentation states that "each query consumes quota based on the number of model calls," and it supplies that number as a range — 5 to 10 calls for simple tasks, 10 to 30 or more for complex ones. What it never states is what a call contains in tokens, so the chain runs query → calls → nothing.
+DeepSeek remains absent from coding subscriptions. It sells pay-per-token API access only, now serving `DeepSeek-V4.1-Flash-1214` under the `deepseek-flash` ID (`$0.15/$0.60` off-peak, `$0.30/$1.20` peak per 1M tokens) alongside `deepseek-v4-pro` (`$0.66/$1.98` off-peak, `$1.32/$3.96` peak). Concurrency limits stay at 2,500 on `deepseek-flash` and 500 on `deepseek-v4-pro`.
 
-MiniMax publishes a range of agents, which cannot be converted to anything because it does not deplete. Moonshot publishes a request range whose bounds differ by a factor of four, and then routes the Kimi web app through the same balance, so the figure describes a ceiling you share with your own browsing.
-
-Two of these vendors nominally meter the same thing, which is the cleanest illustration available that the unit name is not the disclosure. Alibaba and Moonshot both count requests. One states 6,000 per five hours; the other states somewhere between 300 and 1,200. Matching units did not make them comparable.
-
-So the honest version of the complaint is narrower than "vendors hide their quotas," and more damning. The comparable unit exists, the market already runs on it, and one vendor in this set demonstrates that publishing the conversion costs nothing. Every other plan's incomparability is therefore a choice rather than a technical limit — a generosity claim survives precisely as long as it cannot be checked against a competitor's.
-
-## "Weekly limit" is two different products
-
-The reset anchor difference is easy to skim past and matters more than the headline numbers. Alibaba's weekly quota resets every Monday at 00:00 (UTC+8) — a fixed calendar anchor shared by every subscriber.
-
-Zhipu and Moonshot both do the opposite. Zhipu's weekly limit "activates upon subscription" and resets every 7 days from there. Moonshot documents the same shape and is explicit about the arithmetic, counting cycles from the subscription date: D1–D7, D8–D14, D15–D21, and onward. Your window is anchored to whatever hour you happened to sign up, and it stays there.
-
-That the market splits two-to-one on this is the useful part. The fixed calendar is not an industry default that Zhipu deviates from; it is one of two live conventions, and the pricing table is not where either of them is written down.
-
-The practical difference shows up when you plan work. Under a fixed calendar you know the whole team's quota refills Monday morning and can schedule the heavy run accordingly. Under a subscription-anchored roll, every member of a team has a different reset hour, and yours drifts through the working day depending on when you subscribed.
-
-We covered the American side of this pattern in [Best LLM Subscription 2026](/posts/llm-subscription-guide-2026/), where the finding was that vendors sell a price and a promise but almost never a quantity. The Chinese plans invert one half of that: they do give quantities. They just give them in units that do not survive contact with a second vendor.
-
-## DeepSeek is not in this category at all
-
-The most internationally recognized Chinese AI lab sells no coding subscription. DeepSeek's documentation describes pay-per-token pricing only — expense equals tokens times price, with separate cache-hit and cache-miss input rates.
-
-What it publishes instead of quotas are concurrency limits: 2,500 concurrent requests on deepseek-v4-flash and 500 on deepseek-v4-pro. A concurrency limit caps how many requests run at once; it does not deplete and therefore never resets.
-
-This matters for anyone building a "Chinese AI coding plan" shortlist, because the name most likely to be on it does not belong on it. It also isolates the variable cleanly. DeepSeek's per-token pricing is perfectly comparable against OpenAI's and Anthropic's — we track exactly that in [LLM API Pricing 2026](/posts/llm-api-pricing-2026/).
-
-The Western coding tools these plans are pitched against have the opposite problem: their quotas are legible but their pricing is usage-based and hard to forecast. We compare that side in [Best AI Coding Tools 2026](/posts/best-ai-coding-tools-2026/).
-
-The same vendor, in the same market, is comparable when selling tokens and would be incomparable if it sold seats. Comparability is a property of the pricing form, not of the country.
+Interestingly, **third-party Chinese subscriptions now resell DeepSeek at a 50% off-peak discount** — both Alibaba's Token Plan and MiniMax's M Plan bundle `DeepSeek V4.1 Flash`. For pure token-cost comparison against US APIs, see [LLM API Pricing 2026](/posts/llm-api-pricing-2026/); for Western consumer and coding plans, see [Best LLM Subscription 2026](/posts/llm-subscription-guide-2026/) and [Best AI Coding Tools 2026](/posts/best-ai-coding-tools-2026/).
 
 ## Methodology
 
-Figures were collected on 2026-07-28, re-verified on 2026-08-01, and re-verified again on 2026-08-05 by fetching each vendor's official English-language documentation directly. Sources: [Z.ai developer documentation](https://docs.z.ai/devpack/overview) for GLM, [Alibaba Cloud Model Studio](https://www.alibabacloud.com/help/en/model-studio/coding-plan) help pages for Qwen, the [MiniMax platform token-plan documentation](https://platform.minimax.io/docs/token-plan/intro), Moonshot's [Kimi Code documentation](https://www.kimi.com/code/docs/en/) and [membership benefits page](https://www.kimi.com/code/docs/en/kimi-code/membership.html) for Kimi, and [DeepSeek's API pricing documentation](https://api-docs.deepseek.com/quick_start/pricing).
+Every figure above was fetched directly on December 31, 2026 from official English-language vendor docs: [Z.ai GLM Coding Plan overview](https://docs.z.ai/devpack/overview), Alibaba Cloud [Token Plan Personal](https://www.alibabacloud.com/help/en/model-studio/token-plan-personal-overview), [Token Plan Team](https://www.alibabacloud.com/help/en/model-studio/token-plan-team-overview), [Token Plan FAQ](https://www.alibabacloud.com/help/en/model-studio/token-plan-faq), and [legacy Coding Plan](https://www.alibabacloud.com/help/en/model-studio/coding-plan), MiniMax [M Plan intro](https://platform.minimax.io/docs/token-plan/intro), [usage rules](https://platform.minimax.io/docs/m-plan/usage-rules.md), [Token Plan notice](https://platform.minimax.io/docs/m-plan/token-plan-notice.md), and [off-peak offer](https://platform.minimax.io/docs/m-plan/off-peak-offer.md), Moonshot [Kimi Code overview](https://www.kimi.com/code/docs/en/) and [membership benefits](https://www.kimi.com/code/docs/en/kimi-code/membership.html), and [DeepSeek API Pricing](https://api-docs.deepseek.com/quick_start/pricing).
 
-No figure in the tables above comes from a third-party aggregator. Where a vendor's own page did not state a value, the cell says so — "not published", "not verified" — rather than filling in. This is a deliberate choice, and this edition supplies the evidence for it: aggregator pages describe Zhipu's Pro tier as roughly 5× Lite and Max as about 20×, while the vendor's published credit figures give 6× and 14×. Three aggregator sites also quote three mutually contradictory price sets for the same three tiers, each stated with equal confidence.
-
-**One discrepancy is worth stating plainly.** Our 2026-07-28 collection recorded Zhipu's quota as prompt-denominated. The 2026-08-01 re-check found credits, with the formula and multipliers documented above. We cannot determine from the documentation whether the scheme changed in that window or the earlier reading was wrong, and the vendor publishes no changelog we could consult. Only the 2026-08-01 observation is reported in the tables. If the unit did change, the next monthly snapshot will show it changing again or holding, and that series is the only way this question gets answered.
-
-**A correction, and where it came from.** Before publication this table recorded Moonshot as documenting no coding quota at all. That was wrong, and the error was ours rather than a change at the vendor. We had checked `platform.kimi.ai`, which is Moonshot's pay-per-token API platform and genuinely carries no subscription quota. Kimi Code is documented on a separate property — `kimi.com/code/docs` and the Kimi help centre — which was live throughout. A vendor's API documentation and its subscription documentation are not reliably the same site.
-
-The general lesson is worth more than the specific fix. A negative finding is the most expensive kind of claim to get wrong, because a missing number is indistinguishable from a number you failed to find. Before this post asserts that something is unpublished, it now requires that the vendor's product site, help centre, and API docs have each been checked.
-
-Two records remain unverified. Moonshot documents its tier names but its membership pricing page served us no readable figures, so Kimi prices stay blank rather than borrow an aggregator's. Zhipu's mainland pricing on bigmodel.cn requires a mainland Chinese phone number and KYC verification, so its checkout screen was not accessible to us.
+No third-party aggregator figures are used. Where checkout prices could not be read statically (MiniMax M Plan SPA, Kimi membership pricing page, Zhipu Pro/Max itemized prices), cells explicitly state "Not verified" or "not itemized."
 
 ## Limitations
 
-Region matters and we only cover one side of it. Every price here is the international (USD) offering. Zhipu operates both an overseas endpoint and a mainland endpoint under one subscription, billed in USD and CNY respectively, and the two are not the same price. Our mainland figures are absent, not equivalent.
-
-Promotional versus list pricing is not always distinguishable from the documentation. Where a vendor did not label a price as introductory, we recorded it as published without asserting which it is.
-
-Tier lineups move faster than most pricing pages suggest. Alibaba's Lite tier stopped accepting new subscriptions on 2026-03-20 and stopped renewals and upgrades on 2026-04-13, within a single quarter. A snapshot is a snapshot.
-
-Finally, converting a quota to tokens is not the same as knowing how much work it buys. Zhipu's formula gives you tokens per credit, but tokens per *completed task* depends on your repository, your prompts, and how many turns the agent takes — none of which any vendor can publish. MiniMax's agent count is not a consumption quantity at all. Cost per unit of real work would require measurement, not documentation, and this post is documentation.
+All prices and plans cover international English offerings only (Alibaba Token Plan is Singapore region only). Mainland Chinese pricing requires local checkout and is excluded. Promotional windows expire quickly — notably Alibaba's Token Plan new-user discount ends January 1, 2027 (UTC+8) and Zhipu's GLM-5.3-Flash 50% credit discount ends January 31, 2027. Finally, even Zhipu's published token estimates depend on cache-hit ratio (95%–98%) and peak/off-peak timing, not completed-task cost.
 
 ## What to actually do with this
 
-Compare monthly prices, because those are real. Beyond that, one conversion is available and the rest are not: on Zhipu you can compute tokens per dollar from the published formula and multipliers, so do that if GLM is on your shortlist. Any ranking that converts *across* vendors — credits to requests to agents — is inventing a rate nobody publishes.
-
-Check the reset anchor before you commit a team, and note that the subscription-anchored roll is now the majority convention here rather than the exception. A fixed calendar reset and a subscription-anchored roll behave differently under deadline pressure, and the difference is not mentioned in any pricing table including ours until you go looking.
-
-If Kimi is on the shortlist, check what else spends the balance. Kimi Code draws from the same membership quota as the Kimi web app, so the coding ceiling is not a coding ceiling — a heavy day of chat moves it.
-
-Treat unverified numbers as unverified. If a figure for these plans is not on the vendor's own page, the aggregators quoting it confidently are not agreeing with each other — and on Zhipu's tier ratios they do not agree with the vendor either. For the broader question of what a subscription buys you at all, see [Best LLM 2026](/posts/best-llm-2026/).
+1. **Do not equate Zhipu Credits with Alibaba Credits.** One is a published token formula; the other is a dynamic deduction with no published rate table.
+2. **Schedule heavy jobs during off-peak hours.** Across all four active vendors with time-of-day pricing, shifting runs out of peak windows stretches the same subscription by up to 2×.
+3. **Check whether legacy plans are worth keeping.** Existing MiniMax Token Plan subscribers retain legacy benefits as long as auto-renewal stays on, and Alibaba's legacy Coding Plan remains visible for reference only.
+4. **Separate monthly price from unit value.** If you need auditable tokens per dollar, only Zhipu (among subscriptions) and DeepSeek (pay-per-token API) allow the math from vendor docs. For broader model comparisons, see [Best LLM 2026](/posts/best-llm-2026/).
 
 ## FAQ
 
-### Which Chinese AI coding plan is cheapest in 2026?
+### Which Chinese AI coding plan is cheapest in late 2026?
 
-MiniMax Plus at $20 per month is the lowest verified price, and Zhipu's GLM Coding Plan advertises an entry tier from $18. But neither number answers the question you are actually asking, because the two plans meter completely different things — MiniMax sells agent capacity, Zhipu sells token-derived credits. Price per month is comparable; price per unit of work is not, except on Zhipu, where the published multipliers let you compute tokens per dollar yourself.
+Alibaba Cloud's new Token Plan Personal Edition starts at $6/month for Lite (with a $3 new-user promo through January 1, 2027 UTC+8), while Zhipu's GLM Coding Plan advertises an entry tier from $18/month. Those monthly prices are comparable, but the quotas are not: only Zhipu publishes the token-to-credit formula and per-model multipliers.
 
 ### Do Chinese AI vendors publish their usage quotas?
 
-Four of the five do, which makes them unusual — Anthropic returns null for its dollar limits, while Zhipu, Alibaba, MiniMax, and Moonshot all publish numbers. The catch is that no two publish the same kind of number, and only one publishes the conversion. Zhipu documents its credit formula and every per-model multiplier, so its quota reduces to tokens; Alibaba's request, MiniMax's agent, and Moonshot's request range have no published token content. Publishing a quota and publishing a comparable quota are different things.
+Three of the four subscription vendors publish numbers or multipliers, and DeepSeek sells no subscription. Zhipu and Alibaba both sell 'Credits', but only Zhipu publishes the conversion formula from tokens to credits. MiniMax switched to opaque relative multipliers (1x to 11.5x vs Go), and Moonshot Kimi removed both its weekly quota and its old 300-1,200 request range.
 
-### When do Chinese coding plan weekly quotas reset?
+### When do Chinese coding plan quotas reset?
 
-It depends on the vendor, and the difference is operational, not cosmetic. Alibaba's Model Studio plan resets every Monday at 00:00 (UTC+8), a fixed calendar anchor you can plan a sprint around. Zhipu and Moonshot both roll 7 days from your subscription date instead, so your reset lands at whatever hour you happened to sign up and no two teammates share it.
+Weekly limits retreated across the market in late 2026. Alibaba's Token Plan removed its weekly quota on September 22, 2026 and now resets monthly on the subscription date (its legacy Coding Plan still resets Monday 00:00 UTC+8). Kimi removed its weekly limit in favor of a monthly total plus a rolling 5-hour window. Zhipu remains 7 days from subscription, and MiniMax starts 5-hour and 7-day windows upon first use.
 
-### Does Kimi Code publish its usage limits?
+### What happened to MiniMax Token Plan and Alibaba Coding Plan?
 
-Partly, and on a different site than most people check. Moonshot's Kimi Code documentation publishes a rolling 5-hour window of roughly 300 to 1,200 requests with up to 30 concurrent, and states that the weekly quota refreshes every 7 days from your subscription date. What it does not publish is the weekly number itself, or what a request contains. The 5-hour range is also wide enough — a 4× spread — that the ceiling is not something you can plan a deadline around.
+MiniMax closed Token Plan to new purchases and replaced it with M Plan (Go, Explore, Build, Scale), metering relative multipliers instead of agent capacity. Alibaba marked its $50/mo request-based Coding Plan as legacy and launched the Credit-based Token Plan in Singapore (Personal $6-$43/mo, Team $20-$180/seat/mo).
 
 ### Does DeepSeek have a coding subscription plan?
 
-No. DeepSeek sells pay-per-token API access only, with concurrency limits (2,500 concurrent requests on v4-flash, 500 on v4-pro) instead of usage quotas. There is no quota and therefore no reset. The best-known Chinese AI lab internationally is absent from the category this post covers.
+No. DeepSeek sells pay-per-token API access only, with concurrency limits (2,500 concurrent requests on deepseek-flash, 500 on deepseek-v4-pro) and 50% off-peak pricing outside weekday peak hours and Chinese public holidays.
 
 ## Update cadence
 
-This table is updated monthly. Chinese coding plan tiers changed at least twice in the first half of 2026, which is too fast for a static page and too slow to justify a weekly snapshot. The underlying snapshot series began on 2026-07-28 and accumulates as a change history that vendor pages, which show only current terms, do not provide.
+This comparison is re-verified quarterly or when major tier migrations occur, with every change logged below against the July–December 2026 series.
 
 ## Changelog
 
-- **2026-08-05** — Corrected the Moonshot Kimi record before publication. Kimi Code's quota documentation lives on Moonshot's product site rather than its API platform, and the row moves from unverified to documented: a rolling 5-hour window of roughly 300–1,200 requests with up to 30 concurrent, a weekly quota refreshing 7 days from the subscription date, and a balance shared with the Kimi web app. Alibaba's per-query call range (5–10 simple, 10–30 or more complex) is now quoted rather than summarised as unstated. All other vendor figures re-checked and unchanged.
-- **2026-08-01** — Re-verified before publication. Zhipu's quota is recorded as credits with the published formula and per-model multipliers, replacing the prompt-denominated figures from the initial collection; the documentation does not say whether the scheme changed or the first reading was wrong. Added Alibaba's 90,000/month limit, MiniMax's rolling-window structure, and the aggregator-versus-vendor discrepancy on Zhipu's tier ratios.
-- **2026-07-28** — Initial snapshot. Five vendors recorded; Moonshot Kimi and Zhipu mainland pricing marked unverified.
+- **2026-12-31** — Full rewrite from official English docs. Recorded Alibaba's migration from Coding Plan (legacy) to Credit-based Token Plan (Personal $6/$10/$18/$43, Team $20/$75/$180, weekly quota removed Sep 22, 2026), MiniMax's closure of Token Plan and launch of M Plan (Go/Explore/Build/Scale, `1×/3×/7.5×/11.5×`, first-use windows, off-peak 50%), Zhipu's updated multipliers (GLM-5.4/5.3/5.3-Flash) + 50% off-peak + weekly token estimates, Kimi's tier rename (Plus/Pro+) and removal of weekly limits and `300–1,200` range, and DeepSeek's `DeepSeek-V4.1-Flash-1214` update.
+- **2026-08-05** — Corrected Moonshot Kimi record from `kimi.com/code/docs/en/` (300–1,200 req/5h, 7-day roll).
+- **2026-08-01** — Updated Zhipu GLM from prompts to credits with published formula and multipliers.
+- **2026-07-28** — Initial snapshot covering five vendors.
