@@ -29,7 +29,7 @@ import sys
 import tempfile
 import time
 
-MODEL = "gemini-4-hydrogen-medium"
+MODEL = "gemini-helium-medium"
 MIN_COLORS = 5000  # raw-image gate, IMAGE_GUIDE.md §10
 TIMEOUT_S = 600
 AGY = shutil.which("agy") or os.path.join(os.environ.get("LOCALAPPDATA", ""), "agy", "bin", "agy.exe")

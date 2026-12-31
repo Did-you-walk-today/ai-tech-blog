@@ -336,7 +336,7 @@ python .claude/hooks/generate_cover.py {slug} --normalize
 ```
 
 - 프롬프트는 리뷰 리포트의 "커버 이미지 프롬프트" 섹션에서 읽는다 (전문은 여전히 한 곳)
-- 모델은 `gemini-4-hydrogen-medium` (기웅 지정). 결과는 `~/.gemini/antigravity-cli/brain/<conversation_id>/`에 저장되고 스크립트가 복사한다
+- 모델은 `gemini-helium-medium` (기웅 지정; 2026-12-19 `gemini-4-hydrogen-medium`에서 전환). 결과는 `~/.gemini/antigravity-cli/brain/<conversation_id>/`에 저장되고 스크립트가 복사한다
 - 도구 권한을 추가로 주지 않는다 (`--dangerously-skip-permissions` 미사용)
 - 원본 색상 수 5,000 이하이면 스크립트가 폐기한다 (P1)
 - **육안 검수(P6·워터마크·크롭)는 자동화하지 않는다.** Claude Code가 `Read`로 열어 보고 팩에 기록한다

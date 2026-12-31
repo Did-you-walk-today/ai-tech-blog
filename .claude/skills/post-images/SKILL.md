@@ -77,7 +77,7 @@ Antigravity CLI가 로그인돼 있으면 Claude Code가 직접 생성한다 (`I
 python .claude/hooks/generate_cover.py {slug} --normalize
 ```
 
-스크립트가 프롬프트 읽기 → `agy` 이미지 생성(gemini-4-hydrogen-medium) → 색상 수 검사 →
+스크립트가 프롬프트 읽기 → `agy` 이미지 생성(gemini-helium-medium) → 색상 수 검사 →
 raw 복사 → 1200×630 정규화까지 한다. **그다음 Step 4 육안 검수는 반드시 한다.**
 검수를 통과하면 raw 파일을 지우고, 팩에 반입 검증 로그(conversation_id 포함)를 남긴다.
 `agy`가 인증 오류를 내면 기웅에게 터미널에서 `agy`를 한 번 실행해 다시 로그인해 달라고
