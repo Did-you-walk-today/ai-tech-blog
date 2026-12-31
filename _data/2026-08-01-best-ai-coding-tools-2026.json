@@ -2,8 +2,8 @@
   "schema_version": "1.0",
   "slug": "best-ai-coding-tools-2026",
   "title": "Best AI Coding Tools 2026: Pricing & Benchmark Reality",
-  "description": "The best AI coding tools in 2026 on real usage-based pricing — Claude Code, Cursor, Copilot, Devin Desktop. Why SWE-bench rankings mislead, and how to choose.",
-  "data_updated": "2026-08-01",
+  "description": "Claude Code, Grok Build (ex-Cursor), GitHub Copilot and Devin Desktop compared on verified Dec 2026 pricing, billing pools, and why SWE-bench misleads.",
+  "data_updated": "2026-12-31",
   "source_post": "https://www.jsonhouse.com/posts/best-ai-coding-tools-2026/",
   "category": "ai-developer-tools",
   "cluster": "CLUSTER_DEVTOOLS",
@@ -12,138 +12,143 @@
     "source": "Json House",
     "source_url": "https://www.jsonhouse.com/posts/best-ai-coding-tools-2026/",
     "dataset_url": "https://www.jsonhouse.com/data/best-ai-coding-tools-2026.json",
-    "citation": "Json House, \"Best AI Coding Tools 2026: Pricing & Benchmark Reality\", jsonhouse.com (2026-08-01)",
+    "citation": "Json House, \"Best AI Coding Tools 2026: Pricing & Benchmark Reality\", jsonhouse.com (2026-12-31)",
     "attribution_required": true,
     "terms_url": "https://www.jsonhouse.com/data-policy/"
   },
   "key_facts": [
     {
-      "fact": "OpenAI publicly stopped reporting SWE-bench Verified, stating at least 59.4% of audited problems have flawed test cases that reject functionally correct solutions",
-      "source": "OpenAI, 'Why we no longer evaluate SWE-bench Verified' (openai.com)",
+      "fact": "Cursor was rebranded as Grok Build under SpaceX Super Intelligence LLC; as of 2026-12-31, cursor.com/pricing redirects to grok.com/pricing and grok.com/build states 'Cursor is now Grok Build'.",
+      "source": "Grok Build and Grok Pricing official pages, retrieved 2026-12-31",
+      "category": "trend"
+    },
+    {
+      "fact": "Grok Build is bundled into Grok/X subscription tiers: Free $0, Plus $8/mo, Premium $30/mo (4x Plus, cloud agents), Super $100/mo (15x Plus), Ultra $200/mo (50x Plus), with third-party models billed separately and teams custom.",
+      "source": "Grok Pricing (grok.com/pricing), retrieved 2026-12-31",
+      "category": "data"
+    },
+    {
+      "fact": "Claude Code is not included on the Claude Free plan; it starts on Pro ($20/mo monthly, $17/mo annual). Max ($100/mo) gives 5x Pro usage and $100/mo API credits, and Ultra ($200/mo, replacing Max 20x) gives 10x weekly Pro usage, no 5-hour limit for verified accounts, and $200/mo API credits.",
+      "source": "Anthropic Claude Pricing (claude.com/pricing), retrieved 2026-12-31",
+      "category": "data"
+    },
+    {
+      "fact": "Anthropic Team seats cost $25/seat/mo monthly ($20 annual) for Standard and $125/seat/mo ($100 annual, 5x usage) for Premium, with up to $500/mo pooled API credits; Enterprise costs $20/seat/mo annually (20-seat minimum) plus usage at API rates.",
+      "source": "Anthropic Claude Pricing (claude.com/pricing), retrieved 2026-12-31",
+      "category": "data"
+    },
+    {
+      "fact": "GitHub Copilot paid plans split monthly GitHub AI Credits ($0.01/credit) into base and variable flex allotments: Pro $10/mo (1,000 base + 500 flex), Pro+ $39/mo (3,900 + 3,100), and Max $100/mo (10,000 + 10,000).",
+      "source": "GitHub Copilot Plans and GitHub Docs, retrieved 2026-12-31",
+      "category": "data"
+    },
+    {
+      "fact": "GitHub Copilot Business ($19/seat, 1,900 credits) and Enterprise ($39/seat, 3,900 credits) coexist with a metered Copilot access option ($0/seat for GitHub Enterprise Cloud users or $10/seat Standalone, zero included credits).",
+      "source": "GitHub Docs, 'Plans for GitHub Copilot', retrieved 2026-12-31",
       "category": "policy"
     },
     {
-      "fact": "Claude Opus 4.6 reported 80.84% on SWE-bench Verified; Claude Opus 4.1 reported 74.5% — these are model results Claude Code inherits, not properties of the CLI",
-      "source": "Anthropic Claude Opus 4.6 announcement, 2026-02",
+      "fact": "Devin Desktop Teams moved to a flat $80/month for up to 100 members with no per-seat fee; the $80 is added to shared on-demand credits with SAML/OIDC SSO and 3 usage cap tiers.",
+      "source": "Devin Pricing (devin.ai/pricing), retrieved 2026-12-31",
       "category": "data"
     },
     {
-      "fact": "OpenAI reported GPT-5 at 74.9% and GPT-5.2 Thinking at 80% on SWE-bench Verified before pivoting evaluation to SWE-bench Pro, Terminal-Bench, and DeepSWE",
-      "source": "OpenAI model announcements, 2026",
-      "category": "data"
-    },
-    {
-      "fact": "Claude Code Max tiers are sold as usage multiples of the Pro plan (5x at $100/mo and 20x at $200/mo) rather than fixed token quotas",
-      "source": "Anthropic pricing page, collected 2026-07-25",
-      "category": "data"
-    },
-    {
-      "fact": "Cognition renamed Windsurf to Devin Desktop on 2026-06-02, shipping it as an over-the-air update; plans, pricing, settings and extensions carried over unchanged",
-      "source": "Cognition, \"Windsurf is now Devin Desktop\" (devin.ai blog, 2026-06)",
+      "fact": "Cognition renamed Windsurf to Devin Desktop on 2026-06-02; Windsurf's Cascade agent reached end-of-life on 2026-07-01 and was replaced by Devin Local.",
+      "source": "Cognition, 'Windsurf is now Devin Desktop' (2026-06)",
       "category": "trend"
     },
     {
-      "fact": "Cascade, Windsurf's built-in agent, reached end-of-life on 2026-07-01 and was replaced by Devin Local",
-      "source": "Cognition, \"Windsurf is now Devin Desktop\" (devin.ai blog, 2026-06)",
-      "category": "trend"
-    },
-    {
-      "fact": "GitHub Copilot meters agentic usage in GitHub AI Credits, allocated $15 on Pro, $70 on Pro+ and $200 on Max, replacing the earlier premium-request count",
-      "source": "GitHub Docs, \"Plans for GitHub Copilot\" (retrieved 2026-08-01)",
-      "category": "data"
-    },
-    {
-      "fact": "GitHub Copilot added a Max tier at $100/month; Business remains $19/seat and Enterprise $39/seat",
-      "source": "GitHub Docs, \"Plans for GitHub Copilot\" (retrieved 2026-08-01)",
-      "category": "data"
+      "fact": "OpenAI publicly stopped reporting SWE-bench Verified, stating at least 59.4% of audited problems have flawed test cases that reject functionally correct solutions.",
+      "source": "OpenAI, 'Why we no longer evaluate SWE-bench Verified' (openai.com)",
+      "category": "policy"
     }
   ],
   "comparison_data": {
     "dimensions": [
       "vendor",
       "free_tier",
-      "individual_paid_usd_mo",
+      "entry_paid",
       "higher_individual",
-      "team_business",
+      "team_enterprise",
       "billing_model"
     ],
     "entries": [
       {
         "tool": "Claude Code",
         "vendor": "Anthropic",
-        "free_tier": "Limited (Free plan)",
-        "individual_paid_usd_mo": 20,
-        "higher_individual": "Max $100/mo (5x), $200/mo (20x)",
-        "team_business": "Team $25/seat",
-        "billing_model": "Subscription with usage multipliers + API pay-as-you-go"
+        "free_tier": "Not included on Claude Free",
+        "entry_paid": "Pro $20/mo ($17/mo annual)",
+        "higher_individual": "Max $100/mo (5x Pro, $100 API credits), Ultra $200/mo (10x weekly, no 5h limit, $200 API credits)",
+        "team_enterprise": "Team $25/seat ($20 annual), Premium $125/seat ($100 annual); Enterprise $20/seat annual (20-seat min) + API rates",
+        "billing_model": "Usage multipliers + bundled monthly API credits on Max/Ultra"
       },
       {
-        "tool": "Cursor",
-        "vendor": "Anysphere",
-        "free_tier": "Hobby (free)",
-        "individual_paid_usd_mo": 20,
-        "higher_individual": "Pro+ $60/mo, Ultra $200/mo",
-        "team_business": "Teams $40/user",
-        "billing_model": "Usage credits (Pro includes ~$20/mo model usage)"
+        "tool": "Grok Build (formerly Cursor)",
+        "vendor": "SpaceX Super Intelligence LLC",
+        "free_tier": "Free (limited Grok Chat and Grok Build agent requests)",
+        "entry_paid": "Plus $8/mo; Premium $30/mo (4x Plus, cloud agents)",
+        "higher_individual": "Super $100/mo (15x Plus), Ultra $200/mo (50x Plus)",
+        "team_enterprise": "Contact Sales (custom)",
+        "billing_model": "Bundled Grok/X usage pool; third-party models in Grok Build billed separately"
       },
       {
         "tool": "GitHub Copilot",
         "vendor": "GitHub (Microsoft)",
-        "free_tier": "Free (2,000 completions/mo)",
-        "individual_paid_usd_mo": 10,
-        "higher_individual": "Pro+ $39/mo, Max $100/mo",
-        "team_business": "Business $19/seat, Enterprise $39/seat",
-        "billing_model": "GitHub AI Credits ($15 Pro, $70 Pro+, $200 Max) + unmetered completions"
+        "free_tier": "Free (2,000 completions/mo, limited credits, auto model only)",
+        "entry_paid": "Pro $10/mo (1,000 base + 500 flex AI Credits = $15 total)",
+        "higher_individual": "Pro+ $39/mo (7,000 credits = $70), Max $100/mo (20,000 credits = $200)",
+        "team_enterprise": "Business $19/seat (1,900 credits), Enterprise $39/seat (3,900 credits), Copilot access $0/seat metered ($10 Standalone)",
+        "billing_model": "GitHub AI Credits ($0.01/credit) + unlimited completions on paid plans"
       },
       {
         "tool": "Devin Desktop (formerly Windsurf)",
         "vendor": "Cognition",
-        "free_tier": "Free",
-        "individual_paid_usd_mo": 20,
-        "higher_individual": "Max $200/mo",
-        "team_business": "Teams $80/mo base + $40/seat",
-        "billing_model": "Prompt quotas (moved off credits 2026-03-19)"
+        "free_tier": "Free (light agent quota, unlimited Tab/inline edits); Free with ChatGPT offer ($200 Cloud credit for 30 days)",
+        "entry_paid": "Pro $20/mo (daily/weekly allowance, Devin Cloud)",
+        "higher_individual": "Max $200/mo (higher weekly allowance, Devin Bots, 4 concurrent Free-mode sessions)",
+        "team_enterprise": "Teams $80/mo flat (up to 100 members, shared on-demand credits); Enterprise custom",
+        "billing_model": "Refreshing usage allowance + on-demand credits at API pricing"
       }
     ]
+  },
+  "field_provenance": {
+    "comparison_data.entries": "vendor official pricing pages, retrieved 2026-12-31",
+    "comparison_data.entries[1].team_enterprise": "not published on grok.com/pricing (Contact Sales)",
+    "key_facts.benchmark_scores": "vendor announcements (Anthropic, OpenAI); SWE-bench Verified flaw rate from OpenAI statement"
   },
   "faq_summary": [
     {
       "q": "What is the best AI coding tool in 2026?",
-      "a": "There is no single winner, because the tools now let you swap the model underneath. Claude Code leads for terminal-native agentic work, Cursor for IDE-native editing, GitHub Copilot for multi-IDE enterprise standardization, and Devin Desktop for a low-friction agent IDE. Pick by workflow, billing model, and backend model — not by a benchmark score."
+      "a": "There is no single winner, because the major platforms sell different surfaces and billing structures. Claude Code leads for terminal-native agentic work tied to Anthropic's models, Grok Build (formerly Cursor) for bundled Grok/X agent workflows, GitHub Copilot for multi-IDE enterprise rollouts, and Devin Desktop (formerly Windsurf) for an agent IDE with shared team credits."
+    },
+    {
+      "q": "What happened to Cursor in 2026?",
+      "a": "Cursor was rebranded as Grok Build under SpaceX Super Intelligence LLC. As of December 31, 2026, cursor.com/pricing redirects to grok.com/pricing and paid plans bundle Grok Chat, Grok Build, and X benefits at $8, $30, $100, and $200/mo, with third-party models billed separately."
     },
     {
       "q": "Do SWE-bench scores tell me which coding tool is best?",
-      "a": "No. SWE-bench Verified measures models, not tools. The same tool can post very different scores depending on the model selected. OpenAI has publicly stopped reporting SWE-bench Verified, citing that at least 59.4% of audited problems have flawed test cases."
+      "a": "No. SWE-bench Verified measures models, not tools. OpenAI publicly stopped reporting SWE-bench Verified, citing that at least 59.4% of audited problems have flawed test cases."
     },
     {
-      "q": "How much do AI coding tools cost in 2026?",
-      "a": "Individual paid plans cluster around $10–$20/month, but every major tool moved to usage-based billing in 2026, so a flat monthly price no longer equals your real cost. Heavy agentic sessions can trigger overage or exhaust included usage. Read the monthly price as a floor."
-    },
-    {
-      "q": "Why did AI coding tools switch to usage-based pricing?",
-      "a": "Agentic tasks cost far more to serve than autocomplete — a single run can consume hundreds of thousands of tokens across many model calls, so flat monthly seats stopped covering the cost. Cursor moved to usage credits, Copilot from metered premium requests to a monthly GitHub AI Credits balance, and Cognition's editor to prompt quotas."
+      "q": "How much do AI coding tools cost in late 2026?",
+      "a": "Entry paid tiers span $8/mo (Grok Plus), $10/mo (Copilot Pro), $20/mo (Claude Pro, Devin Pro), and $30/mo (Grok Premium), while high-usage tiers reach $100–$200/mo and team plans increasingly separate seats from usage credits."
     }
   ],
   "primary_sources": [
     {
-      "title": "Why we no longer evaluate SWE-bench Verified",
-      "url": "https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified/",
-      "publisher": "OpenAI"
-    },
-    {
-      "title": "Claude Opus 4.6",
-      "url": "https://www.anthropic.com/news/claude-opus-4-6",
+      "title": "Claude Plans & Pricing",
+      "url": "https://claude.com/pricing",
       "publisher": "Anthropic"
     },
     {
-      "title": "Claude Opus 4.8",
-      "url": "https://www.anthropic.com/news/claude-opus-4-8",
-      "publisher": "Anthropic"
+      "title": "Grok Build",
+      "url": "https://grok.com/build",
+      "publisher": "SpaceX Super Intelligence LLC"
     },
     {
-      "title": "Cursor Pricing",
-      "url": "https://cursor.com/pricing",
-      "publisher": "Anysphere"
+      "title": "Grok Pricing (redirect target of cursor.com/pricing)",
+      "url": "https://grok.com/pricing",
+      "publisher": "SpaceX Super Intelligence LLC"
     },
     {
       "title": "GitHub Copilot Plans",
@@ -151,7 +156,12 @@
       "publisher": "GitHub"
     },
     {
-      "title": "Devin Pricing (formerly Windsurf Pricing)",
+      "title": "Plans for GitHub Copilot",
+      "url": "https://docs.github.com/en/copilot/about-github-copilot/plans-for-github-copilot",
+      "publisher": "GitHub"
+    },
+    {
+      "title": "Devin Plans and Pricing",
       "url": "https://devin.ai/pricing",
       "publisher": "Cognition"
     },
@@ -161,9 +171,9 @@
       "publisher": "Cognition"
     },
     {
-      "title": "Plans for GitHub Copilot",
-      "url": "https://docs.github.com/en/copilot/about-github-copilot/plans-for-github-copilot",
-      "publisher": "GitHub"
+      "title": "Why we no longer evaluate SWE-bench Verified",
+      "url": "https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified/",
+      "publisher": "OpenAI"
     }
   ]
 }

@@ -8,6 +8,46 @@
 
 ---
 
+## 2026-12-31 전면 재작성 리뷰 기록 (이 절이 아래 내용보다 우선한다)
+
+> 상태: **Phase 5 검토 대기 (로컬 수정 완료, 미커밋·미푸시)**. 승인 후 커밋·푸시한다.
+
+- **사유**: [2026-12-30-neon-fact-check-report.md](../_plans/2026-12-30-neon-fact-check-report.md) 3절에서 기존 2026-08-01 발행본이 현재 공식 요금과 전면 불일치함이 확인됨.
+- **자료 확인일**: 2026-12-31 (4개 공급사 공식 페이지 원문 직접 조회).
+- **스타일 / 구조**: jsonhouse DNA (CAT2, Format A, `CLUSTER_DEVTOOLS` 필러).
+
+### 1. 핵심 변경 요약 (3줄)
+
+1. 2026년 하반기 동안 4개 중 2개 툴이 대형 플랫폼으로 리브랜딩됐다: Windsurf → **Devin Desktop**, Cursor → **Grok Build**(SpaceX Super Intelligence LLC, `cursor.com/pricing` → `grok.com/pricing` 리다이렉트).
+2. "$10~$20 개인 요금제 집중" 구조가 깨졌고($8/$10/$20/$30), Claude Code는 Free 요금제에서 제외됐으며, Claude Max 20×($200)는 Ultra($200, 주간 10배·5시간 한도 없음·API 크레딧 $200)로 교체됐다.
+3. 팀 요금제는 좌석 정액에서 **크레딧 풀 분리**로 이동했다: Devin Teams 정액 $80/월(최대 100명), GitHub Copilot access $0/좌석(사용량 종량), Anthropic Enterprise $20/좌석+API 단가.
+
+### 2. 2026-08-01 대비 2026-12-31 변경 대조표
+
+| 툴 | 이전 (2026-08-01) | 현재 (2026-12-31 공식 페이지) |
+|---|---|---|
+| **Claude Code** | Free 제한 포함 / Pro $20 / Max $100(5×)·$200(20×) / Team $25 | Free **미포함** / Pro $20($17 연납) / Max $100(5×+$100 API 크레딧) / **Ultra $200**(주간 10×·5시간 한도 없음+$200 API 크레딧) / Team Standard $25($20 연납)·Premium $125($100 연납) / Enterprise $20 연납(최소 20석)+API 단가 |
+| **Grok Build (구 Cursor)** | Anysphere Cursor: Hobby 무료 / Pro $20 / Pro+ $60 / Ultra $200 / Teams $40 | SpaceX Super Intelligence LLC **Grok Build**: Free $0 / Plus $8 / Premium $30(4×, 클라우드 에이전트) / Super $100(15×) / Ultra $200(50×) / Team·Ent. **Contact Sales (custom)**. Grok Build 내 서드파티 모델은 **별도 과금** |
+| **GitHub Copilot** | Pro $10($15) / Pro+ $39($70) / Max $100($200) | 크레딧을 **base + variable flex**로 분리 명시(Pro 1,000+500 / Pro+ 3,900+3,100 / Max 10,000+10,000, $0.01/크레딧). **Copilot access**($0/좌석 GHEC·$10 Standalone, 종량제) 추가 |
+| **Devin Desktop (구 Windsurf)** | Pro $20 / Max $200 / Teams $80 기본+$40/좌석 | Pro $20(일간/주간 할당량) / Max $200 / Teams **$80/월 정액(최대 100명, 인당 요금 없음, 공유 크레딧 포함)**. "Free with ChatGPT"($0, 30일 $200 Cloud 크레딧) 병기 |
+
+### 3. 2026-12-31 직접 확인한 1차 출처
+
+- `https://claude.com/pricing`
+- `https://grok.com/build`
+- `https://cursor.com/pricing` → `https://grok.com/pricing`
+- `https://github.com/features/copilot/plans`
+- `https://docs.github.com/en/copilot/about-github-copilot/plans-for-github-copilot`
+- `https://devin.ai/pricing`
+
+### 4. 의도적 제외 및 주의 사항
+
+- **Grok Build 팀·엔터프라이즈 정가**: 공식 페이지(`grok.com/pricing`)에 미공개라 `"Contact Sales (custom)"`로 표기했다.
+- **Cursor 인수 금액·세부 날짜**: 2차 보도 자료만 확인되어 본문에서 제외하고, 공식 페이지에서 직접 확인된 리브랜딩 문구(`"Cursor is now Grok Build"`), 운영 주체(`SpaceX Super Intelligence LLC`), 요금 리다이렉트만 서술했다.
+- **내부 링크 3건**: `/posts/llm-api-pricing-2026/`, `/posts/claude-code-plugins-mcp-2026/`, `/posts/llm-speed-tiers-2026/`(오늘 발행 완료).
+
+---
+
 ## 1. 핵심 주장 요약 (3줄)
 
 1. 2026년 AI 코딩 툴의 진짜 승부처는 벤치마크 순위가 아니라 **과금 모델**이다 — Cursor·Copilot·Windsurf 모두 사용량 기반 과금으로 전환했고, 월 정액은 이제 '바닥값'일 뿐이다.

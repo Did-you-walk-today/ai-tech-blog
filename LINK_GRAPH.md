@@ -22,7 +22,7 @@ noindex 글은 인바운드를 잃는 것이 정상이라 고아로 세지 않�
 <!-- AUTO:GRAPH-TABLE-START -->
 | # | 슬러그 | 클러스터 | 인 | 아웃 | 상태 | 메모 |
 |---|---|---|---|---|---|---|
-| 1 | llm-speed-tiers-2026 | LLM | 0 | 5 | **고아** |  |
+| 1 | llm-speed-tiers-2026 | LLM | 1 | 5 | ok |  |
 | 2 | llm-long-context-pricing-2026 | LLM | 0 | 3 | **고아** |  |
 | 3 | llm-model-retirements-2026 | LLM | 0 | 3 | **고아** |  |
 | 4 | llm-output-price-ratio-2026 | LLM | 2 | 4 | ok |  |
@@ -34,7 +34,7 @@ noindex 글은 인바운드를 잃는 것이 정상이라 고아로 세지 않�
 | 10 | agentic-ai-timing-2026 | LLM | 0 | 4 | **고아** |  |
 | 11 | china-ai-catch-up-2026 | LLM | 1 | 4 | ok |  |
 | 12 | llm-cost-per-task-2026 | LLM | 3 | 4 | ok |  |
-| 13 | claude-code-plugins-mcp-2026 | DEVTOOLS | 1 | 3 | ok |  |
+| 13 | claude-code-plugins-mcp-2026 | DEVTOOLS | 2 | 3 | ok |  |
 | 14 | 6g-agi-convergence-2026 | AI_INFRA | 2 | 4 | ok |  |
 | 15 | llm-price-war-balance-sheet-2026 | LLM | 4 | 4 | ok |  |
 | 16 | ai-agent-payments-crawl-toll-2026 | AEO | 1 | 5 | ok |  |
@@ -42,11 +42,11 @@ noindex 글은 인바운드를 잃는 것이 정상이라 고아로 세지 않�
 | 18 | ai-content-quality-gates-2026 | DEVTOOLS | 3 | 3 | ok |  |
 | 19 | china-ai-coding-plans-2026 | LLM | 2 | 4 | ok |  |
 | 20 | llm-cache-pricing-2026 | LLM | 8 | 7 | ok |  |
-| 21 | best-ai-coding-tools-2026 | DEVTOOLS | 2 | 2 | ok |  |
+| 21 | best-ai-coding-tools-2026 | DEVTOOLS | 2 | 3 | ok |  |
 | 22 | best-llm-2026 | LLM | 8 | 7 | ok |  |
 | 23 | llm-subscription-guide-2026 | LLM | 4 | 2 | ok |  |
 | 24 | ai-overviews-seo-2026 | AEO | 1 | 5 | noindex |  |
-| 25 | ai-crawler-ecosystem-2026 | AEO | 8 | 6 | ok |  |
+| 25 | ai-crawler-ecosystem-2026 | AEO | 7 | 6 | ok |  |
 | 26 | llm-api-pricing-2026 | LLM | 32 | 9 | ok |  |
 | 27 | chatgpt-ads-2026-aeo-reddit-citations | AEO | 6 | 2 | ok |  |
 | 28 | gigo-prompts-2026-why-vague-prompts-fail | PROMPTS | 2 | 2 | ok |  |
@@ -70,7 +70,6 @@ noindex 글은 인바운드를 잃는 것이 정상이라 고아로 세지 않�
 | WARN | ORPHAN | agentic-ai-timing-2026 | no inbound internal link |
 | WARN | ORPHAN | llm-long-context-pricing-2026 | no inbound internal link |
 | WARN | ORPHAN | llm-model-retirements-2026 | no inbound internal link |
-| WARN | ORPHAN | llm-speed-tiers-2026 | no inbound internal link |
 | WARN | ORPHAN | rtx-gpu-unlock-local-llm-2026 | no inbound internal link |
 <!-- AUTO:GRAPH-FINDINGS-END -->
 
@@ -91,7 +90,9 @@ noindex 글은 인바운드를 잃는 것이 정상이라 고아로 세지 않�
 
 LLM Speed Tiers 2026: Why One Model Now Has Six Prices
 
-_인바운드 없음 — 이 글로 들어오는 내부 링크가 하나도 없습니다._
+| 걸린 글 | 앵커 텍스트 |
+|---|---|
+| best-ai-coding-tools-2026 | LLM speed tiers and latency multipliers |
 
 ### llm-long-context-pricing-2026
 
@@ -191,6 +192,7 @@ Claude Code Plugins and MCP 2026: How They Differ
 
 | 걸린 글 | 앵커 텍스트 |
 |---|---|
+| best-ai-coding-tools-2026 | Claude Code plugins and MCP |
 | solo-developer-window-2026 | comparison of plugins and MCP |
 
 ### 6g-agi-convergence-2026
@@ -321,7 +323,6 @@ AI Crawler Ecosystem 2026: Who Scrapes the Web and Who Pays
 | ai-crawler-traffic-2026 | AI crawler ecosystem |
 | ai-overviews-seo-2026 | AI Crawler Ecosystem 2026 |
 | ai-overviews-seo-2026 | how the AI crawler ecosystem works in 2026 |
-| best-ai-coding-tools-2026 | AI crawler ecosystem in 2026 |
 | best-llm-2026 | AI Crawler Ecosystem 2026: Who Scrapes the Web and Who Pays |
 
 ### llm-api-pricing-2026
