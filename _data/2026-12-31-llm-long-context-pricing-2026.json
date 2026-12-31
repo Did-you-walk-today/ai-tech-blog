@@ -1,0 +1,1370 @@
+{
+  "schema_version": "1.0",
+  "slug": "llm-long-context-pricing-2026",
+  "title": "LLM Long-Context Pricing 2026: Who Charges Past 200K",
+  "description": "23 of 60 LLM APIs we track charge more once a prompt passes 100K, 200K or 272K tokens. Thresholds, multipliers and the cost of one 300K-token request.",
+  "data_updated": "2026-12-28",
+  "source_post": "https://www.jsonhouse.com/posts/llm-long-context-pricing-2026/",
+  "category": "ai-data-statistics",
+  "cluster": "CLUSTER_LLM",
+  "format": "D",
+  "attribution": {
+    "source": "Json House",
+    "source_url": "https://www.jsonhouse.com/posts/llm-long-context-pricing-2026/",
+    "dataset_url": "https://www.jsonhouse.com/data/llm-long-context-pricing-2026.json",
+    "citation": "Json House, \"LLM Long-Context Pricing 2026: Who Charges Past 200K\", jsonhouse.com (2026-12-28)",
+    "attribution_required": true,
+    "terms_url": "https://www.jsonhouse.com/data-policy/"
+  },
+  "key_facts": [
+    {
+      "fact": "On 2026-12-28, 23 of the 60 tracked LLM API models (38%) listed a priced long-context tier, up from 5 of 38 (13%) on 2026-07-16",
+      "source": "jsonhouse original measurement from 24 pricing snapshots, 2026-07-16 to 2026-12-28",
+      "category": "data"
+    },
+    {
+      "fact": "All 13 OpenAI and xAI models first recorded after 2026-07-16 and still listed on 2026-12-28 carry a long-context tier; all 8 Google additions and 10 of 11 Anthropic additions do not",
+      "source": "jsonhouse original measurement from 24 pricing snapshots, 2026-07-16 to 2026-12-28",
+      "category": "trend"
+    },
+    {
+      "fact": "OpenAI's long-context tier starts above 272,000 input tokens, including cached input, and charges 2x input, 1.5x output and 2x cache read on the whole request, on all 15 tiered OpenAI rows",
+      "source": "OpenAI API pricing page, recorded by jsonhouse 2026-12-28 and re-read 2026-12-30",
+      "category": "data"
+    },
+    {
+      "fact": "xAI's long-context tier starts at 200,000 tokens and doubles input, output and cache-read prices for every token in the request on all 7 tracked Grok models",
+      "source": "xAI pricing page, recorded by jsonhouse 2026-12-28 and re-read 2026-12-30",
+      "category": "data"
+    },
+    {
+      "fact": "Claude Haiku 5.5 charges 5x on input, output, cache read and cache writes for prompts over 100,000 tokens, and counts cache reads and writes toward prompt length",
+      "source": "Anthropic pricing page, read 2026-12-28",
+      "category": "policy"
+    },
+    {
+      "fact": "Anthropic's pricing page says Claude 4.6 and later models, except Claude Haiku 5.5, include the full 1M-token context window at standard pricing",
+      "source": "Anthropic pricing page, read 2026-12-28",
+      "category": "policy"
+    },
+    {
+      "fact": "Google's pricing page shows a 200K price split on Gemini 3.1 Pro Preview ($2.00/$12.00 up to 200K tokens, $4.00/$18.00 above) and none on Gemini Carbon, Neon, Hydrogen or Helium",
+      "source": "Google Gemini API pricing page, read 2026-12-30",
+      "category": "data"
+    },
+    {
+      "fact": "A request with 300K input and 10K output tokens costs $1.35 on GPT-6.2-sol and $0.70 on Claude Sonnet 5.6, although both list at $2.00/$10.00 per 1M tokens",
+      "source": "jsonhouse derived from vendor list prices, 2026-12-28",
+      "category": "data"
+    },
+    {
+      "fact": "Crossing the threshold by one token raises the cost of a request with 10K output 5.0x on Claude Haiku 5.5 (at 100,001 tokens), 2.0x on Grok 4.7 (at 200,000) and 1.92x on GPT-6.2-sol (at 272,001)",
+      "source": "jsonhouse derived from vendor list prices, 2026-12-28",
+      "category": "data"
+    }
+  ],
+  "faq_summary": [
+    {
+      "q": "Which LLM APIs charge more for long prompts in 2026?",
+      "a": "OpenAI and xAI: 15 of 17 tracked OpenAI models and all 7 xAI models list a long-context tier on 2026-12-28. Anthropic tiers only Claude Haiku 5.5, and Google only Gemini 3.1 Pro Preview."
+    },
+    {
+      "q": "At what prompt length does long-context pricing start?",
+      "a": "Above 272K input tokens at OpenAI, from 200K at xAI, above 200K on Gemini 3.1 Pro Preview, and over 100,000 tokens on Claude Haiku 5.5."
+    },
+    {
+      "q": "How much more does a long-context request cost?",
+      "a": "OpenAI 2x input and 1.5x output, xAI 2x on both, Claude Haiku 5.5 5x on both. A 300K-in/10K-out request is $1.35 on GPT-6.2-sol and $0.70 on Claude Sonnet 5.6 at the same $2.00/$10.00 list price."
+    },
+    {
+      "q": "Does prompt caching avoid the long-context surcharge?",
+      "a": "No. Anthropic counts cache reads and writes toward Haiku 5.5's prompt length, OpenAI's 272,000-token limit includes cached input, and OpenAI and xAI charge a higher cache-read price past the threshold."
+    }
+  ],
+  "primary_sources": [
+    {
+      "title": "Claude API pricing",
+      "url": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "publisher": "Anthropic"
+    },
+    {
+      "title": "OpenAI API pricing",
+      "url": "https://developers.openai.com/api/docs/pricing",
+      "publisher": "OpenAI"
+    },
+    {
+      "title": "Gemini API pricing",
+      "url": "https://aistudio.google.com/docs/pricing",
+      "publisher": "Google"
+    },
+    {
+      "title": "xAI pricing",
+      "url": "https://docs.grok.com/developers/pricing",
+      "publisher": "xAI"
+    },
+    {
+      "title": "DeepSeek API pricing",
+      "url": "https://api-docs.deepseek.com/quick_start/pricing",
+      "publisher": "DeepSeek"
+    },
+    {
+      "title": "Mistral AI pricing",
+      "url": "https://docs.mistral.ai/inference/pricing",
+      "publisher": "Mistral AI"
+    },
+    {
+      "title": "GPT-6.2 Sol model page",
+      "url": "https://developers.openai.com/api/docs/models/gpt-6.2-sol",
+      "publisher": "OpenAI"
+    }
+  ],
+  "numerical_data": {
+    "description": "Rows with a priced long-context tier per snapshot",
+    "metrics": [
+      {
+        "snapshot_date": "2026-07-16",
+        "models_tracked": 38,
+        "tiered_with_prices": 5,
+        "tier_marked_price_not_recorded": 0,
+        "tiered_by_provider": {
+          "anthropic": 0,
+          "deepseek": 0,
+          "google": 2,
+          "mistral": 0,
+          "openai": 0,
+          "xai": 3
+        }
+      },
+      {
+        "snapshot_date": "2026-07-28",
+        "models_tracked": 46,
+        "tiered_with_prices": 8,
+        "tier_marked_price_not_recorded": 1,
+        "tiered_by_provider": {
+          "anthropic": 0,
+          "deepseek": 0,
+          "google": 2,
+          "mistral": 0,
+          "openai": 0,
+          "xai": 6
+        }
+      },
+      {
+        "snapshot_date": "2026-08-03",
+        "models_tracked": 46,
+        "tiered_with_prices": 8,
+        "tier_marked_price_not_recorded": 4,
+        "tiered_by_provider": {
+          "anthropic": 0,
+          "deepseek": 0,
+          "google": 2,
+          "mistral": 0,
+          "openai": 0,
+          "xai": 6
+        }
+      },
+      {
+        "snapshot_date": "2026-08-10",
+        "models_tracked": 46,
+        "tiered_with_prices": 8,
+        "tier_marked_price_not_recorded": 4,
+        "tiered_by_provider": {
+          "anthropic": 0,
+          "deepseek": 0,
+          "google": 2,
+          "mistral": 0,
+          "openai": 0,
+          "xai": 6
+        }
+      },
+      {
+        "snapshot_date": "2026-08-17",
+        "models_tracked": 43,
+        "tiered_with_prices": 7,
+        "tier_marked_price_not_recorded": 2,
+        "tiered_by_provider": {
+          "anthropic": 0,
+          "deepseek": 0,
+          "google": 0,
+          "mistral": 0,
+          "openai": 0,
+          "xai": 7
+        }
+      },
+      {
+        "snapshot_date": "2026-08-24",
+        "models_tracked": 43,
+        "tiered_with_prices": 8,
+        "tier_marked_price_not_recorded": 2,
+        "tiered_by_provider": {
+          "anthropic": 0,
+          "deepseek": 0,
+          "google": 0,
+          "mistral": 0,
+          "openai": 1,
+          "xai": 7
+        }
+      },
+      {
+        "snapshot_date": "2026-09-01",
+        "models_tracked": 43,
+        "tiered_with_prices": 14,
+        "tier_marked_price_not_recorded": 2,
+        "tiered_by_provider": {
+          "anthropic": 0,
+          "deepseek": 0,
+          "google": 0,
+          "mistral": 0,
+          "openai": 7,
+          "xai": 7
+        }
+      },
+      {
+        "snapshot_date": "2026-09-07",
+        "models_tracked": 47,
+        "tiered_with_prices": 15,
+        "tier_marked_price_not_recorded": 2,
+        "tiered_by_provider": {
+          "anthropic": 0,
+          "deepseek": 0,
+          "google": 0,
+          "mistral": 0,
+          "openai": 8,
+          "xai": 7
+        }
+      },
+      {
+        "snapshot_date": "2026-09-14",
+        "models_tracked": 47,
+        "tiered_with_prices": 15,
+        "tier_marked_price_not_recorded": 2,
+        "tiered_by_provider": {
+          "anthropic": 0,
+          "deepseek": 0,
+          "google": 0,
+          "mistral": 0,
+          "openai": 8,
+          "xai": 7
+        }
+      },
+      {
+        "snapshot_date": "2026-09-21",
+        "models_tracked": 47,
+        "tiered_with_prices": 15,
+        "tier_marked_price_not_recorded": 2,
+        "tiered_by_provider": {
+          "anthropic": 0,
+          "deepseek": 0,
+          "google": 0,
+          "mistral": 0,
+          "openai": 8,
+          "xai": 7
+        }
+      },
+      {
+        "snapshot_date": "2026-09-28",
+        "models_tracked": 51,
+        "tiered_with_prices": 18,
+        "tier_marked_price_not_recorded": 2,
+        "tiered_by_provider": {
+          "anthropic": 0,
+          "deepseek": 0,
+          "google": 0,
+          "mistral": 0,
+          "openai": 10,
+          "xai": 8
+        }
+      },
+      {
+        "snapshot_date": "2026-10-05",
+        "models_tracked": 53,
+        "tiered_with_prices": 19,
+        "tier_marked_price_not_recorded": 2,
+        "tiered_by_provider": {
+          "anthropic": 0,
+          "deepseek": 0,
+          "google": 0,
+          "mistral": 0,
+          "openai": 11,
+          "xai": 8
+        }
+      },
+      {
+        "snapshot_date": "2026-10-14",
+        "models_tracked": 54,
+        "tiered_with_prices": 20,
+        "tier_marked_price_not_recorded": 2,
+        "tiered_by_provider": {
+          "anthropic": 1,
+          "deepseek": 0,
+          "google": 0,
+          "mistral": 0,
+          "openai": 11,
+          "xai": 8
+        }
+      },
+      {
+        "snapshot_date": "2026-10-19",
+        "models_tracked": 54,
+        "tiered_with_prices": 20,
+        "tier_marked_price_not_recorded": 2,
+        "tiered_by_provider": {
+          "anthropic": 1,
+          "deepseek": 0,
+          "google": 0,
+          "mistral": 0,
+          "openai": 11,
+          "xai": 8
+        }
+      },
+      {
+        "snapshot_date": "2026-10-26",
+        "models_tracked": 54,
+        "tiered_with_prices": 20,
+        "tier_marked_price_not_recorded": 2,
+        "tiered_by_provider": {
+          "anthropic": 1,
+          "deepseek": 0,
+          "google": 0,
+          "mistral": 0,
+          "openai": 11,
+          "xai": 8
+        }
+      },
+      {
+        "snapshot_date": "2026-11-10",
+        "models_tracked": 55,
+        "tiered_with_prices": 22,
+        "tier_marked_price_not_recorded": 1,
+        "tiered_by_provider": {
+          "anthropic": 1,
+          "deepseek": 0,
+          "google": 1,
+          "mistral": 0,
+          "openai": 12,
+          "xai": 8
+        }
+      },
+      {
+        "snapshot_date": "2026-11-17",
+        "models_tracked": 57,
+        "tiered_with_prices": 22,
+        "tier_marked_price_not_recorded": 1,
+        "tiered_by_provider": {
+          "anthropic": 1,
+          "deepseek": 0,
+          "google": 1,
+          "mistral": 0,
+          "openai": 12,
+          "xai": 8
+        }
+      },
+      {
+        "snapshot_date": "2026-11-23",
+        "models_tracked": 60,
+        "tiered_with_prices": 24,
+        "tier_marked_price_not_recorded": 1,
+        "tiered_by_provider": {
+          "anthropic": 1,
+          "deepseek": 0,
+          "google": 1,
+          "mistral": 0,
+          "openai": 14,
+          "xai": 8
+        }
+      },
+      {
+        "snapshot_date": "2026-11-30",
+        "models_tracked": 59,
+        "tiered_with_prices": 23,
+        "tier_marked_price_not_recorded": 1,
+        "tiered_by_provider": {
+          "anthropic": 1,
+          "deepseek": 0,
+          "google": 1,
+          "mistral": 0,
+          "openai": 14,
+          "xai": 7
+        }
+      },
+      {
+        "snapshot_date": "2026-12-07",
+        "models_tracked": 55,
+        "tiered_with_prices": 22,
+        "tier_marked_price_not_recorded": 1,
+        "tiered_by_provider": {
+          "anthropic": 1,
+          "deepseek": 0,
+          "google": 0,
+          "mistral": 0,
+          "openai": 14,
+          "xai": 7
+        }
+      },
+      {
+        "snapshot_date": "2026-12-14",
+        "models_tracked": 56,
+        "tiered_with_prices": 23,
+        "tier_marked_price_not_recorded": 1,
+        "tiered_by_provider": {
+          "anthropic": 1,
+          "deepseek": 0,
+          "google": 0,
+          "mistral": 0,
+          "openai": 15,
+          "xai": 7
+        }
+      },
+      {
+        "snapshot_date": "2026-12-21",
+        "models_tracked": 55,
+        "tiered_with_prices": 23,
+        "tier_marked_price_not_recorded": 1,
+        "tiered_by_provider": {
+          "anthropic": 1,
+          "deepseek": 0,
+          "google": 0,
+          "mistral": 0,
+          "openai": 15,
+          "xai": 7
+        }
+      },
+      {
+        "snapshot_date": "2026-12-22",
+        "models_tracked": 57,
+        "tiered_with_prices": 23,
+        "tier_marked_price_not_recorded": 1,
+        "tiered_by_provider": {
+          "anthropic": 1,
+          "deepseek": 0,
+          "google": 0,
+          "mistral": 0,
+          "openai": 15,
+          "xai": 7
+        }
+      },
+      {
+        "snapshot_date": "2026-12-28",
+        "models_tracked": 60,
+        "tiered_with_prices": 23,
+        "tier_marked_price_not_recorded": 1,
+        "tiered_by_provider": {
+          "anthropic": 1,
+          "deepseek": 0,
+          "google": 0,
+          "mistral": 0,
+          "openai": 15,
+          "xai": 7
+        }
+      }
+    ]
+  },
+  "comparison_data": {
+    "snapshot_date": "2026-12-28",
+    "scenario": "one request, 300,000 input tokens and 10,000 output tokens, no caching, standard tier, DeepSeek off-peak",
+    "dimensions": [
+      "provider",
+      "model",
+      "base prices",
+      "structure",
+      "threshold",
+      "long-context prices",
+      "multipliers",
+      "cost_usd_300k_in_10k_out"
+    ],
+    "entries": [
+      {
+        "provider": "anthropic",
+        "model": "claude-fable-5-2",
+        "base_input_per_1m": 8.0,
+        "base_output_per_1m": 40.0,
+        "base_cache_read_per_1m": 0.2,
+        "context_window": 1000000,
+        "structure": "no_tier_shown",
+        "cost_usd_300k_in_10k_out": 2.8,
+        "cost_usd_300k_at_base_rate": 2.8
+      },
+      {
+        "provider": "anthropic",
+        "model": "claude-mythos-5-2",
+        "base_input_per_1m": 8.0,
+        "base_output_per_1m": 40.0,
+        "base_cache_read_per_1m": 0.2,
+        "context_window": 1000000,
+        "structure": "no_tier_shown",
+        "cost_usd_300k_in_10k_out": 2.8,
+        "cost_usd_300k_at_base_rate": 2.8
+      },
+      {
+        "provider": "anthropic",
+        "model": "claude-fable-5-1",
+        "base_input_per_1m": 10.0,
+        "base_output_per_1m": 50.0,
+        "base_cache_read_per_1m": 0.25,
+        "context_window": 1000000,
+        "structure": "no_tier_shown",
+        "cost_usd_300k_in_10k_out": 3.5,
+        "cost_usd_300k_at_base_rate": 3.5
+      },
+      {
+        "provider": "anthropic",
+        "model": "claude-mythos-5-1",
+        "base_input_per_1m": 10.0,
+        "base_output_per_1m": 50.0,
+        "base_cache_read_per_1m": 0.25,
+        "context_window": 1000000,
+        "structure": "no_tier_shown",
+        "cost_usd_300k_in_10k_out": 3.5,
+        "cost_usd_300k_at_base_rate": 3.5
+      },
+      {
+        "provider": "anthropic",
+        "model": "claude-mythos-5",
+        "base_input_per_1m": 10.0,
+        "base_output_per_1m": 50.0,
+        "base_cache_read_per_1m": 1.0,
+        "context_window": 1000000,
+        "structure": "no_tier_shown",
+        "cost_usd_300k_in_10k_out": 3.5,
+        "cost_usd_300k_at_base_rate": 3.5
+      },
+      {
+        "provider": "anthropic",
+        "model": "claude-fable-5",
+        "base_input_per_1m": 10.0,
+        "base_output_per_1m": 50.0,
+        "base_cache_read_per_1m": 1.0,
+        "context_window": 1000000,
+        "structure": "no_tier_shown",
+        "cost_usd_300k_in_10k_out": 3.5,
+        "cost_usd_300k_at_base_rate": 3.5
+      },
+      {
+        "provider": "anthropic",
+        "model": "claude-opus-5-6",
+        "base_input_per_1m": 4.0,
+        "base_output_per_1m": 20.0,
+        "base_cache_read_per_1m": 0.2,
+        "context_window": 1000000,
+        "structure": "no_tier_shown",
+        "cost_usd_300k_in_10k_out": 1.4,
+        "cost_usd_300k_at_base_rate": 1.4
+      },
+      {
+        "provider": "anthropic",
+        "model": "claude-opus-5-5",
+        "base_input_per_1m": 4.0,
+        "base_output_per_1m": 20.0,
+        "base_cache_read_per_1m": 0.2,
+        "context_window": 1000000,
+        "structure": "no_tier_shown",
+        "cost_usd_300k_in_10k_out": 1.4,
+        "cost_usd_300k_at_base_rate": 1.4
+      },
+      {
+        "provider": "anthropic",
+        "model": "claude-opus-5",
+        "base_input_per_1m": 5.0,
+        "base_output_per_1m": 25.0,
+        "base_cache_read_per_1m": 0.5,
+        "context_window": 1000000,
+        "structure": "no_tier_shown",
+        "cost_usd_300k_in_10k_out": 1.75,
+        "cost_usd_300k_at_base_rate": 1.75
+      },
+      {
+        "provider": "anthropic",
+        "model": "claude-opus-4-8",
+        "base_input_per_1m": 5.0,
+        "base_output_per_1m": 25.0,
+        "base_cache_read_per_1m": 0.5,
+        "context_window": 1000000,
+        "structure": "no_tier_shown",
+        "cost_usd_300k_in_10k_out": 1.75,
+        "cost_usd_300k_at_base_rate": 1.75
+      },
+      {
+        "provider": "anthropic",
+        "model": "claude-opus-4-7",
+        "base_input_per_1m": 5.0,
+        "base_output_per_1m": 25.0,
+        "base_cache_read_per_1m": 0.5,
+        "context_window": 1000000,
+        "structure": "no_tier_shown",
+        "cost_usd_300k_in_10k_out": 1.75,
+        "cost_usd_300k_at_base_rate": 1.75
+      },
+      {
+        "provider": "anthropic",
+        "model": "claude-opus-4-6",
+        "base_input_per_1m": 5.0,
+        "base_output_per_1m": 25.0,
+        "base_cache_read_per_1m": 0.5,
+        "context_window": 1000000,
+        "structure": "no_tier_shown",
+        "cost_usd_300k_in_10k_out": 1.75,
+        "cost_usd_300k_at_base_rate": 1.75
+      },
+      {
+        "provider": "anthropic",
+        "model": "claude-opus-4-5",
+        "base_input_per_1m": 5.0,
+        "base_output_per_1m": 25.0,
+        "base_cache_read_per_1m": 0.5,
+        "context_window": 200000,
+        "structure": "no_tier_shown",
+        "cost_usd_300k_in_10k_out": null,
+        "cost_usd_300k_at_base_rate": null,
+        "cost_note": "context window is smaller than the request"
+      },
+      {
+        "provider": "anthropic",
+        "model": "claude-sonnet-5-6",
+        "base_input_per_1m": 2.0,
+        "base_output_per_1m": 10.0,
+        "base_cache_read_per_1m": 0.1,
+        "context_window": 1000000,
+        "structure": "no_tier_shown",
+        "cost_usd_300k_in_10k_out": 0.7,
+        "cost_usd_300k_at_base_rate": 0.7
+      },
+      {
+        "provider": "anthropic",
+        "model": "claude-sonnet-5-5",
+        "base_input_per_1m": 2.0,
+        "base_output_per_1m": 10.0,
+        "base_cache_read_per_1m": 0.1,
+        "context_window": 1000000,
+        "structure": "no_tier_shown",
+        "cost_usd_300k_in_10k_out": 0.7,
+        "cost_usd_300k_at_base_rate": 0.7
+      },
+      {
+        "provider": "anthropic",
+        "model": "claude-sonnet-5",
+        "base_input_per_1m": 2.0,
+        "base_output_per_1m": 10.0,
+        "base_cache_read_per_1m": 0.2,
+        "context_window": 1000000,
+        "structure": "no_tier_shown",
+        "cost_usd_300k_in_10k_out": 0.7,
+        "cost_usd_300k_at_base_rate": 0.7
+      },
+      {
+        "provider": "anthropic",
+        "model": "claude-sonnet-4-6",
+        "base_input_per_1m": 3.0,
+        "base_output_per_1m": 15.0,
+        "base_cache_read_per_1m": 0.3,
+        "context_window": 1000000,
+        "structure": "no_tier_shown",
+        "cost_usd_300k_in_10k_out": 1.05,
+        "cost_usd_300k_at_base_rate": 1.05
+      },
+      {
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "base_input_per_1m": 0.1,
+        "base_output_per_1m": 0.5,
+        "base_cache_read_per_1m": 0.01,
+        "context_window": 1000000,
+        "structure": "tiered",
+        "threshold": "100K",
+        "threshold_rule": "over 100,000 prompt tokens",
+        "long_input_per_1m": 0.5,
+        "long_output_per_1m": 2.5,
+        "long_cache_read_per_1m": 0.05,
+        "input_multiplier": 5.0,
+        "output_multiplier": 5.0,
+        "cache_read_multiplier": 5.0,
+        "cost_usd_300k_in_10k_out": 0.175,
+        "cost_usd_300k_at_base_rate": 0.035
+      },
+      {
+        "provider": "anthropic",
+        "model": "claude-haiku-4-5",
+        "base_input_per_1m": 1.0,
+        "base_output_per_1m": 5.0,
+        "base_cache_read_per_1m": 0.1,
+        "context_window": 200000,
+        "structure": "no_tier_shown",
+        "cost_usd_300k_in_10k_out": null,
+        "cost_usd_300k_at_base_rate": null,
+        "cost_note": "context window is smaller than the request"
+      },
+      {
+        "provider": "openai",
+        "model": "gpt-6.3-astra",
+        "base_input_per_1m": 8.0,
+        "base_output_per_1m": 40.0,
+        "base_cache_read_per_1m": 0.4,
+        "context_window": 1050000,
+        "structure": "tiered",
+        "threshold": "272K",
+        "threshold_rule": "above 272,000 input tokens",
+        "long_input_per_1m": 16.0,
+        "long_output_per_1m": 60.0,
+        "long_cache_read_per_1m": 0.8,
+        "input_multiplier": 2.0,
+        "output_multiplier": 1.5,
+        "cache_read_multiplier": 2.0,
+        "cost_usd_300k_in_10k_out": 5.4,
+        "cost_usd_300k_at_base_rate": 2.8,
+        "context_window_note": "OpenAI model page, read 2026-12-30"
+      },
+      {
+        "provider": "openai",
+        "model": "gpt-6.2-astra",
+        "base_input_per_1m": 8.0,
+        "base_output_per_1m": 40.0,
+        "base_cache_read_per_1m": 0.4,
+        "context_window": 1050000,
+        "structure": "tiered",
+        "threshold": "272K",
+        "threshold_rule": "above 272,000 input tokens",
+        "long_input_per_1m": 16.0,
+        "long_output_per_1m": 60.0,
+        "long_cache_read_per_1m": 0.8,
+        "input_multiplier": 2.0,
+        "output_multiplier": 1.5,
+        "cache_read_multiplier": 2.0,
+        "cost_usd_300k_in_10k_out": 5.4,
+        "cost_usd_300k_at_base_rate": 2.8,
+        "context_window_note": "OpenAI model page, read 2026-12-30"
+      },
+      {
+        "provider": "openai",
+        "model": "gpt-6-astra",
+        "base_input_per_1m": 10.0,
+        "base_output_per_1m": 50.0,
+        "base_cache_read_per_1m": 1.0,
+        "context_window": null,
+        "structure": "tiered",
+        "threshold": "272K",
+        "threshold_rule": "above 272,000 input tokens",
+        "long_input_per_1m": 20.0,
+        "long_output_per_1m": 75.0,
+        "long_cache_read_per_1m": 2.0,
+        "input_multiplier": 2.0,
+        "output_multiplier": 1.5,
+        "cache_read_multiplier": 2.0,
+        "cost_usd_300k_in_10k_out": 6.75,
+        "cost_usd_300k_at_base_rate": 3.5,
+        "cost_note": "context window not recorded; assumes the model accepts 300K input"
+      },
+      {
+        "provider": "openai",
+        "model": "gpt-6.2-sol",
+        "base_input_per_1m": 2.0,
+        "base_output_per_1m": 10.0,
+        "base_cache_read_per_1m": 0.1,
+        "context_window": 1050000,
+        "structure": "tiered",
+        "threshold": "272K",
+        "threshold_rule": "above 272,000 input tokens",
+        "long_input_per_1m": 4.0,
+        "long_output_per_1m": 15.0,
+        "long_cache_read_per_1m": 0.2,
+        "input_multiplier": 2.0,
+        "output_multiplier": 1.5,
+        "cache_read_multiplier": 2.0,
+        "cost_usd_300k_in_10k_out": 1.35,
+        "cost_usd_300k_at_base_rate": 0.7,
+        "context_window_note": "OpenAI model page, read 2026-12-30"
+      },
+      {
+        "provider": "openai",
+        "model": "gpt-6.1-sol",
+        "base_input_per_1m": 2.0,
+        "base_output_per_1m": 10.0,
+        "base_cache_read_per_1m": 0.1,
+        "context_window": null,
+        "structure": "tiered",
+        "threshold": "272K",
+        "threshold_rule": "above 272,000 input tokens",
+        "long_input_per_1m": 4.0,
+        "long_output_per_1m": 15.0,
+        "long_cache_read_per_1m": 0.2,
+        "input_multiplier": 2.0,
+        "output_multiplier": 1.5,
+        "cache_read_multiplier": 2.0,
+        "cost_usd_300k_in_10k_out": 1.35,
+        "cost_usd_300k_at_base_rate": 0.7,
+        "cost_note": "context window not recorded; assumes the model accepts 300K input"
+      },
+      {
+        "provider": "openai",
+        "model": "gpt-6.1-terra",
+        "base_input_per_1m": 1.0,
+        "base_output_per_1m": 5.0,
+        "base_cache_read_per_1m": 0.05,
+        "context_window": null,
+        "structure": "tiered",
+        "threshold": "272K",
+        "threshold_rule": "above 272,000 input tokens",
+        "long_input_per_1m": 2.0,
+        "long_output_per_1m": 7.5,
+        "long_cache_read_per_1m": 0.1,
+        "input_multiplier": 2.0,
+        "output_multiplier": 1.5,
+        "cache_read_multiplier": 2.0,
+        "cost_usd_300k_in_10k_out": 0.675,
+        "cost_usd_300k_at_base_rate": 0.35,
+        "cost_note": "context window not recorded; assumes the model accepts 300K input"
+      },
+      {
+        "provider": "openai",
+        "model": "gpt-6-sol",
+        "base_input_per_1m": 2.0,
+        "base_output_per_1m": 10.0,
+        "base_cache_read_per_1m": 0.2,
+        "context_window": null,
+        "structure": "tiered",
+        "threshold": "272K",
+        "threshold_rule": "above 272,000 input tokens",
+        "long_input_per_1m": 4.0,
+        "long_output_per_1m": 15.0,
+        "long_cache_read_per_1m": 0.4,
+        "input_multiplier": 2.0,
+        "output_multiplier": 1.5,
+        "cache_read_multiplier": 2.0,
+        "cost_usd_300k_in_10k_out": 1.35,
+        "cost_usd_300k_at_base_rate": 0.7,
+        "cost_note": "context window not recorded; assumes the model accepts 300K input"
+      },
+      {
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "base_input_per_1m": 0.1,
+        "base_output_per_1m": 0.5,
+        "base_cache_read_per_1m": 0.01,
+        "context_window": 1050000,
+        "structure": "tiered",
+        "threshold": "272K",
+        "threshold_rule": "above 272,000 input tokens",
+        "long_input_per_1m": 0.2,
+        "long_output_per_1m": 0.75,
+        "long_cache_read_per_1m": 0.02,
+        "input_multiplier": 2.0,
+        "output_multiplier": 1.5,
+        "cache_read_multiplier": 2.0,
+        "cost_usd_300k_in_10k_out": 0.0675,
+        "cost_usd_300k_at_base_rate": 0.035,
+        "context_window_note": "OpenAI model page, read 2026-12-30"
+      },
+      {
+        "provider": "openai",
+        "model": "gpt-5.6-sol",
+        "base_input_per_1m": 5.0,
+        "base_output_per_1m": 30.0,
+        "base_cache_read_per_1m": 0.5,
+        "context_window": null,
+        "structure": "tiered",
+        "threshold": "272K",
+        "threshold_rule": "above 272,000 input tokens",
+        "long_input_per_1m": 10.0,
+        "long_output_per_1m": 45.0,
+        "long_cache_read_per_1m": 1.0,
+        "input_multiplier": 2.0,
+        "output_multiplier": 1.5,
+        "cache_read_multiplier": 2.0,
+        "cost_usd_300k_in_10k_out": 3.45,
+        "cost_usd_300k_at_base_rate": 1.8,
+        "cost_note": "context window not recorded; assumes the model accepts 300K input"
+      },
+      {
+        "provider": "openai",
+        "model": "gpt-5.6-terra",
+        "base_input_per_1m": 2.0,
+        "base_output_per_1m": 12.0,
+        "base_cache_read_per_1m": 0.2,
+        "context_window": null,
+        "structure": "tiered",
+        "threshold": "272K",
+        "threshold_rule": "above 272,000 input tokens",
+        "long_input_per_1m": 4.0,
+        "long_output_per_1m": 18.0,
+        "long_cache_read_per_1m": 0.4,
+        "input_multiplier": 2.0,
+        "output_multiplier": 1.5,
+        "cache_read_multiplier": 2.0,
+        "cost_usd_300k_in_10k_out": 1.38,
+        "cost_usd_300k_at_base_rate": 0.72,
+        "cost_note": "context window not recorded; assumes the model accepts 300K input"
+      },
+      {
+        "provider": "openai",
+        "model": "gpt-5.6-luna",
+        "base_input_per_1m": 0.2,
+        "base_output_per_1m": 1.2,
+        "base_cache_read_per_1m": 0.02,
+        "context_window": null,
+        "structure": "tiered",
+        "threshold": "272K",
+        "threshold_rule": "above 272,000 input tokens",
+        "long_input_per_1m": 0.4,
+        "long_output_per_1m": 1.8,
+        "long_cache_read_per_1m": 0.04,
+        "input_multiplier": 2.0,
+        "output_multiplier": 1.5,
+        "cache_read_multiplier": 2.0,
+        "cost_usd_300k_in_10k_out": 0.138,
+        "cost_usd_300k_at_base_rate": 0.072,
+        "cost_note": "context window not recorded; assumes the model accepts 300K input"
+      },
+      {
+        "provider": "openai",
+        "model": "gpt-5.5",
+        "base_input_per_1m": 5.0,
+        "base_output_per_1m": 30.0,
+        "base_cache_read_per_1m": 0.5,
+        "context_window": null,
+        "structure": "tiered",
+        "threshold": "272K",
+        "threshold_rule": "above 272,000 input tokens",
+        "long_input_per_1m": 10.0,
+        "long_output_per_1m": 45.0,
+        "long_cache_read_per_1m": 1.0,
+        "input_multiplier": 2.0,
+        "output_multiplier": 1.5,
+        "cache_read_multiplier": 2.0,
+        "cost_usd_300k_in_10k_out": 3.45,
+        "cost_usd_300k_at_base_rate": 1.8,
+        "cost_note": "context window not recorded; assumes the model accepts 300K input"
+      },
+      {
+        "provider": "openai",
+        "model": "gpt-5.5-pro",
+        "base_input_per_1m": 30.0,
+        "base_output_per_1m": 180.0,
+        "base_cache_read_per_1m": null,
+        "context_window": null,
+        "structure": "tiered",
+        "threshold": "272K",
+        "threshold_rule": "above 272,000 input tokens",
+        "long_input_per_1m": 60.0,
+        "long_output_per_1m": 270.0,
+        "long_cache_read_per_1m": null,
+        "input_multiplier": 2.0,
+        "output_multiplier": 1.5,
+        "cache_read_multiplier": null,
+        "cost_usd_300k_in_10k_out": 20.7,
+        "cost_usd_300k_at_base_rate": 10.8,
+        "cost_note": "context window not recorded; assumes the model accepts 300K input"
+      },
+      {
+        "provider": "openai",
+        "model": "gpt-5.4",
+        "base_input_per_1m": 2.5,
+        "base_output_per_1m": 15.0,
+        "base_cache_read_per_1m": 0.25,
+        "context_window": null,
+        "structure": "tiered",
+        "threshold": "272K",
+        "threshold_rule": "above 272,000 input tokens",
+        "long_input_per_1m": 5.0,
+        "long_output_per_1m": 22.5,
+        "long_cache_read_per_1m": 0.5,
+        "input_multiplier": 2.0,
+        "output_multiplier": 1.5,
+        "cache_read_multiplier": 2.0,
+        "cost_usd_300k_in_10k_out": 1.725,
+        "cost_usd_300k_at_base_rate": 0.9,
+        "cost_note": "context window not recorded; assumes the model accepts 300K input"
+      },
+      {
+        "provider": "openai",
+        "model": "gpt-5.4-mini",
+        "base_input_per_1m": 0.75,
+        "base_output_per_1m": 4.5,
+        "base_cache_read_per_1m": 0.075,
+        "context_window": null,
+        "structure": "no_tier_shown",
+        "cost_usd_300k_in_10k_out": 0.27,
+        "cost_usd_300k_at_base_rate": 0.27,
+        "cost_note": "context window not recorded; assumes the model accepts 300K input"
+      },
+      {
+        "provider": "openai",
+        "model": "gpt-5.4-nano",
+        "base_input_per_1m": 0.2,
+        "base_output_per_1m": 1.25,
+        "base_cache_read_per_1m": 0.02,
+        "context_window": null,
+        "structure": "no_tier_shown",
+        "cost_usd_300k_in_10k_out": 0.0725,
+        "cost_usd_300k_at_base_rate": 0.0725,
+        "cost_note": "context window not recorded; assumes the model accepts 300K input"
+      },
+      {
+        "provider": "openai",
+        "model": "gpt-5.4-pro",
+        "base_input_per_1m": 30.0,
+        "base_output_per_1m": 180.0,
+        "base_cache_read_per_1m": null,
+        "context_window": null,
+        "structure": "tiered",
+        "threshold": "272K",
+        "threshold_rule": "above 272,000 input tokens",
+        "long_input_per_1m": 60.0,
+        "long_output_per_1m": 270.0,
+        "long_cache_read_per_1m": null,
+        "input_multiplier": 2.0,
+        "output_multiplier": 1.5,
+        "cache_read_multiplier": null,
+        "cost_usd_300k_in_10k_out": 20.7,
+        "cost_usd_300k_at_base_rate": 10.8,
+        "cost_note": "context window not recorded; assumes the model accepts 300K input"
+      },
+      {
+        "provider": "google",
+        "model": "gemini-4-neon",
+        "base_input_per_1m": 3.0,
+        "base_output_per_1m": 15.0,
+        "base_cache_read_per_1m": 0.15,
+        "context_window": 1048576,
+        "structure": "no_tier_shown",
+        "cost_usd_300k_in_10k_out": 1.05,
+        "cost_usd_300k_at_base_rate": 1.05
+      },
+      {
+        "provider": "google",
+        "model": "gemini-4-carbon",
+        "base_input_per_1m": 4.0,
+        "base_output_per_1m": 20.0,
+        "base_cache_read_per_1m": 0.2,
+        "context_window": 1048576,
+        "structure": "no_tier_shown",
+        "cost_usd_300k_in_10k_out": 1.4,
+        "cost_usd_300k_at_base_rate": 1.4
+      },
+      {
+        "provider": "google",
+        "model": "gemini-helium",
+        "base_input_per_1m": 1.5,
+        "base_output_per_1m": 7.5,
+        "base_cache_read_per_1m": 0.075,
+        "context_window": 1048576,
+        "structure": "no_tier_shown",
+        "cost_usd_300k_in_10k_out": 0.525,
+        "cost_usd_300k_at_base_rate": 0.525
+      },
+      {
+        "provider": "google",
+        "model": "gemini-4-hydrogen",
+        "base_input_per_1m": 1.5,
+        "base_output_per_1m": 7.5,
+        "base_cache_read_per_1m": 0.075,
+        "context_window": 1048576,
+        "structure": "no_tier_shown",
+        "cost_usd_300k_in_10k_out": 0.525,
+        "cost_usd_300k_at_base_rate": 0.525
+      },
+      {
+        "provider": "google",
+        "model": "gemini-3.8-flash",
+        "base_input_per_1m": 0.75,
+        "base_output_per_1m": 3.75,
+        "base_cache_read_per_1m": 0.075,
+        "context_window": null,
+        "structure": "no_tier_shown",
+        "cost_usd_300k_in_10k_out": 0.2625,
+        "cost_usd_300k_at_base_rate": 0.2625,
+        "cost_note": "context window not recorded; assumes the model accepts 300K input"
+      },
+      {
+        "provider": "google",
+        "model": "gemini-3.6-flash",
+        "base_input_per_1m": 0.75,
+        "base_output_per_1m": 3.75,
+        "base_cache_read_per_1m": 0.075,
+        "context_window": null,
+        "structure": "no_tier_shown",
+        "cost_usd_300k_in_10k_out": 0.2625,
+        "cost_usd_300k_at_base_rate": 0.2625,
+        "cost_note": "context window not recorded; assumes the model accepts 300K input"
+      },
+      {
+        "provider": "google",
+        "model": "gemini-3.5-flash-lite",
+        "base_input_per_1m": 0.3,
+        "base_output_per_1m": 2.5,
+        "base_cache_read_per_1m": 0.03,
+        "context_window": null,
+        "structure": "no_tier_shown",
+        "cost_usd_300k_in_10k_out": 0.115,
+        "cost_usd_300k_at_base_rate": 0.115,
+        "cost_note": "context window not recorded; assumes the model accepts 300K input"
+      },
+      {
+        "provider": "google",
+        "model": "gemini-3.1-pro-preview",
+        "base_input_per_1m": 2.0,
+        "base_output_per_1m": 12.0,
+        "base_cache_read_per_1m": 0.2,
+        "context_window": null,
+        "structure": "tier_marked_price_not_recorded",
+        "threshold": "200K",
+        "threshold_rule": "above 200,000 tokens",
+        "long_input_per_1m": 4.0,
+        "long_output_per_1m": 18.0,
+        "long_cache_read_per_1m": 0.4,
+        "input_multiplier": 2.0,
+        "output_multiplier": 1.5,
+        "cache_read_multiplier": 2.0,
+        "cost_usd_300k_in_10k_out": 1.38,
+        "cost_usd_300k_at_base_rate": 0.72,
+        "tier_note": "Higher prices read from Google's pricing page on 2026-12-30; the weekly snapshot marks the boundary without them, so this model is not in the tiered count",
+        "cost_note": "context window not recorded; assumes the model accepts 300K input"
+      },
+      {
+        "provider": "google",
+        "model": "gemini-3.1-flash-lite",
+        "base_input_per_1m": 0.25,
+        "base_output_per_1m": 1.5,
+        "base_cache_read_per_1m": 0.025,
+        "context_window": null,
+        "structure": "no_tier_shown",
+        "cost_usd_300k_in_10k_out": 0.09,
+        "cost_usd_300k_at_base_rate": 0.09,
+        "cost_note": "context window not recorded; assumes the model accepts 300K input"
+      },
+      {
+        "provider": "google",
+        "model": "gemini-3-flash-preview",
+        "base_input_per_1m": 0.5,
+        "base_output_per_1m": 3.0,
+        "base_cache_read_per_1m": 0.05,
+        "context_window": null,
+        "structure": "no_tier_shown",
+        "cost_usd_300k_in_10k_out": 0.18,
+        "cost_usd_300k_at_base_rate": 0.18,
+        "cost_note": "context window not recorded; assumes the model accepts 300K input"
+      },
+      {
+        "provider": "google",
+        "model": "gemini-2.5-flash-lite",
+        "base_input_per_1m": 0.1,
+        "base_output_per_1m": 0.4,
+        "base_cache_read_per_1m": 0.01,
+        "context_window": null,
+        "structure": "no_tier_shown",
+        "cost_usd_300k_in_10k_out": 0.034,
+        "cost_usd_300k_at_base_rate": 0.034,
+        "cost_note": "context window not recorded; assumes the model accepts 300K input"
+      },
+      {
+        "provider": "deepseek",
+        "model": "deepseek-flash",
+        "base_input_per_1m": 0.15,
+        "base_output_per_1m": 0.6,
+        "base_cache_read_per_1m": 0.003,
+        "context_window": 1000000,
+        "structure": "no_tier_shown",
+        "cost_usd_300k_in_10k_out": 0.051,
+        "cost_usd_300k_at_base_rate": 0.051
+      },
+      {
+        "provider": "deepseek",
+        "model": "deepseek-v4-pro",
+        "base_input_per_1m": 0.66,
+        "base_output_per_1m": 1.98,
+        "base_cache_read_per_1m": 0.022,
+        "context_window": 1000000,
+        "structure": "no_tier_shown",
+        "cost_usd_300k_in_10k_out": 0.2178,
+        "cost_usd_300k_at_base_rate": 0.2178
+      },
+      {
+        "provider": "xai",
+        "model": "grok-4.7",
+        "base_input_per_1m": 2.0,
+        "base_output_per_1m": 6.0,
+        "base_cache_read_per_1m": 0.5,
+        "context_window": 500000,
+        "structure": "tiered",
+        "threshold": "200K",
+        "threshold_rule": "200,000 tokens and above",
+        "long_input_per_1m": 4.0,
+        "long_output_per_1m": 12.0,
+        "long_cache_read_per_1m": 1.0,
+        "input_multiplier": 2.0,
+        "output_multiplier": 2.0,
+        "cache_read_multiplier": 2.0,
+        "cost_usd_300k_in_10k_out": 1.32,
+        "cost_usd_300k_at_base_rate": 0.66
+      },
+      {
+        "provider": "xai",
+        "model": "grok-4.6",
+        "base_input_per_1m": 2.0,
+        "base_output_per_1m": 6.0,
+        "base_cache_read_per_1m": 0.5,
+        "context_window": 500000,
+        "structure": "tiered",
+        "threshold": "200K",
+        "threshold_rule": "200,000 tokens and above",
+        "long_input_per_1m": 4.0,
+        "long_output_per_1m": 12.0,
+        "long_cache_read_per_1m": 1.0,
+        "input_multiplier": 2.0,
+        "output_multiplier": 2.0,
+        "cache_read_multiplier": 2.0,
+        "cost_usd_300k_in_10k_out": 1.32,
+        "cost_usd_300k_at_base_rate": 0.66
+      },
+      {
+        "provider": "xai",
+        "model": "grok-4.5",
+        "base_input_per_1m": 2.0,
+        "base_output_per_1m": 6.0,
+        "base_cache_read_per_1m": 0.3,
+        "context_window": 500000,
+        "structure": "tiered",
+        "threshold": "200K",
+        "threshold_rule": "200,000 tokens and above",
+        "long_input_per_1m": 4.0,
+        "long_output_per_1m": 12.0,
+        "long_cache_read_per_1m": 0.6,
+        "input_multiplier": 2.0,
+        "output_multiplier": 2.0,
+        "cache_read_multiplier": 2.0,
+        "cost_usd_300k_in_10k_out": 1.32,
+        "cost_usd_300k_at_base_rate": 0.66
+      },
+      {
+        "provider": "xai",
+        "model": "grok-4.3",
+        "base_input_per_1m": 1.25,
+        "base_output_per_1m": 2.5,
+        "base_cache_read_per_1m": 0.2,
+        "context_window": 1000000,
+        "structure": "tiered",
+        "threshold": "200K",
+        "threshold_rule": "200,000 tokens and above",
+        "long_input_per_1m": 2.5,
+        "long_output_per_1m": 5.0,
+        "long_cache_read_per_1m": 0.4,
+        "input_multiplier": 2.0,
+        "output_multiplier": 2.0,
+        "cache_read_multiplier": 2.0,
+        "cost_usd_300k_in_10k_out": 0.8,
+        "cost_usd_300k_at_base_rate": 0.4
+      },
+      {
+        "provider": "xai",
+        "model": "grok-4.20-0309-reasoning",
+        "base_input_per_1m": 1.25,
+        "base_output_per_1m": 2.5,
+        "base_cache_read_per_1m": 0.2,
+        "context_window": 1000000,
+        "structure": "tiered",
+        "threshold": "200K",
+        "threshold_rule": "200,000 tokens and above",
+        "long_input_per_1m": 2.5,
+        "long_output_per_1m": 5.0,
+        "long_cache_read_per_1m": 0.4,
+        "input_multiplier": 2.0,
+        "output_multiplier": 2.0,
+        "cache_read_multiplier": 2.0,
+        "cost_usd_300k_in_10k_out": 0.8,
+        "cost_usd_300k_at_base_rate": 0.4
+      },
+      {
+        "provider": "xai",
+        "model": "grok-4.20-0309-non-reasoning",
+        "base_input_per_1m": 1.25,
+        "base_output_per_1m": 2.5,
+        "base_cache_read_per_1m": 0.2,
+        "context_window": 1000000,
+        "structure": "tiered",
+        "threshold": "200K",
+        "threshold_rule": "200,000 tokens and above",
+        "long_input_per_1m": 2.5,
+        "long_output_per_1m": 5.0,
+        "long_cache_read_per_1m": 0.4,
+        "input_multiplier": 2.0,
+        "output_multiplier": 2.0,
+        "cache_read_multiplier": 2.0,
+        "cost_usd_300k_in_10k_out": 0.8,
+        "cost_usd_300k_at_base_rate": 0.4
+      },
+      {
+        "provider": "xai",
+        "model": "grok-4.20-multi-agent-0309",
+        "base_input_per_1m": 1.25,
+        "base_output_per_1m": 2.5,
+        "base_cache_read_per_1m": 0.2,
+        "context_window": 1000000,
+        "structure": "tiered",
+        "threshold": "200K",
+        "threshold_rule": "200,000 tokens and above",
+        "long_input_per_1m": 2.5,
+        "long_output_per_1m": 5.0,
+        "long_cache_read_per_1m": 0.4,
+        "input_multiplier": 2.0,
+        "output_multiplier": 2.0,
+        "cache_read_multiplier": 2.0,
+        "cost_usd_300k_in_10k_out": 0.8,
+        "cost_usd_300k_at_base_rate": 0.4
+      },
+      {
+        "provider": "mistral",
+        "model": "mistral-5-flash",
+        "base_input_per_1m": 0.21,
+        "base_output_per_1m": 0.6,
+        "base_cache_read_per_1m": 0.025,
+        "context_window": 1000000,
+        "structure": "no_tier_shown",
+        "cost_usd_300k_in_10k_out": 0.069,
+        "cost_usd_300k_at_base_rate": 0.069
+      },
+      {
+        "provider": "mistral",
+        "model": "mistral-5-nano",
+        "base_input_per_1m": 0.105,
+        "base_output_per_1m": 0.3,
+        "base_cache_read_per_1m": 0.0125,
+        "context_window": 1000000,
+        "structure": "no_tier_shown",
+        "cost_usd_300k_in_10k_out": 0.0345,
+        "cost_usd_300k_at_base_rate": 0.0345
+      },
+      {
+        "provider": "mistral",
+        "model": "mistral-large-4",
+        "base_input_per_1m": 0.7,
+        "base_output_per_1m": 2.1,
+        "base_cache_read_per_1m": 0.07,
+        "context_window": 1000000,
+        "structure": "no_tier_shown",
+        "cost_usd_300k_in_10k_out": 0.231,
+        "cost_usd_300k_at_base_rate": 0.231,
+        "context_window_note": "Mistral model page, read 2026-12-30"
+      },
+      {
+        "provider": "mistral",
+        "model": "mistral-small-4",
+        "base_input_per_1m": 0.15,
+        "base_output_per_1m": 0.6,
+        "base_cache_read_per_1m": null,
+        "context_window": 256000,
+        "structure": "no_tier_shown",
+        "cost_usd_300k_in_10k_out": null,
+        "cost_usd_300k_at_base_rate": null,
+        "context_window_note": "Mistral model page, read 2026-12-30",
+        "cost_note": "256K context window: does not accept 300K input"
+      }
+    ]
+  },
+  "field_provenance": {
+    "numerical_data": "measured by jsonhouse: counts from weekly snapshots of vendor pricing pages",
+    "comparison_data.entries.base_*_per_1m": "vendor list prices, 2026-12-28",
+    "comparison_data.entries.long_*_per_1m": "vendor list prices, 2026-12-28",
+    "comparison_data.entries.threshold": "vendor",
+    "comparison_data.entries.*_multiplier": "jsonhouse derived",
+    "comparison_data.entries.cost_usd_*": "jsonhouse derived; the higher rate applies to the whole request (stated by OpenAI, xAI and Anthropic; assumed for Google)",
+    "comparison_data.entries.context_window": "vendor; rows with context_window_note were read from the vendor model page on the date given"
+  },
+  "update_cadence": "Updated when a weekly Monday pricing snapshot shows a long-context tier added, removed or repriced"
+}
